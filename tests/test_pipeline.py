@@ -64,3 +64,34 @@ def test_what_changed_and_extra_pages(tmp_path, kev_sample):
     assert (site / "vendor" / "index.html").exists()
     for slug in summary["vendor_pages"].values():
         assert (site / "vendor" / slug / "index.html").exists()
+
+
+def test_weekly_digest(tmp_path, kev_sample):
+    """The digest page and email draft list only this week's additions, highest exploit odds first."""
+    conn = db.connect(tmp_path / "t.db")
+    rows, meta = kev.parse_catalog(kev_sample)
+    db.upsert_kev(conn, rows, run_date="2026-12-16")
+    newest = max(r["date_added"] for r in rows)
+    today = date.fromisoformat(newest)
+    site = tmp_path / "site"
+    export.export_site_data(conn, site / "data", meta, today=today)
+    text = (site / "digest" / "email.txt").read_text()
+    assert text.startswith("SUBJECT: ")
+    week = [r for r in rows if r["date_added"] >= (today.fromordinal(today.toordinal() - 7)).isoformat()]
+    for r in week:
+        assert r["cve_id"] in text
+    for r in rows:
+        if r not in week:
+            assert r["cve_id"] not in text
+    page = (site / "digest" / "index.html").read_text()
+    assert "This week's newly exploited vulnerabilities" in page and "data-paid-links" in page
+    assert "digest/" in (site / "sitemap.xml").read_text()
+
+
+def test_support_settings_ship_off():
+    from pathlib import Path
+    cfg = json.loads((Path(__file__).resolve().parents[1] / "site" / "support.json").read_text())
+    assert cfg["disclosure"].strip()
+    assert not cfg["newsletter_url"] and not cfg["sponsor_url"]
+    for link in cfg["paid_links"]:
+        assert link["enabled"] is False or link["url"].startswith("https://")

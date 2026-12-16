@@ -9,6 +9,7 @@ import re
 from datetime import date, datetime, timezone
 from email.utils import format_datetime
 
+from . import digest
 from .config import SITE_URL
 
 MIN_FLAWS_FOR_PAGE = 3  # vendors with fewer entries don't get a page (too thin to be useful)
@@ -27,7 +28,7 @@ def pct(x):
     return f"{x * 100:.{2 if x < 0.01 else 1}f}%"
 
 
-def build_pages(rows, summary, site_dir, today=None):
+def build_pages(rows, summary, site_dir, today=None, changes=None):
     today = today or date.today()
     vendors = {}
     for r in rows:
@@ -45,10 +46,12 @@ def build_pages(rows, summary, site_dir, today=None):
     (site_dir / "analysis").mkdir(parents=True, exist_ok=True)
     (site_dir / "analysis" / "index.html").write_text(analysis_page(rows, summary), encoding="utf-8")
     (site_dir / "feed.xml").write_text(rss_feed(rows, today), encoding="utf-8")
-    urls = ["", "analysis/", "vendor/"] + [f"vendor/{slug(v)}/" for v in sorted(paged)]
+    vendor_slugs = {v: slug(v) for v in paged}
+    digest_count = digest.build_digest(rows, changes, {"vendor_pages": vendor_slugs}, site_dir, today, shell, esc, table)
+    urls = ["", "analysis/", "vendor/", "digest/"] + [f"vendor/{slug(v)}/" for v in sorted(paged)]
     (site_dir / "sitemap.xml").write_text(sitemap(urls, summary["generated"]), encoding="utf-8")
     (site_dir / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
-    return {"vendor_pages": {v: slug(v) for v in paged}}
+    return {"vendor_pages": vendor_slugs, "digest_count": digest_count}
 
 
 # ---------- shared pieces ----------
@@ -76,6 +79,7 @@ def shell(title, description, body, depth, canonical):
     <a class="brand" href="{up}">Patch Priority Radar</a>
     <a href="{up}vendor/">Vendors</a>
     <a href="{up}analysis/">Analysis</a>
+    <a href="{up}digest/">This week</a>
     <a href="{up}feed.xml">RSS</a>
   </header>
 {body}
@@ -83,8 +87,10 @@ def shell(title, description, body, depth, canonical):
     Data: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a> ·
     <a href="https://www.first.org/epss/">FIRST EPSS</a> · <a href="https://nvd.nist.gov/">NIST NVD</a>.
     This product uses the NVD API but is not endorsed or certified by the NVD. Not security advice; confirm fixes with each vendor.
+    <span data-support-links hidden></span>
   </footer>
   <script src="{up}analytics.js"></script>
+  <script src="{up}support.js"></script>
 </body>
 </html>
 """
