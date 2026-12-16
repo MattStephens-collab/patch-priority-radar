@@ -9,13 +9,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="alternate" type="application/rss+xml" title="New known-exploited flaws" href="feed.xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="top">
     <b class="brand">Patch Priority Radar</b>
     <span class="status"><i id="dot"></i><span id="meta">Loading…</span></span>
-    <a href="#about">About the numbers</a>
+    <a href="vendor/">Vendors</a>
+    <a href="analysis/">Analysis</a>
+    <a href="feed.xml">RSS</a>
+    <a href="#about">About</a>
     <a href="https://github.com/MattStephens-collab/patch-priority-radar">How it's built</a>
   </header>
 
@@ -42,12 +46,16 @@
             <option value="epss">Exploit odds (EPSS)</option>
             <option value="cvss">Severity (CVSS)</option>
             <option value="date_added">Date added</option>
-            <option value="due_date">Federal due date</option>
+            <option value="due_soon">Federal deadline, soonest first</option>
           </select>
         </label>
       </div>
       <p class="find" id="find"></p>
-      <p class="count" id="count"></p>
+      <section class="changes" id="changes" aria-label="What changed since the last update" hidden>
+        <div><h3><span id="added-title">Newest on CISA's list</span><a href="#" id="see-new">Show in list</a></h3><ul id="added"></ul></div>
+        <div><h3><span id="risers-title">Biggest rises in exploit odds</span></h3><ul id="risers"></ul></div>
+      </section>
+      <div class="bar slim"><p class="count" id="count"></p><button type="button" id="csv" class="ghost csv">Download these as CSV</button></div>
       <div class="table-wrap">
         <table>
           <thead>
@@ -69,7 +77,9 @@
             <dd>A 0 to 10 rating of how much damage the flaw could do if used. It says nothing about how likely that is, which is why it is shown beside the odds, not mixed into them.</dd></div>
         </dl>
         <p>Every number is shown exactly as its source publishes it. There is no combined score.
-          Download the <a href="data/radar.db">SQLite database</a> or <a href="data/radar.json">JSON</a>.</p>
+          Download everything as <a href="data/radar.csv">CSV</a>, a <a href="data/radar.db">SQLite database</a> or <a href="data/radar.json">JSON</a>,
+          or follow new additions by <a href="feed.xml">RSS</a> (works in Outlook, Teams and Slack).
+          Read the <a href="analysis/">analysis of severity versus exploit odds</a>.</p>
       </section>
 
       <footer>

@@ -23,5 +23,8 @@ NVD_API_KEY = os.environ.get("NVD_API_KEY", "").strip()
 # NVD asks clients to pace requests. Only matters if the catalog ever passes 2,000 (two pages).
 NVD_WAIT_SECONDS = 1.0 if NVD_API_KEY else 6.5
 
+# Public address of the site, used in the sitemap, RSS feed and canonical links.
+SITE_URL = os.environ.get("SITE_URL", "https://mattstephens-collab.github.io/patch-priority-radar").rstrip("/")
+
 USER_AGENT = "patch-priority-radar/0.1 (portfolio project)"
 TIMEOUT = 60
