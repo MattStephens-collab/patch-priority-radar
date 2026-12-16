@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.pytest_cache/
+# Built by the pipeline on every run; never committed (see .github/workflows/refresh.yml)
+data/*.db
+site/data/
