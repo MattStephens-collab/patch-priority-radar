@@ -50,6 +50,7 @@ NIST NVD ──┘   (GitHub Actions, weekdays 9 AM ET, about 10 seconds)
 | **Keep going if NVD is down** | NVD has outages. Severity is secondary to the ranking, so the run keeps the last saved scores and logs a warning rather than failing. |
 | **Don't commit the database to git** | A daily 2 MB binary commit would bloat the repo and clash with pull requests. Each run downloads yesterday's database from the live site instead, so EPSS history keeps growing, and the same file is offered as a download. |
 | **Plain HTML, CSS and JavaScript** | No build step, nothing to break, loads quickly on a phone. Cards replace the table on small screens. |
+| **Ops-console layout** | Dark, dense, list-first, with a filter rail, like the tools IT teams already use. The key figures double as one-click filters, and a team's vendor picks are remembered on their device. |
 | **Two-job deploy (build, then deploy)** | Same pattern as GitHub's own template. A single job sometimes failed with "No artifacts named github-pages" on my first project. |
 
 ## 4. Results (first run, 2026-12-16)
