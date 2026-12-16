@@ -1,0 +1,80 @@
+# Every weekday: rebuild the data from CISA, FIRST and NIST, then publish the site to GitHub Pages.
+# Also runs when code changes on main, and from the "Run workflow" button on the Actions tab.
+name: Refresh data and deploy site
+
+on:
+  schedule:
+    - cron: "0 14 * * 1-5"   # 14:00 UTC = 9 AM US Eastern (10 AM during daylight time)
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  # Two jobs, like GitHub's own Pages template: "build" makes and uploads the site, "deploy"
+  # publishes it. With one job, deploy-pages can ask for the upload before GitHub has finished
+  # registering it and fail with "No artifacts named github-pages were found".
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run tests
+        run: python -m pytest -q
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      # The database is not stored in git (a daily 2 MB binary commit would bloat the repo and
+      # clash with pull requests). Instead each run downloads the copy the live site published
+      # yesterday, so the EPSS history keeps growing. If there is none yet, it starts fresh.
+      - name: Download yesterday's database from the live site
+        run: |
+          mkdir -p data
+          if curl -fsSL "${{ steps.pages.outputs.base_url }}/data/radar.db" -o data/radar.db \
+             && head -c 15 data/radar.db | grep -q "SQLite format 3"; then
+            echo "Got previous database ($(du -h data/radar.db | cut -f1))"
+          else
+            rm -f data/radar.db
+            echo "No previous database found; starting fresh"
+          fi
+
+      - name: Run pipeline
+        env:
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}   # optional; the run works without it
+        run: python -m radar.pipeline
+
+      - name: Publish the database next to the site (for SQL, Power BI, and tomorrow's run)
+        run: cp data/radar.db site/data/radar.db
+
+      # iPhone Safari can keep old copies of styles.css and app.js after an update. Adding
+      # ?v=<commit> to each link makes every deploy look like a new file. Only the published
+      # copy changes, not the repo.
+      - name: Stamp CSS and JS links with this version
+        run: |
+          V="${GITHUB_SHA::7}"
+          find site -name '*.html' -exec sed -i -E "s/((href|src)=\"[^\"?:]+\.(css|js))\"/\1?v=${V}\"/g" {} +
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

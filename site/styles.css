@@ -1,0 +1,53 @@
+:root { --ink:#1a1d21; --quiet:#5b6470; --line:#dfe3e8; --bg:#fff; --accent:#1d5fd1; --hot:#b42318; --warm:#b54708; }
+@media (prefers-color-scheme: dark) {
+  :root { --ink:#e8eaed; --quiet:#9aa3ad; --line:#30363d; --bg:#0f1216; --accent:#6aa2ff; --hot:#ff7b72; --warm:#f0a35e; }
+}
+* { box-sizing: border-box; }
+body { margin:0; font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+header, main, footer { max-width:1100px; margin:0 auto; padding:0 16px; }
+header { padding-top:28px; }
+h1 { margin:0 0 4px; font-size:28px; }
+h2 { font-size:19px; margin:28px 0 10px; }
+.lede { margin:0; color:var(--quiet); max-width:720px; }
+.meta { font-size:13px; color:var(--quiet); }
+a { color:var(--accent); }
+.tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; margin-top:16px; }
+.tile { border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+.tile b { display:block; font-size:24px; }
+.tile span { font-size:13px; color:var(--quiet); }
+.explain { border:1px solid var(--line); border-radius:10px; padding:10px 14px; margin-top:16px; }
+.explain summary { cursor:pointer; font-weight:600; }
+.explain dt { font-weight:600; margin-top:10px; }
+.explain dd { margin:2px 0 0; color:var(--quiet); font-size:14px; }
+.explain p { font-size:13px; }
+.new-list { list-style:none; padding:0; margin:0; display:grid; gap:8px; }
+.new-list li { border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+.new-list small { color:var(--quiet); }
+.controls { display:flex; flex-wrap:wrap; gap:12px; align-items:flex-end; }
+.controls label { display:flex; flex-direction:column; font-size:13px; color:var(--quiet); gap:4px; }
+.controls label.check { flex-direction:row; align-items:center; color:var(--ink); }
+input[type=search], input[type=text], select { font:inherit; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:var(--bg); color:var(--ink); min-width:220px; }
+.count { font-size:13px; color:var(--quiet); }
+.table-wrap { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; font-size:14px; }
+th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+th { font-size:12px; text-transform:uppercase; letter-spacing:.03em; color:var(--quiet); }
+td.num { font-variant-numeric:tabular-nums; white-space:nowrap; }
+.desc { color:var(--quiet); font-size:13px; margin-top:2px; }
+.sev-CRITICAL { color:var(--hot); font-weight:600; }
+.sev-HIGH { color:var(--warm); font-weight:600; }
+.yes { color:var(--hot); font-weight:600; }
+.na { color:var(--quiet); }
+button { font:inherit; margin:16px 0; padding:8px 16px; border-radius:8px; border:1px solid var(--line); background:var(--bg); color:var(--ink); cursor:pointer; }
+footer { font-size:13px; color:var(--quiet); padding-bottom:40px; }
+@media (max-width:640px) {
+  thead { display:none; }
+  table, tbody { display:block; width:100%; }
+  tr { display:grid; grid-template-columns:1fr 1fr; border:1px solid var(--line); border-radius:10px; margin-bottom:10px; padding:6px 2px; font-size:13px; }
+  td { display:block; border:0; padding:3px 10px; }
+  td[data-label="CVE"], td[data-label="Product"] { grid-column:1 / -1; }
+  td[data-label="Product"] { font-size:14px; }
+  td.num[data-label]::before, td[data-label="Ransomware"]::before { content:attr(data-label); display:block; color:var(--quiet); font-size:11px; }
+  input[type=search], input[type=text], select { min-width:0; width:100%; }
+  .controls label { width:100%; }
+}
