@@ -2,80 +2,84 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Patch Priority Radar</title>
-  <meta name="description" content="Which known-exploited software flaws to patch first, ranked by real exploit data from CISA, FIRST EPSS and NIST NVD.">
+  <meta name="description" content="Every software flaw CISA has confirmed attackers are using, ranked by FIRST's published odds of exploitation in the next 30 days, with NIST severity beside it. Refreshed every weekday.">
+  <meta name="theme-color" content="#171a1f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Patch Priority Radar</h1>
-    <p class="lede">Every software flaw the US government has confirmed attackers are using, ranked by the measured odds it gets exploited in the next 30 days.</p>
-    <p class="meta" id="meta">Loading…</p>
+  <header class="top">
+    <b class="brand">Patch Priority Radar</b>
+    <span class="status"><i id="dot"></i><span id="meta">Loading…</span></span>
+    <a href="#about">About the numbers</a>
+    <a href="https://github.com/MattStephens-collab/patch-priority-radar">How it's built</a>
   </header>
 
-  <main>
-    <section class="tiles" id="tiles" aria-label="Summary"></section>
+  <section class="kpis" id="kpis" aria-label="Key figures. Each one filters the list."></section>
 
-    <details class="explain">
-      <summary>How to read these numbers</summary>
-      <dl>
-        <dt>Exploit odds (EPSS)</dt>
-        <dd>FIRST's estimate of the chance attackers try to exploit this flaw in the next 30 days, from 0% to 100%, updated daily. "Top 1%" means it ranks above 99% of all published flaws.</dd>
-        <dt>Severity (CVSS)</dt>
-        <dd>NIST's 0 to 10 rating of how bad the damage could be <em>if</em> the flaw is used. It does not say how likely that is.</dd>
-        <dt>Why sort by exploit odds?</dt>
-        <dd id="finding">Severity alone can put a heavily attacked flaw at the back of the line.</dd>
-      </dl>
-      <p class="na">Each number is shown exactly as its source publishes it. There is no combined score.</p>
-    </details>
+  <div class="app">
+    <aside id="rail" aria-label="Filters">
+      <div class="rail-head"><b>Filters</b><button type="button" id="close-rail" class="ghost">Done</button></div>
+      <h3>Show</h3>
+      <div id="views"></div>
+      <h3>Severity (NIST CVSS)</h3>
+      <div id="sev"></div>
+      <h3>My vendors <button type="button" id="clear-vendors" class="link">Clear</button></h3>
+      <input id="vendor-q" type="search" placeholder="Find a vendor" autocomplete="off" aria-label="Find a vendor">
+      <div id="vendors" class="vendor-list"></div>
+    </aside>
 
-    <section>
-      <h2>Added in the last 7 days</h2>
-      <ul class="new-list" id="new-list"></ul>
-    </section>
-
-    <section>
-      <h2>Full list</h2>
-      <div class="controls">
-        <label>Search
-          <input id="q" type="search" placeholder="CVE, product, or words">
-        </label>
-        <label>My vendors
-          <input id="vendors" type="text" list="vendor-list" placeholder="e.g. Microsoft, Cisco, Fortinet">
-          <datalist id="vendor-list"></datalist>
-        </label>
-        <label>Sort by
+    <main>
+      <div class="bar">
+        <input id="q" type="search" placeholder="Filter by CVE, vendor, product or words" autocomplete="off" aria-label="Search">
+        <button type="button" id="open-rail" class="ghost fbtn">Filters <span id="fcount"></span></button>
+        <label class="sort">Sort
           <select id="sort">
-            <option value="epss">Exploit odds (EPSS), high first</option>
-            <option value="cvss">Severity (CVSS), high first</option>
-            <option value="date_added">Date added, newest first</option>
-            <option value="due_date">Federal due date, newest first</option>
+            <option value="epss">Exploit odds (EPSS)</option>
+            <option value="cvss">Severity (CVSS)</option>
+            <option value="date_added">Date added</option>
+            <option value="due_date">Federal due date</option>
           </select>
         </label>
-        <label class="check"><input id="ransomware" type="checkbox"> Used in ransomware only</label>
       </div>
+      <p class="find" id="find"></p>
       <p class="count" id="count"></p>
       <div class="table-wrap">
         <table>
           <thead>
-            <tr><th>CVE</th><th>Vendor and product</th><th>Exploit odds (30 days)</th><th>Severity</th><th>Added</th><th>Ransomware</th></tr>
+            <tr><th>CVE</th><th>Vendor and product</th><th class="r">Exploit odds, 30 days</th><th>Severity</th><th>Added</th><th>Fed. due</th><th>Ransomware</th></tr>
           </thead>
           <tbody id="rows"></tbody>
         </table>
       </div>
-      <button id="more" type="button">Show more</button>
-    </section>
-  </main>
+      <button id="more" type="button" class="ghost more">Show 100 more</button>
 
-  <footer>
-    <p>Data: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA Known Exploited Vulnerabilities</a>,
-      <a href="https://www.first.org/epss/">FIRST EPSS</a>,
-      <a href="https://nvd.nist.gov/">NIST NVD</a>. This product uses the NVD API but is not endorsed or certified by the NVD.
-      Not security advice; confirm fixes with each vendor.</p>
-    <p>Download the full <a href="data/radar.db">SQLite database</a> or <a href="data/radar.json">JSON</a> ·
-      <a href="https://github.com/MattStephens-collab/patch-priority-radar">How this was built</a></p>
-  </footer>
+      <section id="about" class="about">
+        <h2>About the numbers</h2>
+        <dl>
+          <div><dt>Known exploited (CISA KEV)</dt>
+            <dd>The US Cybersecurity and Infrastructure Security Agency lists a flaw only when it has evidence attackers are using it. Federal agencies must patch by the due date shown.</dd></div>
+          <div><dt>Exploit odds (FIRST EPSS)</dt>
+            <dd>The probability that exploitation of this flaw is seen in the next 30 days, from 0% to 100%, published daily by FIRST. "Top 1%" means it ranks above 99% of all published flaws.</dd></div>
+          <div><dt>Severity (NIST CVSS)</dt>
+            <dd>A 0 to 10 rating of how much damage the flaw could do if used. It says nothing about how likely that is, which is why it is shown beside the odds, not mixed into them.</dd></div>
+        </dl>
+        <p>Every number is shown exactly as its source publishes it. There is no combined score.
+          Download the <a href="data/radar.db">SQLite database</a> or <a href="data/radar.json">JSON</a>.</p>
+      </section>
+
+      <footer>
+        Data: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a> ·
+        <a href="https://www.first.org/epss/">FIRST EPSS</a> · <a href="https://nvd.nist.gov/">NIST NVD</a>.
+        This product uses the NVD API but is not endorsed or certified by the NVD. Not security advice; confirm fixes with each vendor.
+      </footer>
+    </main>
+  </div>
+  <div id="scrim" hidden></div>
   <script src="app.js"></script>
 </body>
 </html>
