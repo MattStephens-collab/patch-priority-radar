@@ -52,7 +52,7 @@ def export_site_data(conn, out_dir, meta, today=None):
     _write(out_dir / "changes.json", changes)
     write_csv(out_dir / "radar.csv", rows)
     # Vendor pages, analysis page, RSS feed and sitemap live one folder up, in site/
-    summary.update(pages.build_pages(rows, summary, out_dir.parent, today))
+    summary.update(pages.build_pages(rows, summary, out_dir.parent, today, changes))
     _write(out_dir / "new_this_week.json", new_this_week)
     _write(out_dir / "summary.json", summary)  # written last so it includes vendor_pages
     return summary

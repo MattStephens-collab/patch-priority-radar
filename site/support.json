@@ -1,0 +1,13 @@
+{
+  "_readme": "Revenue settings. Everything is OFF until you fill it in. See docs/REVENUE.md. Leave a URL empty to keep it hidden; set enabled to true only after the program has approved you.",
+  "newsletter_url": "",
+  "newsletter_label": "Get this week's list by email",
+  "sponsor_url": "",
+  "sponsor_label": "Sponsor this project",
+  "disclosure": "Paid links: this site may earn a commission if you sign up through one. They never change how flaws are ranked.",
+  "paid_links_heading": "Practice finding and fixing flaws like these",
+  "paid_links": [
+    {"id": "hackthebox", "program": "Hack The Box (impact.com)", "enabled": false, "label": "Hack The Box labs", "url": ""},
+    {"id": "tryhackme", "program": "TryHackMe (Impact)", "enabled": false, "label": "TryHackMe learning paths", "url": ""}
+  ]
+}
