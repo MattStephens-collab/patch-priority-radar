@@ -162,18 +162,21 @@
   }
 
   const reset = () => { shown = PAGE; render(); };
+  const track = (name, detail) => window.track && window.track(name, detail);
   const openRail = (open) => { $("rail").classList.toggle("open", open); $("scrim").hidden = !open; };
 
   $("kpis").addEventListener("click", (e) => {
     const k = e.target.closest(".kpi"); if (!k) return;
     state.view = state.view === k.dataset.view ? "all" : k.dataset.view;
+    track("view", state.view);
     reset();
     $("count").scrollIntoView({ behavior: "smooth", block: "start" });
   });
-  $("views").addEventListener("change", (e) => { state.view = e.target.value; reset(); });
+  $("views").addEventListener("change", (e) => { state.view = e.target.value; track("view", state.view); reset(); });
   $("sev").addEventListener("change", (e) => { e.target.checked ? state.sevs.add(e.target.value) : state.sevs.delete(e.target.value); reset(); });
   $("vendors").addEventListener("change", (e) => {
     e.target.checked ? state.vendors.add(e.target.value) : state.vendors.delete(e.target.value);
+    if (e.target.checked) track("vendor", e.target.value);
     localStorage.setItem("ppr-vendors", JSON.stringify([...state.vendors]));
     reset();
   });
@@ -189,6 +192,7 @@
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([text], { type: "text/csv" }));
     a.download = `patch-priority-radar-${today}.csv`;
+    track("csv", `${filtered().length} rows`);
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   });
