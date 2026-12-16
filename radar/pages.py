@@ -65,6 +65,7 @@ def shell(title, description, body, depth, canonical):
   <link rel="canonical" href="{SITE_URL}/{canonical}">
   <link rel="alternate" type="application/rss+xml" title="New known-exploited flaws" href="{up}feed.xml">
   <meta name="theme-color" content="#171a1f">
+  <meta name="ppr-analytics" content="goatcounter:patchradar">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -83,6 +84,7 @@ def shell(title, description, body, depth, canonical):
     <a href="https://www.first.org/epss/">FIRST EPSS</a> · <a href="https://nvd.nist.gov/">NIST NVD</a>.
     This product uses the NVD API but is not endorsed or certified by the NVD. Not security advice; confirm fixes with each vendor.
   </footer>
+  <script src="{up}analytics.js"></script>
 </body>
 </html>
 """
