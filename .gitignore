@@ -6,3 +6,8 @@ __pycache__/
 # Built by the pipeline on every run; never committed (see .github/workflows/refresh.yml)
 data/*.db
 site/data/
+site/vendor/
+site/analysis/
+site/feed.xml
+site/sitemap.xml
+site/robots.txt

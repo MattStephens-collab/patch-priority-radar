@@ -1,6 +1,9 @@
-"""Write the JSON files the static website reads."""
+"""Write the files the static website reads: JSON for the page, CSV for spreadsheets."""
+import csv
 import json
 from datetime import date, timedelta
+
+from . import pages
 
 COLUMNS = ["cve_id", "vendor", "product", "name", "date_added", "due_date", "ransomware",
            "epss", "percentile", "cvss_score", "cvss_severity", "description"]
@@ -43,11 +46,56 @@ def export_site_data(conn, out_dir, meta, today=None):
         "top_vendors": top_vendors,
         "added_by_month": sorted(by_month.items()),
     }
+    changes = what_changed(conn, rows)
+    summary["latest_added_date"] = changes["latest_added_date"]
     _write(out_dir / "radar.json", rows)
+    _write(out_dir / "changes.json", changes)
+    write_csv(out_dir / "radar.csv", rows)
+    # Vendor pages, analysis page, RSS feed and sitemap live one folder up, in site/
+    summary.update(pages.build_pages(rows, summary, out_dir.parent, today))
     _write(out_dir / "new_this_week.json", new_this_week)
-    _write(out_dir / "summary.json", summary)
+    _write(out_dir / "summary.json", summary)  # written last so it includes vendor_pages
     return summary
 
 
 def _write(path, obj):
     path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def what_changed(conn, rows, limit=15):
+    """What an IT team checks each morning: the newest CISA additions, and the flaws whose
+    EPSS rose the most since the previous EPSS score we stored. Both are plain differences
+    in published numbers, not a new score."""
+    latest = max((r["date_added"] for r in rows if r["date_added"]), default="")
+    added = [r for r in rows if r["date_added"] == latest]
+    movers = []
+    q = """
+    WITH ranked AS (
+        SELECT cve_id, score_date, epss,
+               ROW_NUMBER() OVER (PARTITION BY cve_id ORDER BY score_date DESC) AS n
+        FROM epss_history
+    )
+    SELECT a.cve_id, b.epss AS before, a.epss AS after, b.score_date AS before_date, a.score_date AS after_date
+    FROM ranked a JOIN ranked b ON a.cve_id = b.cve_id AND a.n = 1 AND b.n = 2
+    WHERE a.epss > b.epss
+    ORDER BY a.epss - b.epss DESC
+    LIMIT ?"""
+    info = {r["cve_id"]: r for r in rows}
+    for m in conn.execute(q, (limit,)):
+        r = info.get(m["cve_id"])
+        if r:
+            movers.append({"cve_id": m["cve_id"], "vendor": r["vendor"], "product": r["product"],
+                           "before": m["before"], "after": m["after"],
+                           "before_date": m["before_date"], "after_date": m["after_date"]})
+    return {"latest_added_date": latest, "latest_added": added, "epss_risers": movers}
+
+
+CSV_COLUMNS = ["cve_id", "vendor", "product", "name", "date_added", "due_date", "ransomware",
+               "epss", "percentile", "cvss_score", "cvss_severity"]
+
+
+def write_csv(path, rows):
+    with path.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=CSV_COLUMNS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)

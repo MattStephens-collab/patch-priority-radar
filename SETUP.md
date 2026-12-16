@@ -26,8 +26,8 @@ Needs Python 3.12 or newer.
 python -m venv .venv
 .venv\Scripts\activate            # Mac/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-python -m pytest -q               # 10 tests, all offline
-python -m radar.pipeline          # about 10 seconds; builds data/radar.db and site/data/
+python -m pytest -q               # 11 tests, all offline
+python -m radar.pipeline          # about 10 seconds; builds data/radar.db, site/data/, vendor pages, RSS and sitemap
 python -m http.server 8000 -d site   # open http://localhost:8000
 ```
 

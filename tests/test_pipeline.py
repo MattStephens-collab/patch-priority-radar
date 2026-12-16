@@ -34,3 +34,33 @@ def test_quality_blocks_shrinking_catalog(kev_sample):
 def test_quality_rejects_bad_epss():
     with pytest.raises(quality.QualityError):
         quality.check_epss({"CVE-1": {"epss": 3.0, "percentile": 0.5, "date": ""}}, 1)
+
+
+def test_what_changed_and_extra_pages(tmp_path, kev_sample):
+    """Newest additions, EPSS risers, CSV, vendor pages, RSS and sitemap all come out of one export."""
+    import xml.etree.ElementTree as ET
+    conn = db.connect(tmp_path / "t.db")
+    rows, meta = kev.parse_catalog(kev_sample)
+    db.upsert_kev(conn, rows, run_date="2026-12-16")
+    ids = [r["cve_id"] for r in rows]
+    db.save_epss(conn, {ids[0]: {"epss": 0.10, "percentile": 0.9, "date": "2026-12-15"},
+                        ids[1]: {"epss": 0.50, "percentile": 0.9, "date": "2026-12-15"}})
+    db.save_epss(conn, {ids[0]: {"epss": 0.40, "percentile": 0.95, "date": "2026-12-16"},
+                        ids[1]: {"epss": 0.45, "percentile": 0.9, "date": "2026-12-16"}})
+
+    site = tmp_path / "site"
+    summary = export.export_site_data(conn, site / "data", meta, today=date(2026, 12, 16))
+    changes = json.loads((site / "data" / "changes.json").read_text())
+    assert [m["cve_id"] for m in changes["epss_risers"]] == [ids[0]]  # only the one that rose
+    assert changes["epss_risers"][0]["before"] == 0.10 and changes["epss_risers"][0]["after"] == 0.40
+    assert changes["latest_added"] and all(r["date_added"] == changes["latest_added_date"] for r in changes["latest_added"])
+
+    csv_lines = (site / "data" / "radar.csv").read_text().splitlines()
+    assert csv_lines[0].startswith("cve_id,vendor") and len(csv_lines) == 4
+
+    ET.fromstring((site / "feed.xml").read_text())      # valid XML
+    ET.fromstring((site / "sitemap.xml").read_text())
+    assert (site / "analysis" / "index.html").exists()
+    assert (site / "vendor" / "index.html").exists()
+    for slug in summary["vendor_pages"].values():
+        assert (site / "vendor" / slug / "index.html").exists()

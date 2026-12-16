@@ -51,6 +51,9 @@ NIST NVD ──┘   (GitHub Actions, weekdays 9 AM ET, about 10 seconds)
 | **Don't commit the database to git** | A daily 2 MB binary commit would bloat the repo and clash with pull requests. Each run downloads yesterday's database from the live site instead, so EPSS history keeps growing, and the same file is offered as a download. |
 | **Plain HTML, CSS and JavaScript** | No build step, nothing to break, loads quickly on a phone. Cards replace the table on small screens. |
 | **Ops-console layout** | Dark, dense, list-first, with a filter rail, like the tools IT teams already use. The key figures double as one-click filters, and a team's vendor picks are remembered on their device. |
+| **"What changed" uses plain differences** | The overnight movers are yesterday's EPSS and today's EPSS side by side, from the history the pipeline keeps. Nothing is rescored. |
+| **Generated vendor pages and sitemap** | An admin searching for "Fortinet exploited vulnerabilities" can land on a page that answers exactly that. Built as static HTML in the same run, so there's still no server. |
+| **CSV and RSS** | CSV opens in Excel or Power BI; RSS drops new additions into Outlook, Teams or Slack. Both are standard formats any IT team already uses. |
 | **Two-job deploy (build, then deploy)** | Same pattern as GitHub's own template. A single job sometimes failed with "No artifacts named github-pages" on my first project. |
 
 ## 4. Results (first run, 2026-12-16)
@@ -66,6 +69,7 @@ From 1,828 flaws in CISA catalog version 2026.12.15:
 
 - Severity and exploit odds are related, but loosely: **59 flaws rated only medium or low have exploit odds of 50% or more.** A critical-first plan would reach them last.
 - 963 of 1,828 (53%) have exploit odds of 50% or more.
+- Full write-up with the SQL, updated every weekday: [Analysis page](https://mattstephens-collab.github.io/patch-priority-radar/analysis/).
 - 366 are known to have been used in ransomware campaigns; their average EPSS is 69.2%, against 48.8% for the rest.
 - Microsoft has the most entries (395), then Cisco (105), Apple (96), Adobe (83) and Google (77).
 
@@ -74,10 +78,12 @@ These figures change daily. The site always shows the current ones; queries to r
 ## 5. Roadmap
 
 - [x] v0.1 Pipeline, database, quality checks, mobile-friendly site, tests, weekday refresh and deploy
-- [ ] v0.2 Power BI report reading the live JSON (additions by month, top vendors, EPSS distribution)
-- [ ] v0.3 EPSS trend line for each flaw, from the stored daily history
-- [ ] v0.4 "New this week" summary as an email or RSS feed
-- [ ] v0.5 Cloud stretch: run the job on AWS Lambda or Azure Functions free tier with a budget alert
+- [x] v0.2 Ops-console redesign
+- [x] v0.3 "What changed" panel (newest CISA additions, biggest overnight EPSS rises), federal deadline countdown,
+  a page per vendor with a sitemap, CSV download, RSS feed of new additions, analysis page
+- [ ] Power BI report reading the live CSV (additions by month, top vendors, EPSS distribution)
+- [ ] EPSS trend line for each flaw, from the stored daily history
+- [ ] Cloud stretch: run the job on AWS Lambda or Azure Functions free tier with a budget alert
 
 ## 6. Lessons learned
 
@@ -93,11 +99,12 @@ These figures change daily. The site always shows the current ones; queries to r
 | `radar/kev.py`, `epss.py`, `nvd.py` | One module per data source: download and parse |
 | `radar/db.py` | SQLite schema, including the `radar` view that joins everything |
 | `radar/quality.py` | Checks that stop a bad feed from reaching the site |
-| `radar/export.py` | Writes `site/data/*.json` for the website |
+| `radar/export.py` | Writes `site/data/` (JSON, CSV, "what changed") for the website |
+| `radar/pages.py` | Builds the vendor pages, analysis page, RSS feed, sitemap and robots.txt |
 | `radar/pipeline.py` | Runs all steps in order |
 | `site/` | The website |
 | `sql/analysis.sql` | Analysis queries |
-| `tests/` | 10 offline tests using saved sample responses |
+| `tests/` | 11 offline tests using saved sample responses |
 | `.github/workflows/` | `refresh.yml`: weekday refresh and deploy. `ci.yml`: tests on every pull request |
 
 Run it yourself: see [SETUP.md](SETUP.md).
