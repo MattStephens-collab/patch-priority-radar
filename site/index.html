@@ -10,7 +10,14 @@
   <meta name="google-site-verification" content="R2dtPm6nd4OBSro2DUbB4JAIA_nYeZVXy7sgZzLBtWs" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <!-- Web fonts load without blocking the first paint: the page shows in system fonts at once,
+       then switches when Inter and IBM Plex Mono arrive. -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"></noscript>
+  <!-- Start the list's data downloads while the page is still being read -->
+  <link rel="preload" href="data/radar.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/summary.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/changes.json" as="fetch" crossorigin>
   <link rel="alternate" type="application/rss+xml" title="New known-exploited flaws" href="feed.xml">
   <link rel="stylesheet" href="styles.css">
 </head>
