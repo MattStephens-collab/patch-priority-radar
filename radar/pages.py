@@ -5,6 +5,7 @@ Why per-vendor pages: an admin searching "Fortinet exploited vulnerabilities" ca
 that answers exactly that, and search engines can index each one.
 """
 import html
+import json
 import re
 from datetime import date, datetime, timezone
 from email.utils import format_datetime
@@ -56,6 +57,22 @@ def build_pages(rows, summary, site_dir, today=None, changes=None):
 
 # ---------- shared pieces ----------
 
+SECTIONS = {"vendor": "Vendors", "analysis": "Analysis", "digest": "This week"}
+
+
+def breadcrumbs(canonical, title):
+    """schema.org BreadcrumbList, so search results can show Home > Section > Page."""
+    items = [("Patch Priority Radar", f"{SITE_URL}/")]
+    parts = [p for p in canonical.split("/") if p]
+    if parts:
+        items.append((SECTIONS.get(parts[0], parts[0]), f"{SITE_URL}/{parts[0]}/"))
+    if len(parts) > 1:
+        items.append((title, f"{SITE_URL}/{canonical}"))
+    data = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(items, 1)]}
+    return json.dumps(data, separators=(",", ":")).replace("</", "<\\/")
+
+
 def shell(title, description, body, depth, canonical):
     up = "../" * depth
     return f"""<!DOCTYPE html>
@@ -66,6 +83,13 @@ def shell(title, description, body, depth, canonical):
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(description)}">
   <link rel="canonical" href="{SITE_URL}/{canonical}">
+  <meta property="og:title" content="{esc(title)}">
+  <meta property="og:description" content="{esc(description)}">
+  <meta property="og:url" content="{SITE_URL}/{canonical}">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Patch Priority Radar">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{breadcrumbs(canonical, title)}</script>
   <link rel="alternate" type="application/rss+xml" title="New known-exploited flaws" href="{up}feed.xml">
   <meta name="theme-color" content="#171a1f">
   <meta name="ppr-analytics" content="goatcounter:patchradar">

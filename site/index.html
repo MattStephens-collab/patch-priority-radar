@@ -3,8 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Patch Priority Radar</title>
+  <title>Patch Priority Radar: exploited vulnerabilities ranked by exploit odds</title>
   <meta name="description" content="Every software flaw CISA has confirmed attackers are using, ranked by FIRST's published odds of exploitation in the next 30 days, with NIST severity beside it. Refreshed every weekday.">
+  <link rel="canonical" href="https://mattstephens-collab.github.io/patch-priority-radar/">
+  <meta property="og:title" content="Patch Priority Radar">
+  <meta property="og:description" content="Which known exploited vulnerabilities to patch first: CISA's list ranked by FIRST EPSS exploit odds, refreshed every weekday.">
+  <meta property="og:url" content="https://mattstephens-collab.github.io/patch-priority-radar/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Patch Priority Radar">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Patch Priority Radar",
+    "url": "https://mattstephens-collab.github.io/patch-priority-radar/",
+    "applicationCategory": "SecurityApplication",
+    "operatingSystem": "Any (web browser)",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": "Every vulnerability CISA has confirmed attackers are exploiting, ranked by FIRST EPSS odds of exploitation in the next 30 days, with NIST CVSS severity."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Known exploited vulnerabilities with exploit odds and severity",
+    "description": "CISA's Known Exploited Vulnerabilities catalog joined with FIRST EPSS scores and NIST NVD CVSS scores, refreshed every weekday.",
+    "url": "https://mattstephens-collab.github.io/patch-priority-radar/",
+    "isAccessibleForFree": true,
+    "isBasedOn": [
+      "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "https://www.first.org/epss/",
+      "https://nvd.nist.gov/developers/vulnerabilities"
+    ],
+    "distribution": [
+      { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://mattstephens-collab.github.io/patch-priority-radar/data/radar.json" }
+    ]
+  }
+  </script>
   <meta name="theme-color" content="#171a1f">
   <meta name="ppr-analytics" content="goatcounter:patchradar">
   <meta name="google-site-verification" content="R2dtPm6nd4OBSro2DUbB4JAIA_nYeZVXy7sgZzLBtWs" />

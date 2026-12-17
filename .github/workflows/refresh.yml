@@ -78,3 +78,16 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # After the site is live, tell Bing which pages exist (IndexNow). Weekdays only: the list
+  # changes daily, so this is when new vendor pages appear. Never fails the deploy.
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the published sitemap and submit it
+        run: |
+          curl -fsSL "https://mattstephens-collab.github.io/patch-priority-radar/sitemap.xml" -o site/sitemap.xml || exit 0
+          python tools/indexnow.py

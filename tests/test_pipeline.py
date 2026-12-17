@@ -95,3 +95,23 @@ def test_support_settings_ship_off():
     assert not cfg["newsletter_url"] and not cfg["sponsor_url"]
     for link in cfg["paid_links"]:
         assert link["enabled"] is False or link["url"].startswith("https://")
+
+
+
+def test_pages_have_valid_structured_data_and_canonicals(tmp_path, kev_sample):
+    """Every generated page carries a canonical link, and its breadcrumb data parses as JSON."""
+    import re
+    conn = db.connect(tmp_path / "t.db")
+    rows, meta = kev.parse_catalog(kev_sample)
+    db.upsert_kev(conn, rows, run_date="2026-12-16")
+    site = tmp_path / "site"
+    export.export_site_data(conn, site / "data", meta, today=date(2026, 12, 16))
+    built = list(site.rglob("index.html"))
+    assert built
+    for f in built:
+        text = f.read_text()
+        assert 'rel="canonical"' in text, f
+        blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)
+        assert blocks, f
+        for block in blocks:
+            json.loads(block)
