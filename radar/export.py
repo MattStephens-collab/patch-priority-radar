@@ -3,7 +3,7 @@ import csv
 import json
 from datetime import date, timedelta
 
-from . import pages
+from . import pages, powerbi
 
 COLUMNS = ["cve_id", "vendor", "product", "name", "date_added", "due_date", "ransomware",
            "epss", "percentile", "cvss_score", "cvss_severity", "description"]
@@ -51,6 +51,8 @@ def export_site_data(conn, out_dir, meta, today=None):
     _write(out_dir / "radar.json", rows)
     _write(out_dir / "changes.json", changes)
     write_csv(out_dir / "radar.csv", rows)
+    # Star-schema copies for the Power BI report (powerbi/BUILD-GUIDE.md), refreshed with the site
+    powerbi.export(conn, out_dir / "powerbi", today=today)
     # Vendor pages, analysis page, RSS feed and sitemap live one folder up, in site/
     summary.update(pages.build_pages(rows, summary, out_dir.parent, today, changes))
     _write(out_dir / "new_this_week.json", new_this_week)

@@ -1,0 +1,266 @@
+// Patch Priority Radar: DAX measures
+// ------------------------------------------------------------------
+// Put these in a table called _Measures (Home > Enter data > name it _Measures > Load).
+// For each one: select _Measures, Home > New measure, paste everything from the
+// name down to the blank line, press Enter. Then set the format shown in [brackets].
+//
+// Table names match the CSV file names in powerbi/data/.
+// Expected values are for the snapshot committed with this file (catalog 2026.12.17,
+// EPSS scored 2026-12-17). If your card shows something else, check the step it names.
+// ------------------------------------------------------------------
+
+
+// ===== Counts =====
+
+// How many flaws are in the current filter. Every other count builds on this.
+// [Whole number, thousands separator]   Expected: 1,853
+Flaws =
+COUNTROWS ( fact_flaw )
+
+// Flaws CISA says were used in ransomware campaigns.
+// [Whole number]   Expected: 366
+Ransomware Flaws =
+CALCULATE ( [Flaws], fact_flaw[ransomware_known] = 1 )
+
+// [Percentage, 1 decimal]   Expected: 19.8%
+Ransomware Share =
+DIVIDE ( [Ransomware Flaws], [Flaws] )
+
+
+// ===== Exploit odds (EPSS) and severity (CVSS) =====
+
+// [Percentage, 1 decimal]   Expected: 52.6%
+Avg EPSS =
+AVERAGE ( fact_flaw[epss] )
+
+// The median is less pulled around by the many flaws sitting at 94% to 99%.
+// [Percentage, 1 decimal]   Expected: 55.9%
+Median EPSS =
+MEDIAN ( fact_flaw[epss] )
+
+// Flaws FIRST gives at least even odds of being exploited in the next 30 days.
+// [Whole number]   Expected: 970
+Flaws Odds 50+ =
+CALCULATE ( [Flaws], fact_flaw[epss] >= 0.5 )
+
+// [Percentage, 1 decimal]   Expected: 52.3%
+Odds 50+ Share =
+DIVIDE ( [Flaws Odds 50+], [Flaws] )
+
+// The headline finding: flaws a "critical first" plan would reach last,
+// even though their odds of attack are 50% or more.
+// [Whole number]   Expected: 59
+Hidden Risk Flaws =
+CALCULATE (
+    [Flaws],
+    fact_flaw[epss] >= 0.5,
+    fact_flaw[cvss_severity] IN { "MEDIUM", "LOW" }
+)
+
+// [Decimal, 1 place]   Expected: 8.4
+Avg CVSS =
+AVERAGE ( fact_flaw[cvss_score] )
+
+
+// ===== Dates: one date table, three roles =====
+// fact_flaw has three dates. Only date_added has an active relationship to dim_date.
+// USERELATIONSHIP switches on one of the inactive ones just inside this measure.
+
+// Put dim_date on the axis with this to count flaws by the month CISA listed them.
+// [Whole number]
+Flaws Added =
+[Flaws]
+
+// Same axis, but counted by federal due date.
+// [Whole number]
+Flaws Due =
+CALCULATE ( [Flaws], USERELATIONSHIP ( fact_flaw[due_date], dim_date[date] ) )
+
+// Same axis, counted by the date NIST first published the CVE.
+// [Whole number]
+CVEs Published =
+CALCULATE ( [Flaws], USERELATIONSHIP ( fact_flaw[published_date], dim_date[date] ) )
+
+// Catalog size over time. ALL ( dim_date ) clears the month on the axis, then
+// FILTER keeps every day up to the last day of that month.
+// [Whole number]   Expected at Dec 2026: 1,853
+Catalog Size =
+VAR LastDay = MAX ( dim_date[date] )
+RETURN
+    CALCULATE ( [Flaws], FILTER ( ALL ( dim_date ), dim_date[date] <= LastDay ) )
+
+// The day FIRST scored the data. REMOVEFILTERS () ignores every slicer so all
+// visuals agree on "today".
+// [Date, mmm d, yyyy]   Expected: Dec 17, 2026
+As Of Date =
+CALCULATE ( MAX ( fact_flaw[epss_date] ), REMOVEFILTERS () )
+
+// Text for the report header.
+Data As Of Label =
+"CISA catalog with FIRST odds scored " & FORMAT ( [As Of Date], "mmmm d, yyyy" )
+
+// A measure can't go straight into a CALCULATE filter, so store it in a variable first.
+// [Whole number]   Expected: 71
+Added Last 30 Days =
+VAR AsOf = [As Of Date]
+RETURN
+    CALCULATE ( [Flaws], fact_flaw[date_added] > AsOf - 30 )
+
+// Federal deadlines in the next 30 days.
+// [Whole number]   Expected: 30
+Due Next 30 Days =
+VAR AsOf = [As Of Date]
+RETURN
+    CALCULATE ( [Flaws], fact_flaw[due_date] > AsOf, fact_flaw[due_date] <= AsOf + 30 )
+
+// Days from NIST publishing the CVE to CISA listing it. Negative values are real:
+// 69 flaws were listed by CISA before NVD published them.
+// [Whole number]   Expected: 204
+Median Days To Listing =
+MEDIAN ( fact_flaw[days_published_to_added] )
+
+// [Whole number]   Expected: 69
+Listed Before Published =
+CALCULATE ( [Flaws], fact_flaw[days_published_to_added] < 0 )
+
+
+// ===== Vendors =====
+
+// Products with at least one listed flaw. Counted from the fact table so it
+// also follows severity or date filters.
+// [Whole number]   Expected: 778 overall, 72 for Microsoft
+Products Affected =
+DISTINCTCOUNT ( fact_flaw[product_key] )
+
+// [Whole number]   Expected for Microsoft: 1
+Vendor Rank =
+IF (
+    HASONEVALUE ( dim_product[vendor] ),
+    RANKX ( ALL ( dim_product[vendor] ), [Flaws], , DESC, DENSE )
+)
+
+// Share of the whole catalog, whatever vendor or product is selected.
+// [Percentage, 1 decimal]   Expected for Microsoft: 21.4%
+Share Of Catalog =
+DIVIDE ( [Flaws], CALCULATE ( [Flaws], REMOVEFILTERS ( dim_product ) ) )
+
+// Header text that changes with the vendor slicer.
+Vendor Title =
+IF (
+    HASONEVALUE ( dim_product[vendor] ),
+    VALUES ( dim_product[vendor] ) & ": " & FORMAT ( [Flaws], "#,0" ) & " exploited flaws, "
+        & FORMAT ( [Ransomware Flaws], "#,0" ) & " used in ransomware",
+    "All vendors: " & FORMAT ( [Flaws], "#,0" ) & " exploited flaws"
+)
+
+
+// ===== Weaknesses (CWE) =====
+// One flaw can have several CWEs, so they sit in a bridge table. The relationship
+// from bridge to fact is single direction on purpose; CROSSFILTER turns on
+// two-way filtering only inside this measure, which keeps the rest of the model simple.
+// [Whole number]   Expected for CWE-20: 122
+Flaws By Weakness =
+CALCULATE (
+    [Flaws],
+    CROSSFILTER ( bridge_flaw_cwe[cve_id], fact_flaw[cve_id], BOTH )
+)
+
+
+// ===== EPSS over time (fact_epss_history) =====
+
+// Average across whichever flaws and dates are in the filter.
+// [Percentage, 1 decimal]   Expected at 2026-01-01: 54.5%
+History Avg EPSS =
+AVERAGE ( fact_epss_history[epss] )
+
+// Only scores from days when the flaw was already on CISA's list.
+// [Percentage, 1 decimal]
+History Avg EPSS Listed =
+CALCULATE ( [History Avg EPSS], fact_epss_history[in_kev_on_date] = 1 )
+
+// How many flaws have higher odds today than on the first snapshot (Jan 1, 2026).
+// SUMX walks fact_flaw row by row; CALCULATE inside it narrows the history to that flaw.
+// [Whole number]   Expected: 894 (687 fell; 1,581 flaws have both scores)
+Odds Rose Since First Snapshot =
+VAR FirstSnap =
+    CALCULATE ( MIN ( fact_epss_history[score_date] ), REMOVEFILTERS () )
+RETURN
+    SUMX (
+        fact_flaw,
+        VAR Before =
+            CALCULATE ( MAX ( fact_epss_history[epss] ), fact_epss_history[score_date] = FirstSnap )
+        RETURN
+            IF ( NOT ISBLANK ( Before ) && fact_flaw[epss] > Before, 1 )
+    )
+
+// Same pattern, the other direction.
+// [Whole number]   Expected: 687
+Odds Fell Since First Snapshot =
+VAR FirstSnap =
+    CALCULATE ( MIN ( fact_epss_history[score_date] ), REMOVEFILTERS () )
+RETURN
+    SUMX (
+        fact_flaw,
+        VAR Before =
+            CALCULATE ( MAX ( fact_epss_history[epss] ), fact_epss_history[score_date] = FirstSnap )
+        RETURN
+            IF ( NOT ISBLANK ( Before ) && fact_flaw[epss] < Before, 1 )
+    )
+
+// Flaws that have a score on the first snapshot and today. Rose + fell + unchanged = this.
+// [Whole number]   Expected: 1,581
+Scored Both Days =
+VAR FirstSnap =
+    CALCULATE ( MIN ( fact_epss_history[score_date] ), REMOVEFILTERS () )
+RETURN
+    SUMX (
+        fact_flaw,
+        VAR Before =
+            CALCULATE ( MAX ( fact_epss_history[epss] ), fact_epss_history[score_date] = FirstSnap )
+        RETURN
+            IF ( NOT ISBLANK ( Before ) && NOT ISBLANK ( fact_flaw[epss] ), 1 )
+    )
+
+
+// ===== Calculated columns (not measures) =====
+// These go on fact_flaw: select the table, Table tools > New column.
+
+// Colors the scatter chart on page 2.
+Risk Group =
+IF (
+    fact_flaw[epss] >= 0.5 && fact_flaw[cvss_severity] IN { "MEDIUM", "LOW" },
+    "Medium or low severity, odds 50%+",
+    "Everything else"
+)
+
+// Buckets for the "days to listing" chart on page 4.
+Listing Delay =
+VAR d = fact_flaw[days_published_to_added]
+RETURN
+    SWITCH (
+        TRUE (),
+        ISBLANK ( d ), "Unknown",
+        d <= 0, "Before or same day",
+        d <= 7, "1 to 7 days",
+        d <= 30, "8 to 30 days",
+        d <= 90, "31 to 90 days",
+        d <= 365, "91 to 365 days",
+        d <= 1825, "1 to 5 years",
+        "Over 5 years"
+    )
+
+// Sort order for Listing Delay (Column tools > Sort by column > Listing Delay Sort).
+Listing Delay Sort =
+VAR d = fact_flaw[days_published_to_added]
+RETURN
+    SWITCH (
+        TRUE (),
+        ISBLANK ( d ), 8,
+        d <= 0, 1,
+        d <= 7, 2,
+        d <= 30, 3,
+        d <= 90, 4,
+        d <= 365, 5,
+        d <= 1825, 6,
+        7
+    )

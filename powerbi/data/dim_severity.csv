@@ -1,0 +1,6 @@
+cvss_severity,severity_sort,cvss_low,cvss_high,cvss_range
+CRITICAL,1,9.0,10.0,9.0 to 10.0
+HIGH,2,7.0,8.9,7.0 to 8.9
+MEDIUM,3,4.0,6.9,4.0 to 6.9
+LOW,4,0.1,3.9,0.1 to 3.9
+NOT SCORED,5,,,No CVSS score from NVD
