@@ -1,0 +1,1427 @@
+cwe_id,cwe_name,cwe_type,mitre_status
+CWE-1,DEPRECATED: Location,Category,Deprecated
+CWE-2,7PK - Environment,Category,Draft
+CWE-3,DEPRECATED: Technology-specific Environment Issues,Category,Deprecated
+CWE-4,DEPRECATED: J2EE Environment Issues,Category,Deprecated
+CWE-5,J2EE Misconfiguration: Data Transmission Without Encryption,Weakness,Draft
+CWE-6,J2EE Misconfiguration: Insufficient Session-ID Length,Weakness,Incomplete
+CWE-7,J2EE Misconfiguration: Missing Custom Error Page,Weakness,Incomplete
+CWE-8,J2EE Misconfiguration: Entity Bean Declared Remote,Weakness,Incomplete
+CWE-9,J2EE Misconfiguration: Weak Access Permissions for EJB Methods,Weakness,Draft
+CWE-10,DEPRECATED: ASP.NET Environment Issues,Category,Deprecated
+CWE-11,ASP.NET Misconfiguration: Creating Debug Binary,Weakness,Draft
+CWE-12,ASP.NET Misconfiguration: Missing Custom Error Page,Weakness,Draft
+CWE-13,ASP.NET Misconfiguration: Password in Configuration File,Weakness,Draft
+CWE-14,Compiler Removal of Code to Clear Buffers,Weakness,Draft
+CWE-15,External Control of System or Configuration Setting,Weakness,Incomplete
+CWE-16,Configuration,Category,Obsolete
+CWE-17,DEPRECATED: Code,Category,Deprecated
+CWE-18,DEPRECATED: Source Code,Category,Deprecated
+CWE-19,Data Processing Errors,Category,Draft
+CWE-20,Improper Input Validation,Weakness,Stable
+CWE-21,DEPRECATED: Pathname Traversal and Equivalence Errors,Category,Deprecated
+CWE-22,Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),Weakness,Stable
+CWE-23,Relative Path Traversal,Weakness,Draft
+CWE-24,Path Traversal: '../filedir',Weakness,Incomplete
+CWE-25,Path Traversal: '/../filedir',Weakness,Incomplete
+CWE-26,Path Traversal: '/dir/../filename',Weakness,Draft
+CWE-27,Path Traversal: 'dir/../../filename',Weakness,Draft
+CWE-28,Path Traversal: '..\filedir',Weakness,Incomplete
+CWE-29,Path Traversal: '\..\filename',Weakness,Incomplete
+CWE-30,Path Traversal: '\dir\..\filename',Weakness,Draft
+CWE-31,Path Traversal: 'dir\..\..\filename',Weakness,Draft
+CWE-32,Path Traversal: '...' (Triple Dot),Weakness,Incomplete
+CWE-33,Path Traversal: '....' (Multiple Dot),Weakness,Incomplete
+CWE-34,Path Traversal: '....//',Weakness,Incomplete
+CWE-35,Path Traversal: '.../...//',Weakness,Incomplete
+CWE-36,Absolute Path Traversal,Weakness,Draft
+CWE-37,Path Traversal: '/absolute/pathname/here',Weakness,Draft
+CWE-38,Path Traversal: '\absolute\pathname\here',Weakness,Draft
+CWE-39,Path Traversal: 'C:dirname',Weakness,Draft
+CWE-40,Path Traversal: '\\UNC\share\name\' (Windows UNC Share),Weakness,Draft
+CWE-41,Improper Resolution of Path Equivalence,Weakness,Incomplete
+CWE-42,Path Equivalence: 'filename.' (Trailing Dot),Weakness,Incomplete
+CWE-43,Path Equivalence: 'filename....' (Multiple Trailing Dot),Weakness,Incomplete
+CWE-44,Path Equivalence: 'file.name' (Internal Dot),Weakness,Incomplete
+CWE-45,Path Equivalence: 'file...name' (Multiple Internal Dot),Weakness,Incomplete
+CWE-46,Path Equivalence: 'filename ' (Trailing Space),Weakness,Incomplete
+CWE-47,Path Equivalence: ' filename' (Leading Space),Weakness,Incomplete
+CWE-48,Path Equivalence: 'file name' (Internal Whitespace),Weakness,Incomplete
+CWE-49,Path Equivalence: 'filename/' (Trailing Slash),Weakness,Incomplete
+CWE-50,Path Equivalence: '//multiple/leading/slash',Weakness,Incomplete
+CWE-51,Path Equivalence: '/multiple//internal/slash',Weakness,Incomplete
+CWE-52,Path Equivalence: '/multiple/trailing/slash//',Weakness,Incomplete
+CWE-53,Path Equivalence: '\multiple\\internal\backslash',Weakness,Incomplete
+CWE-54,Path Equivalence: 'filedir\' (Trailing Backslash),Weakness,Incomplete
+CWE-55,Path Equivalence: '/./' (Single Dot Directory),Weakness,Incomplete
+CWE-56,Path Equivalence: 'filedir*' (Wildcard),Weakness,Incomplete
+CWE-57,Path Equivalence: 'fakedir/../realdir/filename',Weakness,Incomplete
+CWE-58,Path Equivalence: Windows 8.3 Filename,Weakness,Incomplete
+CWE-59,Improper Link Resolution Before File Access ('Link Following'),Weakness,Draft
+CWE-60,DEPRECATED: UNIX Path Link Problems,Category,Deprecated
+CWE-61,UNIX Symbolic Link (Symlink) Following,Weakness,Incomplete
+CWE-62,UNIX Hard Link,Weakness,Incomplete
+CWE-63,DEPRECATED: Windows Path Link Problems,Category,Deprecated
+CWE-64,Windows Shortcut Following (.LNK),Weakness,Incomplete
+CWE-65,Windows Hard Link,Weakness,Incomplete
+CWE-66,Improper Handling of File Names that Identify Virtual Resources,Weakness,Draft
+CWE-67,Improper Handling of Windows Device Names,Weakness,Incomplete
+CWE-68,DEPRECATED: Windows Virtual File Problems,Category,Deprecated
+CWE-69,Improper Handling of Windows ::DATA Alternate Data Stream,Weakness,Incomplete
+CWE-70,DEPRECATED: Mac Virtual File Problems,Category,Deprecated
+CWE-71,DEPRECATED: Apple '.DS_Store',Weakness,Deprecated
+CWE-72,Improper Handling of Apple HFS+ Alternate Data Stream Path,Weakness,Incomplete
+CWE-73,External Control of File Name or Path,Weakness,Draft
+CWE-74,Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection'),Weakness,Incomplete
+CWE-75,Failure to Sanitize Special Elements into a Different Plane (Special Element Injection),Weakness,Draft
+CWE-76,Improper Neutralization of Equivalent Special Elements,Weakness,Draft
+CWE-77,Improper Neutralization of Special Elements used in a Command ('Command Injection'),Weakness,Draft
+CWE-78,Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'),Weakness,Stable
+CWE-79,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Weakness,Stable
+CWE-80,Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS),Weakness,Incomplete
+CWE-81,Improper Neutralization of Script in an Error Message Web Page,Weakness,Incomplete
+CWE-82,Improper Neutralization of Script in Attributes of IMG Tags in a Web Page,Weakness,Incomplete
+CWE-83,Improper Neutralization of Script in Attributes in a Web Page,Weakness,Draft
+CWE-84,Improper Neutralization of Encoded URI Schemes in a Web Page,Weakness,Draft
+CWE-85,Doubled Character XSS Manipulations,Weakness,Draft
+CWE-86,Improper Neutralization of Invalid Characters in Identifiers in Web Pages,Weakness,Draft
+CWE-87,Improper Neutralization of Alternate XSS Syntax,Weakness,Draft
+CWE-88,Improper Neutralization of Argument Delimiters in a Command ('Argument Injection'),Weakness,Draft
+CWE-89,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),Weakness,Stable
+CWE-90,Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),Weakness,Draft
+CWE-91,XML Injection (aka Blind XPath Injection),Weakness,Draft
+CWE-92,DEPRECATED: Improper Sanitization of Custom Special Characters,Weakness,Deprecated
+CWE-93,Improper Neutralization of CRLF Sequences ('CRLF Injection'),Weakness,Draft
+CWE-94,Improper Control of Generation of Code ('Code Injection'),Weakness,Draft
+CWE-95,Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection'),Weakness,Incomplete
+CWE-96,Improper Neutralization of Directives in Statically Saved Code ('Static Code Injection'),Weakness,Draft
+CWE-97,Improper Neutralization of Server-Side Includes (SSI) Within a Web Page,Weakness,Draft
+CWE-98,Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion'),Weakness,Draft
+CWE-99,Improper Control of Resource Identifiers ('Resource Injection'),Weakness,Draft
+CWE-100,DEPRECATED: Technology-Specific Input Validation Problems,Category,Deprecated
+CWE-101,DEPRECATED: Struts Validation Problems,Category,Deprecated
+CWE-102,Struts: Duplicate Validation Forms,Weakness,Incomplete
+CWE-103,Struts: Incomplete validate() Method Definition,Weakness,Draft
+CWE-104,Struts: Form Bean Does Not Extend Validation Class,Weakness,Draft
+CWE-105,Struts: Form Field Without Validator,Weakness,Draft
+CWE-106,Struts: Plug-in Framework not in Use,Weakness,Draft
+CWE-107,Struts: Unused Validation Form,Weakness,Draft
+CWE-108,Struts: Unvalidated Action Form,Weakness,Incomplete
+CWE-109,Struts: Validator Turned Off,Weakness,Draft
+CWE-110,Struts: Validator Without Form Field,Weakness,Draft
+CWE-111,Direct Use of Unsafe JNI,Weakness,Draft
+CWE-112,Missing XML Validation,Weakness,Draft
+CWE-113,Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Request/Response Splitting'),Weakness,Incomplete
+CWE-114,Process Control,Weakness,Incomplete
+CWE-115,Misinterpretation of Input,Weakness,Incomplete
+CWE-116,Improper Encoding or Escaping of Output,Weakness,Draft
+CWE-117,Improper Output Neutralization for Logs,Weakness,Draft
+CWE-118,Incorrect Access of Indexable Resource ('Range Error'),Weakness,Incomplete
+CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer,Weakness,Stable
+CWE-120,Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),Weakness,Incomplete
+CWE-121,Stack-based Buffer Overflow,Weakness,Draft
+CWE-122,Heap-based Buffer Overflow,Weakness,Draft
+CWE-123,Write-what-where Condition,Weakness,Draft
+CWE-124,Buffer Underwrite ('Buffer Underflow'),Weakness,Incomplete
+CWE-125,Out-of-bounds Read,Weakness,Draft
+CWE-126,Buffer Over-read,Weakness,Draft
+CWE-127,Buffer Under-read,Weakness,Draft
+CWE-128,Wrap-around Error,Weakness,Incomplete
+CWE-129,Improper Validation of Array Index,Weakness,Draft
+CWE-130,Improper Handling of Length Parameter Inconsistency,Weakness,Incomplete
+CWE-131,Incorrect Calculation of Buffer Size,Weakness,Draft
+CWE-132,DEPRECATED: Miscalculated Null Termination,Weakness,Deprecated
+CWE-133,String Errors,Category,Draft
+CWE-134,Use of Externally-Controlled Format String,Weakness,Draft
+CWE-135,Incorrect Calculation of Multi-Byte String Length,Weakness,Draft
+CWE-136,Type Errors,Category,Draft
+CWE-137,Data Neutralization Issues,Category,Draft
+CWE-138,Improper Neutralization of Special Elements,Weakness,Draft
+CWE-139,DEPRECATED: General Special Element Problems,Category,Deprecated
+CWE-140,Improper Neutralization of Delimiters,Weakness,Draft
+CWE-141,Improper Neutralization of Parameter/Argument Delimiters,Weakness,Draft
+CWE-142,Improper Neutralization of Value Delimiters,Weakness,Draft
+CWE-143,Improper Neutralization of Record Delimiters,Weakness,Draft
+CWE-144,Improper Neutralization of Line Delimiters,Weakness,Draft
+CWE-145,Improper Neutralization of Section Delimiters,Weakness,Incomplete
+CWE-146,Improper Neutralization of Expression/Command Delimiters,Weakness,Incomplete
+CWE-147,Improper Neutralization of Input Terminators,Weakness,Draft
+CWE-148,Improper Neutralization of Input Leaders,Weakness,Draft
+CWE-149,Improper Neutralization of Quoting Syntax,Weakness,Draft
+CWE-150,"Improper Neutralization of Escape, Meta, or Control Sequences",Weakness,Incomplete
+CWE-151,Improper Neutralization of Comment Delimiters,Weakness,Draft
+CWE-152,Improper Neutralization of Macro Symbols,Weakness,Draft
+CWE-153,Improper Neutralization of Substitution Characters,Weakness,Draft
+CWE-154,Improper Neutralization of Variable Name Delimiters,Weakness,Incomplete
+CWE-155,Improper Neutralization of Wildcards or Matching Symbols,Weakness,Draft
+CWE-156,Improper Neutralization of Whitespace,Weakness,Draft
+CWE-157,Failure to Sanitize Paired Delimiters,Weakness,Draft
+CWE-158,Improper Neutralization of Null Byte or NUL Character,Weakness,Incomplete
+CWE-159,Improper Handling of Invalid Use of Special Elements,Weakness,Draft
+CWE-160,Improper Neutralization of Leading Special Elements,Weakness,Incomplete
+CWE-161,Improper Neutralization of Multiple Leading Special Elements,Weakness,Incomplete
+CWE-162,Improper Neutralization of Trailing Special Elements,Weakness,Incomplete
+CWE-163,Improper Neutralization of Multiple Trailing Special Elements,Weakness,Incomplete
+CWE-164,Improper Neutralization of Internal Special Elements,Weakness,Incomplete
+CWE-165,Improper Neutralization of Multiple Internal Special Elements,Weakness,Incomplete
+CWE-166,Improper Handling of Missing Special Element,Weakness,Draft
+CWE-167,Improper Handling of Additional Special Element,Weakness,Draft
+CWE-168,Improper Handling of Inconsistent Special Elements,Weakness,Draft
+CWE-169,DEPRECATED: Technology-Specific Special Elements,Category,Deprecated
+CWE-170,Improper Null Termination,Weakness,Incomplete
+CWE-171,"DEPRECATED: Cleansing, Canonicalization, and Comparison Errors",Category,Deprecated
+CWE-172,Encoding Error,Weakness,Draft
+CWE-173,Improper Handling of Alternate Encoding,Weakness,Draft
+CWE-174,Double Decoding of the Same Data,Weakness,Draft
+CWE-175,Improper Handling of Mixed Encoding,Weakness,Draft
+CWE-176,Improper Handling of Unicode Encoding,Weakness,Draft
+CWE-177,Improper Handling of URL Encoding (Hex Encoding),Weakness,Draft
+CWE-178,Improper Handling of Case Sensitivity,Weakness,Incomplete
+CWE-179,Incorrect Behavior Order: Early Validation,Weakness,Incomplete
+CWE-180,Incorrect Behavior Order: Validate Before Canonicalize,Weakness,Draft
+CWE-181,Incorrect Behavior Order: Validate Before Filter,Weakness,Draft
+CWE-182,Collapse of Data into Unsafe Value,Weakness,Draft
+CWE-183,Permissive List of Allowed Inputs,Weakness,Draft
+CWE-184,Incomplete List of Disallowed Inputs,Weakness,Draft
+CWE-185,Incorrect Regular Expression,Weakness,Draft
+CWE-186,Overly Restrictive Regular Expression,Weakness,Draft
+CWE-187,Partial String Comparison,Weakness,Incomplete
+CWE-188,Reliance on Data/Memory Layout,Weakness,Draft
+CWE-189,Numeric Errors,Category,Draft
+CWE-190,Integer Overflow or Wraparound,Weakness,Stable
+CWE-191,Integer Underflow (Wrap or Wraparound),Weakness,Draft
+CWE-192,Integer Coercion Error,Weakness,Incomplete
+CWE-193,Off-by-one Error,Weakness,Draft
+CWE-194,Unexpected Sign Extension,Weakness,Incomplete
+CWE-195,Signed to Unsigned Conversion Error,Weakness,Draft
+CWE-196,Unsigned to Signed Conversion Error,Weakness,Draft
+CWE-197,Numeric Truncation Error,Weakness,Incomplete
+CWE-198,Use of Incorrect Byte Ordering,Weakness,Draft
+CWE-199,Information Management Errors,Category,Draft
+CWE-200,Exposure of Sensitive Information to an Unauthorized Actor,Weakness,Draft
+CWE-201,Insertion of Sensitive Information Into Sent Data,Weakness,Draft
+CWE-202,Exposure of Sensitive Information Through Data Queries,Weakness,Draft
+CWE-203,Observable Discrepancy,Weakness,Incomplete
+CWE-204,Observable Response Discrepancy,Weakness,Incomplete
+CWE-205,Observable Behavioral Discrepancy,Weakness,Incomplete
+CWE-206,Observable Internal Behavioral Discrepancy,Weakness,Incomplete
+CWE-207,Observable Behavioral Discrepancy With Equivalent Products,Weakness,Draft
+CWE-208,Observable Timing Discrepancy,Weakness,Incomplete
+CWE-209,Generation of Error Message Containing Sensitive Information,Weakness,Draft
+CWE-210,Self-generated Error Message Containing Sensitive Information,Weakness,Draft
+CWE-211,Externally-Generated Error Message Containing Sensitive Information,Weakness,Incomplete
+CWE-212,Improper Removal of Sensitive Information Before Storage or Transfer,Weakness,Incomplete
+CWE-213,Exposure of Sensitive Information Due to Incompatible Policies,Weakness,Draft
+CWE-214,Invocation of Process Using Visible Sensitive Information,Weakness,Incomplete
+CWE-215,Insertion of Sensitive Information Into Debugging Code,Weakness,Draft
+CWE-216,DEPRECATED: Containment Errors (Container Errors),Weakness,Deprecated
+CWE-217,DEPRECATED: Failure to Protect Stored Data from Modification,Weakness,Deprecated
+CWE-218,DEPRECATED: Failure to provide confidentiality for stored data,Weakness,Deprecated
+CWE-219,Storage of File with Sensitive Data Under Web Root,Weakness,Draft
+CWE-220,Storage of File With Sensitive Data Under FTP Root,Weakness,Draft
+CWE-221,Information Loss or Omission,Weakness,Incomplete
+CWE-222,Truncation of Security-relevant Information,Weakness,Draft
+CWE-223,Omission of Security-relevant Information,Weakness,Draft
+CWE-224,Obscured Security-relevant Information by Alternate Name,Weakness,Incomplete
+CWE-225,DEPRECATED: General Information Management Problems,Weakness,Deprecated
+CWE-226,Sensitive Information in Resource Not Removed Before Reuse,Weakness,Draft
+CWE-227,7PK - API Abuse,Category,Draft
+CWE-228,Improper Handling of Syntactically Invalid Structure,Weakness,Incomplete
+CWE-229,Improper Handling of Values,Weakness,Incomplete
+CWE-230,Improper Handling of Missing Values,Weakness,Draft
+CWE-231,Improper Handling of Extra Values,Weakness,Draft
+CWE-232,Improper Handling of Undefined Values,Weakness,Draft
+CWE-233,Improper Handling of Parameters,Weakness,Incomplete
+CWE-234,Failure to Handle Missing Parameter,Weakness,Incomplete
+CWE-235,Improper Handling of Extra Parameters,Weakness,Draft
+CWE-236,Improper Handling of Undefined Parameters,Weakness,Draft
+CWE-237,Improper Handling of Structural Elements,Weakness,Incomplete
+CWE-238,Improper Handling of Incomplete Structural Elements,Weakness,Draft
+CWE-239,Failure to Handle Incomplete Element,Weakness,Draft
+CWE-240,Improper Handling of Inconsistent Structural Elements,Weakness,Draft
+CWE-241,Improper Handling of Unexpected Data Type,Weakness,Draft
+CWE-242,Use of Inherently Dangerous Function,Weakness,Draft
+CWE-243,Creation of chroot Jail Without Changing Working Directory,Weakness,Draft
+CWE-244,Improper Clearing of Heap Memory Before Release ('Heap Inspection'),Weakness,Draft
+CWE-245,J2EE Bad Practices: Direct Management of Connections,Weakness,Draft
+CWE-246,J2EE Bad Practices: Direct Use of Sockets,Weakness,Draft
+CWE-247,DEPRECATED: Reliance on DNS Lookups in a Security Decision,Weakness,Deprecated
+CWE-248,Uncaught Exception,Weakness,Draft
+CWE-249,DEPRECATED: Often Misused: Path Manipulation,Weakness,Deprecated
+CWE-250,Execution with Unnecessary Privileges,Weakness,Draft
+CWE-251,Often Misused: String Management,Category,Incomplete
+CWE-252,Unchecked Return Value,Weakness,Draft
+CWE-253,Incorrect Check of Function Return Value,Weakness,Incomplete
+CWE-254,7PK - Security Features,Category,Incomplete
+CWE-255,Credentials Management Errors,Category,Draft
+CWE-256,Plaintext Storage of a Password,Weakness,Incomplete
+CWE-257,Storing Passwords in a Recoverable Format,Weakness,Incomplete
+CWE-258,Empty Password in Configuration File,Weakness,Incomplete
+CWE-259,Use of Hard-coded Password,Weakness,Draft
+CWE-260,Password in Configuration File,Weakness,Incomplete
+CWE-261,Weak Encoding for Password,Weakness,Incomplete
+CWE-262,Not Using Password Aging,Weakness,Draft
+CWE-263,Password Aging with Long Expiration,Weakness,Draft
+CWE-264,"Permissions, Privileges, and Access Controls",Category,Obsolete
+CWE-265,Privilege Issues,Category,Incomplete
+CWE-266,Incorrect Privilege Assignment,Weakness,Draft
+CWE-267,Privilege Defined With Unsafe Actions,Weakness,Incomplete
+CWE-268,Privilege Chaining,Weakness,Draft
+CWE-269,Improper Privilege Management,Weakness,Draft
+CWE-270,Privilege Context Switching Error,Weakness,Draft
+CWE-271,Privilege Dropping / Lowering Errors,Weakness,Incomplete
+CWE-272,Least Privilege Violation,Weakness,Incomplete
+CWE-273,Improper Check for Dropped Privileges,Weakness,Incomplete
+CWE-274,Improper Handling of Insufficient Privileges,Weakness,Draft
+CWE-275,Permission Issues,Category,Draft
+CWE-276,Incorrect Default Permissions,Weakness,Draft
+CWE-277,Insecure Inherited Permissions,Weakness,Draft
+CWE-278,Insecure Preserved Inherited Permissions,Weakness,Incomplete
+CWE-279,Incorrect Execution-Assigned Permissions,Weakness,Draft
+CWE-280,Improper Handling of Insufficient Permissions or Privileges ,Weakness,Draft
+CWE-281,Improper Preservation of Permissions,Weakness,Draft
+CWE-282,Improper Ownership Management,Weakness,Draft
+CWE-283,Unverified Ownership,Weakness,Draft
+CWE-284,Improper Access Control,Weakness,Incomplete
+CWE-285,Improper Authorization,Weakness,Draft
+CWE-286,Incorrect User Management,Weakness,Incomplete
+CWE-287,Improper Authentication,Weakness,Draft
+CWE-288,Authentication Bypass Using an Alternate Path or Channel,Weakness,Incomplete
+CWE-289,Authentication Bypass by Alternate Name,Weakness,Incomplete
+CWE-290,Authentication Bypass by Spoofing,Weakness,Incomplete
+CWE-291,Reliance on IP Address for Authentication,Weakness,Incomplete
+CWE-292,DEPRECATED: Trusting Self-reported DNS Name,Weakness,Deprecated
+CWE-293,Using Referer Field for Authentication,Weakness,Draft
+CWE-294,Authentication Bypass by Capture-replay,Weakness,Incomplete
+CWE-295,Improper Certificate Validation,Weakness,Draft
+CWE-296,Improper Following of a Certificate's Chain of Trust,Weakness,Draft
+CWE-297,Improper Validation of Certificate with Host Mismatch,Weakness,Incomplete
+CWE-298,Improper Validation of Certificate Expiration,Weakness,Draft
+CWE-299,Improper Check for Certificate Revocation,Weakness,Draft
+CWE-300,Channel Accessible by Non-Endpoint,Weakness,Draft
+CWE-301,Reflection Attack in an Authentication Protocol,Weakness,Draft
+CWE-302,Authentication Bypass by Assumed-Immutable Data,Weakness,Incomplete
+CWE-303,Incorrect Implementation of Authentication Algorithm,Weakness,Draft
+CWE-304,Missing Critical Step in Authentication,Weakness,Draft
+CWE-305,Authentication Bypass by Primary Weakness,Weakness,Draft
+CWE-306,Missing Authentication for Critical Function,Weakness,Draft
+CWE-307,Improper Restriction of Excessive Authentication Attempts,Weakness,Draft
+CWE-308,Use of Single-factor Authentication,Weakness,Draft
+CWE-309,Use of Password System for Primary Authentication,Weakness,Draft
+CWE-310,Cryptographic Issues,Category,Draft
+CWE-311,Missing Encryption of Sensitive Data,Weakness,Draft
+CWE-312,Cleartext Storage of Sensitive Information,Weakness,Draft
+CWE-313,Cleartext Storage in a File or on Disk,Weakness,Draft
+CWE-314,Cleartext Storage in the Registry,Weakness,Draft
+CWE-315,Cleartext Storage of Sensitive Information in a Cookie,Weakness,Draft
+CWE-316,Cleartext Storage of Sensitive Information in Memory,Weakness,Draft
+CWE-317,Cleartext Storage of Sensitive Information in GUI,Weakness,Draft
+CWE-318,Cleartext Storage of Sensitive Information in Executable,Weakness,Draft
+CWE-319,Cleartext Transmission of Sensitive Information,Weakness,Draft
+CWE-320,Key Management Errors,Category,Obsolete
+CWE-321,Use of Hard-coded Cryptographic Key,Weakness,Draft
+CWE-322,Key Exchange without Entity Authentication,Weakness,Draft
+CWE-323,"Reusing a Nonce, Key Pair in Encryption",Weakness,Incomplete
+CWE-324,Use of a Key Past its Expiration Date,Weakness,Draft
+CWE-325,Missing Cryptographic Step,Weakness,Draft
+CWE-326,Inadequate Encryption Strength,Weakness,Draft
+CWE-327,Use of a Broken or Risky Cryptographic Algorithm,Weakness,Draft
+CWE-328,Use of Weak Hash,Weakness,Draft
+CWE-329,Generation of Predictable IV with CBC Mode,Weakness,Draft
+CWE-330,Use of Insufficiently Random Values,Weakness,Stable
+CWE-331,Insufficient Entropy,Weakness,Draft
+CWE-332,Insufficient Entropy in PRNG,Weakness,Draft
+CWE-333,Improper Handling of Insufficient Entropy in TRNG,Weakness,Draft
+CWE-334,Small Space of Random Values,Weakness,Draft
+CWE-335,Incorrect Usage of Seeds in Pseudo-Random Number Generator (PRNG),Weakness,Draft
+CWE-336,Same Seed in Pseudo-Random Number Generator (PRNG),Weakness,Draft
+CWE-337,Predictable Seed in Pseudo-Random Number Generator (PRNG),Weakness,Draft
+CWE-338,Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG),Weakness,Draft
+CWE-339,Small Seed Space in PRNG,Weakness,Draft
+CWE-340,Generation of Predictable Numbers or Identifiers,Weakness,Incomplete
+CWE-341,Predictable from Observable State,Weakness,Draft
+CWE-342,Predictable Exact Value from Previous Values,Weakness,Draft
+CWE-343,Predictable Value Range from Previous Values,Weakness,Draft
+CWE-344,Use of Invariant Value in Dynamically Changing Context,Weakness,Draft
+CWE-345,Insufficient Verification of Data Authenticity,Weakness,Draft
+CWE-346,Origin Validation Error,Weakness,Draft
+CWE-347,Improper Verification of Cryptographic Signature,Weakness,Draft
+CWE-348,Use of Less Trusted Source,Weakness,Draft
+CWE-349,Acceptance of Extraneous Untrusted Data With Trusted Data,Weakness,Draft
+CWE-350,Reliance on Reverse DNS Resolution for a Security-Critical Action,Weakness,Draft
+CWE-351,Insufficient Type Distinction,Weakness,Draft
+CWE-352,Cross-Site Request Forgery (CSRF),Weakness,Stable
+CWE-353,Missing Support for Integrity Check,Weakness,Draft
+CWE-354,Improper Validation of Integrity Check Value,Weakness,Draft
+CWE-355,User Interface Security Issues,Category,Draft
+CWE-356,Product UI does not Warn User of Unsafe Actions,Weakness,Incomplete
+CWE-357,Insufficient UI Warning of Dangerous Operations,Weakness,Draft
+CWE-358,Improperly Implemented Security Check for Standard,Weakness,Draft
+CWE-359,Exposure of Private Personal Information to an Unauthorized Actor,Weakness,Incomplete
+CWE-360,Trust of System Event Data,Weakness,Incomplete
+CWE-361,7PK - Time and State,Category,Incomplete
+CWE-362,Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),Weakness,Draft
+CWE-363,Race Condition Enabling Link Following,Weakness,Draft
+CWE-364,Signal Handler Race Condition,Weakness,Incomplete
+CWE-365,DEPRECATED: Race Condition in Switch,Weakness,Deprecated
+CWE-366,Race Condition within a Thread,Weakness,Draft
+CWE-367,Time-of-check Time-of-use (TOCTOU) Race Condition,Weakness,Incomplete
+CWE-368,Context Switching Race Condition,Weakness,Draft
+CWE-369,Divide By Zero,Weakness,Draft
+CWE-370,Missing Check for Certificate Revocation after Initial Check,Weakness,Draft
+CWE-371,State Issues,Category,Draft
+CWE-372,Incomplete Internal State Distinction,Weakness,Draft
+CWE-373,DEPRECATED: State Synchronization Error,Weakness,Deprecated
+CWE-374,Passing Mutable Objects to an Untrusted Method,Weakness,Draft
+CWE-375,Returning a Mutable Object to an Untrusted Caller,Weakness,Draft
+CWE-376,DEPRECATED: Temporary File Issues,Category,Deprecated
+CWE-377,Insecure Temporary File,Weakness,Incomplete
+CWE-378,Creation of Temporary File With Insecure Permissions,Weakness,Draft
+CWE-379,Creation of Temporary File in Directory with Insecure Permissions,Weakness,Incomplete
+CWE-380,DEPRECATED: Technology-Specific Time and State Issues,Category,Deprecated
+CWE-381,DEPRECATED: J2EE Time and State Issues,Category,Deprecated
+CWE-382,J2EE Bad Practices: Use of System.exit(),Weakness,Draft
+CWE-383,J2EE Bad Practices: Direct Use of Threads,Weakness,Draft
+CWE-384,Session Fixation,Weakness,Incomplete
+CWE-385,Covert Timing Channel,Weakness,Incomplete
+CWE-386,Symbolic Name not Mapping to Correct Object,Weakness,Draft
+CWE-387,Signal Errors,Category,Incomplete
+CWE-388,7PK - Errors,Category,Draft
+CWE-389,"Error Conditions, Return Values, Status Codes",Category,Incomplete
+CWE-390,Detection of Error Condition Without Action,Weakness,Draft
+CWE-391,Unchecked Error Condition,Weakness,Incomplete
+CWE-392,Missing Report of Error Condition,Weakness,Draft
+CWE-393,Return of Wrong Status Code,Weakness,Draft
+CWE-394,Unexpected Status Code or Return Value,Weakness,Draft
+CWE-395,Use of NullPointerException Catch to Detect NULL Pointer Dereference,Weakness,Draft
+CWE-396,Declaration of Catch for Generic Exception,Weakness,Draft
+CWE-397,Declaration of Throws for Generic Exception,Weakness,Draft
+CWE-398,7PK - Code Quality,Category,Draft
+CWE-399,Resource Management Errors,Category,Draft
+CWE-400,Uncontrolled Resource Consumption,Weakness,Draft
+CWE-401,Missing Release of Memory after Effective Lifetime,Weakness,Draft
+CWE-402,Transmission of Private Resources into a New Sphere ('Resource Leak'),Weakness,Draft
+CWE-403,Exposure of File Descriptor to Unintended Control Sphere ('File Descriptor Leak'),Weakness,Draft
+CWE-404,Improper Resource Shutdown or Release,Weakness,Draft
+CWE-405,Asymmetric Resource Consumption (Amplification),Weakness,Incomplete
+CWE-406,Insufficient Control of Network Message Volume (Network Amplification),Weakness,Incomplete
+CWE-407,Inefficient Algorithmic Complexity,Weakness,Incomplete
+CWE-408,Incorrect Behavior Order: Early Amplification,Weakness,Draft
+CWE-409,Improper Handling of Highly Compressed Data (Data Amplification),Weakness,Incomplete
+CWE-410,Insufficient Resource Pool,Weakness,Incomplete
+CWE-411,Resource Locking Problems,Category,Draft
+CWE-412,Unrestricted Externally Accessible Lock,Weakness,Incomplete
+CWE-413,Improper Resource Locking,Weakness,Draft
+CWE-414,Missing Lock Check,Weakness,Draft
+CWE-415,Double Free,Weakness,Draft
+CWE-416,Use After Free,Weakness,Stable
+CWE-417,Communication Channel Errors,Category,Draft
+CWE-418,DEPRECATED: Channel Errors,Category,Deprecated
+CWE-419,Unprotected Primary Channel,Weakness,Draft
+CWE-420,Unprotected Alternate Channel,Weakness,Draft
+CWE-421,Race Condition During Access to Alternate Channel,Weakness,Draft
+CWE-422,Unprotected Windows Messaging Channel ('Shatter'),Weakness,Draft
+CWE-423,DEPRECATED: Proxied Trusted Channel,Weakness,Deprecated
+CWE-424,Improper Protection of Alternate Path,Weakness,Draft
+CWE-425,Direct Request ('Forced Browsing'),Weakness,Incomplete
+CWE-426,Untrusted Search Path,Weakness,Stable
+CWE-427,Uncontrolled Search Path Element,Weakness,Draft
+CWE-428,Unquoted Search Path or Element,Weakness,Draft
+CWE-429,Handler Errors,Category,Draft
+CWE-430,Deployment of Wrong Handler,Weakness,Incomplete
+CWE-431,Missing Handler,Weakness,Draft
+CWE-432,Dangerous Signal Handler not Disabled During Sensitive Operations,Weakness,Draft
+CWE-433,Unparsed Raw Web Content Delivery,Weakness,Incomplete
+CWE-434,Unrestricted Upload of File with Dangerous Type,Weakness,Draft
+CWE-435,Improper Interaction Between Multiple Correctly-Behaving Entities,Weakness,Draft
+CWE-436,Interpretation Conflict,Weakness,Incomplete
+CWE-437,Incomplete Model of Endpoint Features,Weakness,Incomplete
+CWE-438,Behavioral Problems,Category,Draft
+CWE-439,Behavioral Change in New Version or Environment,Weakness,Draft
+CWE-440,Expected Behavior Violation,Weakness,Draft
+CWE-441,Unintended Proxy or Intermediary ('Confused Deputy'),Weakness,Draft
+CWE-442,DEPRECATED: Web Problems,Category,Deprecated
+CWE-443,DEPRECATED: HTTP response splitting,Weakness,Deprecated
+CWE-444,Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling'),Weakness,Incomplete
+CWE-445,DEPRECATED: User Interface Errors,Category,Deprecated
+CWE-446,UI Discrepancy for Security Feature,Weakness,Incomplete
+CWE-447,Unimplemented or Unsupported Feature in UI,Weakness,Draft
+CWE-448,Obsolete Feature in UI,Weakness,Draft
+CWE-449,The UI Performs the Wrong Action,Weakness,Incomplete
+CWE-450,Multiple Interpretations of UI Input,Weakness,Draft
+CWE-451,User Interface (UI) Misrepresentation of Critical Information,Weakness,Draft
+CWE-452,Initialization and Cleanup Errors,Category,Draft
+CWE-453,Insecure Default Variable Initialization,Weakness,Draft
+CWE-454,External Initialization of Trusted Variables or Data Stores,Weakness,Draft
+CWE-455,Non-exit on Failed Initialization,Weakness,Draft
+CWE-456,Missing Initialization of a Variable,Weakness,Draft
+CWE-457,Use of Uninitialized Variable,Weakness,Draft
+CWE-458,DEPRECATED: Incorrect Initialization,Weakness,Deprecated
+CWE-459,Incomplete Cleanup,Weakness,Draft
+CWE-460,Improper Cleanup on Thrown Exception,Weakness,Draft
+CWE-461,DEPRECATED: Data Structure Issues,Category,Deprecated
+CWE-462,Duplicate Key in Associative List (Alist),Weakness,Incomplete
+CWE-463,Deletion of Data Structure Sentinel,Weakness,Incomplete
+CWE-464,Addition of Data Structure Sentinel,Weakness,Incomplete
+CWE-465,Pointer Issues,Category,Draft
+CWE-466,Return of Pointer Value Outside of Expected Range,Weakness,Draft
+CWE-467,Use of sizeof() on a Pointer Type,Weakness,Draft
+CWE-468,Incorrect Pointer Scaling,Weakness,Incomplete
+CWE-469,Use of Pointer Subtraction to Determine Size,Weakness,Draft
+CWE-470,Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection'),Weakness,Draft
+CWE-471,Modification of Assumed-Immutable Data (MAID),Weakness,Draft
+CWE-472,External Control of Assumed-Immutable Web Parameter,Weakness,Draft
+CWE-473,PHP External Variable Modification,Weakness,Draft
+CWE-474,Use of Function with Inconsistent Implementations,Weakness,Draft
+CWE-475,Undefined Behavior for Input to API,Weakness,Incomplete
+CWE-476,NULL Pointer Dereference,Weakness,Stable
+CWE-477,Use of Obsolete Function,Weakness,Draft
+CWE-478,Missing Default Case in Multiple Condition Expression,Weakness,Draft
+CWE-479,Signal Handler Use of a Non-reentrant Function,Weakness,Draft
+CWE-480,Use of Incorrect Operator,Weakness,Draft
+CWE-481,Assigning instead of Comparing,Weakness,Draft
+CWE-482,Comparing instead of Assigning,Weakness,Draft
+CWE-483,Incorrect Block Delimitation,Weakness,Draft
+CWE-484,Omitted Break Statement in Switch,Weakness,Draft
+CWE-485,7PK - Encapsulation,Category,Draft
+CWE-486,Comparison of Classes by Name,Weakness,Draft
+CWE-487,Reliance on Package-level Scope,Weakness,Incomplete
+CWE-488,Exposure of Data Element to Wrong Session,Weakness,Draft
+CWE-489,Active Debug Code,Weakness,Draft
+CWE-490,DEPRECATED: Mobile Code Issues,Category,Deprecated
+CWE-491,Public cloneable() Method Without Final ('Object Hijack'),Weakness,Draft
+CWE-492,Use of Inner Class Containing Sensitive Data,Weakness,Draft
+CWE-493,Critical Public Variable Without Final Modifier,Weakness,Draft
+CWE-494,Download of Code Without Integrity Check,Weakness,Draft
+CWE-495,Private Data Structure Returned From A Public Method,Weakness,Draft
+CWE-496,Public Data Assigned to Private Array-Typed Field,Weakness,Incomplete
+CWE-497,Exposure of Sensitive System Information to an Unauthorized Control Sphere,Weakness,Incomplete
+CWE-498,Cloneable Class Containing Sensitive Information,Weakness,Draft
+CWE-499,Serializable Class Containing Sensitive Data,Weakness,Draft
+CWE-500,Public Static Field Not Marked Final,Weakness,Draft
+CWE-501,Trust Boundary Violation,Weakness,Draft
+CWE-502,Deserialization of Untrusted Data,Weakness,Draft
+CWE-503,DEPRECATED: Byte/Object Code,Category,Deprecated
+CWE-504,DEPRECATED: Motivation/Intent,Category,Deprecated
+CWE-505,DEPRECATED: Intentionally Introduced Weakness,Category,Deprecated
+CWE-506,Embedded Malicious Code,Weakness,Incomplete
+CWE-507,Trojan Horse,Weakness,Incomplete
+CWE-508,Non-Replicating Malicious Code,Weakness,Incomplete
+CWE-509,Replicating Malicious Code (Virus or Worm),Weakness,Incomplete
+CWE-510,Trapdoor,Weakness,Incomplete
+CWE-511,Logic/Time Bomb,Weakness,Incomplete
+CWE-512,Spyware,Weakness,Incomplete
+CWE-513,DEPRECATED: Intentionally Introduced Nonmalicious Weakness,Category,Deprecated
+CWE-514,Covert Channel,Weakness,Incomplete
+CWE-515,Covert Storage Channel,Weakness,Incomplete
+CWE-516,DEPRECATED: Covert Timing Channel,Weakness,Deprecated
+CWE-517,"DEPRECATED: Other Intentional, Nonmalicious Weakness",Category,Deprecated
+CWE-518,DEPRECATED: Inadvertently Introduced Weakness,Category,Deprecated
+CWE-519,DEPRECATED: .NET Environment Issues,Category,Deprecated
+CWE-520,.NET Misconfiguration: Use of Impersonation,Weakness,Incomplete
+CWE-521,Weak Password Requirements,Weakness,Draft
+CWE-522,Insufficiently Protected Credentials,Weakness,Incomplete
+CWE-523,Unprotected Transport of Credentials,Weakness,Incomplete
+CWE-524,Use of Cache Containing Sensitive Information,Weakness,Incomplete
+CWE-525,Use of Web Browser Cache Containing Sensitive Information,Weakness,Incomplete
+CWE-526,Cleartext Storage of Sensitive Information in an Environment Variable,Weakness,Incomplete
+CWE-527,Exposure of Version-Control Repository to an Unauthorized Control Sphere,Weakness,Incomplete
+CWE-528,Exposure of Core Dump File to an Unauthorized Control Sphere,Weakness,Draft
+CWE-529,Exposure of Access Control List Files to an Unauthorized Control Sphere,Weakness,Incomplete
+CWE-530,Exposure of Backup File to an Unauthorized Control Sphere,Weakness,Incomplete
+CWE-531,Inclusion of Sensitive Information in Test Code,Weakness,Incomplete
+CWE-532,Insertion of Sensitive Information into Log File,Weakness,Incomplete
+CWE-533,DEPRECATED: Information Exposure Through Server Log Files,Weakness,Deprecated
+CWE-534,DEPRECATED: Information Exposure Through Debug Log Files,Weakness,Deprecated
+CWE-535,Exposure of Information Through Shell Error Message,Weakness,Incomplete
+CWE-536,Servlet Runtime Error Message Containing Sensitive Information,Weakness,Incomplete
+CWE-537,Java Runtime Error Message Containing Sensitive Information,Weakness,Incomplete
+CWE-538,Insertion of Sensitive Information into Externally-Accessible File or Directory,Weakness,Draft
+CWE-539,Use of Persistent Cookies Containing Sensitive Information,Weakness,Incomplete
+CWE-540,Inclusion of Sensitive Information in Source Code,Weakness,Incomplete
+CWE-541,Inclusion of Sensitive Information in an Include File,Weakness,Incomplete
+CWE-542,DEPRECATED: Information Exposure Through Cleanup Log Files,Weakness,Deprecated
+CWE-543,Use of Singleton Pattern Without Synchronization in a Multithreaded Context,Weakness,Incomplete
+CWE-544,Missing Standardized Error Handling Mechanism,Weakness,Draft
+CWE-545,DEPRECATED: Use of Dynamic Class Loading,Weakness,Deprecated
+CWE-546,Suspicious Comment,Weakness,Draft
+CWE-547,"Use of Hard-coded, Security-relevant Constants",Weakness,Draft
+CWE-548,Exposure of Information Through Directory Listing,Weakness,Draft
+CWE-549,Missing Password Field Masking,Weakness,Draft
+CWE-550,Server-generated Error Message Containing Sensitive Information,Weakness,Incomplete
+CWE-551,Incorrect Behavior Order: Authorization Before Parsing and Canonicalization,Weakness,Incomplete
+CWE-552,Files or Directories Accessible to External Parties,Weakness,Draft
+CWE-553,Command Shell in Externally Accessible Directory,Weakness,Incomplete
+CWE-554,ASP.NET Misconfiguration: Not Using Input Validation Framework,Weakness,Draft
+CWE-555,J2EE Misconfiguration: Plaintext Password in Configuration File,Weakness,Draft
+CWE-556,ASP.NET Misconfiguration: Use of Identity Impersonation,Weakness,Incomplete
+CWE-557,Concurrency Issues,Category,Draft
+CWE-558,Use of getlogin() in Multithreaded Application,Weakness,Draft
+CWE-559,DEPRECATED: Often Misused: Arguments and Parameters,Category,Deprecated
+CWE-560,Use of umask() with chmod-style Argument,Weakness,Draft
+CWE-561,Dead Code,Weakness,Draft
+CWE-562,Return of Stack Variable Address,Weakness,Draft
+CWE-563,Assignment to Variable without Use,Weakness,Draft
+CWE-564,SQL Injection: Hibernate,Weakness,Incomplete
+CWE-565,Reliance on Cookies without Validation and Integrity Checking,Weakness,Incomplete
+CWE-566,Authorization Bypass Through User-Controlled SQL Primary Key,Weakness,Incomplete
+CWE-567,Unsynchronized Access to Shared Data in a Multithreaded Context,Weakness,Draft
+CWE-568,finalize() Method Without super.finalize(),Weakness,Draft
+CWE-569,Expression Issues,Category,Draft
+CWE-570,Expression is Always False,Weakness,Draft
+CWE-571,Expression is Always True,Weakness,Draft
+CWE-572,Call to Thread run() instead of start(),Weakness,Draft
+CWE-573,Improper Following of Specification by Caller,Weakness,Draft
+CWE-574,EJB Bad Practices: Use of Synchronization Primitives,Weakness,Draft
+CWE-575,EJB Bad Practices: Use of AWT Swing,Weakness,Draft
+CWE-576,EJB Bad Practices: Use of Java I/O,Weakness,Draft
+CWE-577,EJB Bad Practices: Use of Sockets,Weakness,Draft
+CWE-578,EJB Bad Practices: Use of Class Loader,Weakness,Draft
+CWE-579,J2EE Bad Practices: Non-serializable Object Stored in Session,Weakness,Draft
+CWE-580,clone() Method Without super.clone(),Weakness,Draft
+CWE-581,Object Model Violation: Just One of Equals and Hashcode Defined,Weakness,Draft
+CWE-582,"Array Declared Public, Final, and Static",Weakness,Draft
+CWE-583,finalize() Method Declared Public,Weakness,Incomplete
+CWE-584,Return Inside Finally Block,Weakness,Draft
+CWE-585,Empty Synchronized Block,Weakness,Draft
+CWE-586,Explicit Call to Finalize(),Weakness,Draft
+CWE-587,Assignment of a Fixed Address to a Pointer,Weakness,Draft
+CWE-588,Attempt to Access Child of a Non-structure Pointer,Weakness,Incomplete
+CWE-589,Call to Non-ubiquitous API,Weakness,Incomplete
+CWE-590,Free of Memory not on the Heap,Weakness,Incomplete
+CWE-591,Sensitive Data Storage in Improperly Locked Memory,Weakness,Draft
+CWE-592,DEPRECATED: Authentication Bypass Issues,Weakness,Deprecated
+CWE-593,Authentication Bypass: OpenSSL CTX Object Modified after SSL Objects are Created,Weakness,Draft
+CWE-594,J2EE Framework: Saving Unserializable Objects to Disk,Weakness,Incomplete
+CWE-595,Comparison of Object References Instead of Object Contents,Weakness,Incomplete
+CWE-596,DEPRECATED: Incorrect Semantic Object Comparison,Weakness,Deprecated
+CWE-597,Use of Wrong Operator in String Comparison,Weakness,Draft
+CWE-598,Use of GET Request Method With Sensitive Query Strings,Weakness,Draft
+CWE-599,Missing Validation of OpenSSL Certificate,Weakness,Incomplete
+CWE-600,Uncaught Exception in Servlet ,Weakness,Draft
+CWE-601,URL Redirection to Untrusted Site ('Open Redirect'),Weakness,Draft
+CWE-602,Client-Side Enforcement of Server-Side Security,Weakness,Draft
+CWE-603,Use of Client-Side Authentication,Weakness,Draft
+CWE-604,Deprecated Entries,View,Draft
+CWE-605,Multiple Binds to the Same Port,Weakness,Draft
+CWE-606,Unchecked Input for Loop Condition,Weakness,Draft
+CWE-607,Public Static Final Field References Mutable Object,Weakness,Draft
+CWE-608,Struts: Non-private Field in ActionForm Class,Weakness,Draft
+CWE-609,Double-Checked Locking,Weakness,Draft
+CWE-610,Externally Controlled Reference to a Resource in Another Sphere,Weakness,Draft
+CWE-611,Improper Restriction of XML External Entity Reference,Weakness,Draft
+CWE-612,Improper Authorization of Index Containing Sensitive Information,Weakness,Draft
+CWE-613,Insufficient Session Expiration,Weakness,Incomplete
+CWE-614,Sensitive Cookie in HTTPS Session Without 'Secure' Attribute,Weakness,Draft
+CWE-615,Inclusion of Sensitive Information in Source Code Comments,Weakness,Incomplete
+CWE-616,Incomplete Identification of Uploaded File Variables (PHP),Weakness,Incomplete
+CWE-617,Reachable Assertion,Weakness,Draft
+CWE-618,Exposed Unsafe ActiveX Method,Weakness,Incomplete
+CWE-619,Dangling Database Cursor ('Cursor Injection'),Weakness,Incomplete
+CWE-620,Unverified Password Change,Weakness,Draft
+CWE-621,Variable Extraction Error,Weakness,Incomplete
+CWE-622,Improper Validation of Function Hook Arguments,Weakness,Draft
+CWE-623,Unsafe ActiveX Control Marked Safe For Scripting,Weakness,Draft
+CWE-624,Executable Regular Expression Error,Weakness,Incomplete
+CWE-625,Permissive Regular Expression,Weakness,Draft
+CWE-626,Null Byte Interaction Error (Poison Null Byte),Weakness,Draft
+CWE-627,Dynamic Variable Evaluation,Weakness,Incomplete
+CWE-628,Function Call with Incorrectly Specified Arguments,Weakness,Draft
+CWE-629,Weaknesses in OWASP Top Ten (2007),View,Obsolete
+CWE-630,DEPRECATED: Weaknesses Examined by SAMATE,View,Deprecated
+CWE-631,DEPRECATED: Resource-specific Weaknesses,View,Deprecated
+CWE-632,DEPRECATED: Weaknesses that Affect Files or Directories,Category,Deprecated
+CWE-633,DEPRECATED: Weaknesses that Affect Memory,Category,Deprecated
+CWE-634,DEPRECATED: Weaknesses that Affect System Processes,Category,Deprecated
+CWE-635,Weaknesses Originally Used by NVD from 2008 to 2016,View,Obsolete
+CWE-636,Not Failing Securely ('Failing Open'),Weakness,Draft
+CWE-637,Unnecessary Complexity in Protection Mechanism (Not Using 'Economy of Mechanism'),Weakness,Draft
+CWE-638,Not Using Complete Mediation,Weakness,Draft
+CWE-639,Authorization Bypass Through User-Controlled Key,Weakness,Incomplete
+CWE-640,Weak Password Recovery Mechanism for Forgotten Password,Weakness,Incomplete
+CWE-641,Improper Restriction of Names for Files and Other Resources,Weakness,Incomplete
+CWE-642,External Control of Critical State Data,Weakness,Draft
+CWE-643,Improper Neutralization of Data within XPath Expressions ('XPath Injection'),Weakness,Incomplete
+CWE-644,Improper Neutralization of HTTP Headers for Scripting Syntax,Weakness,Incomplete
+CWE-645,Overly Restrictive Account Lockout Mechanism,Weakness,Incomplete
+CWE-646,Reliance on File Name or Extension of Externally-Supplied File,Weakness,Incomplete
+CWE-647,Use of Non-Canonical URL Paths for Authorization Decisions,Weakness,Incomplete
+CWE-648,Incorrect Use of Privileged APIs,Weakness,Incomplete
+CWE-649,Reliance on Obfuscation or Encryption of Security-Relevant Inputs without Integrity Checking,Weakness,Incomplete
+CWE-650,Trusting HTTP Permission Methods on the Server Side,Weakness,Incomplete
+CWE-651,Exposure of WSDL File Containing Sensitive Information,Weakness,Incomplete
+CWE-652,Improper Neutralization of Data within XQuery Expressions ('XQuery Injection'),Weakness,Incomplete
+CWE-653,Improper Isolation or Compartmentalization,Weakness,Draft
+CWE-654,Reliance on a Single Factor in a Security Decision,Weakness,Draft
+CWE-655,Insufficient Psychological Acceptability,Weakness,Draft
+CWE-656,Reliance on Security Through Obscurity,Weakness,Draft
+CWE-657,Violation of Secure Design Principles,Weakness,Draft
+CWE-658,Weaknesses in Software Written in C,View,Draft
+CWE-659,Weaknesses in Software Written in C++,View,Draft
+CWE-660,Weaknesses in Software Written in Java,View,Draft
+CWE-661,Weaknesses in Software Written in PHP,View,Draft
+CWE-662,Improper Synchronization,Weakness,Draft
+CWE-663,Use of a Non-reentrant Function in a Concurrent Context,Weakness,Draft
+CWE-664,Improper Control of a Resource Through its Lifetime,Weakness,Draft
+CWE-665,Improper Initialization,Weakness,Draft
+CWE-666,Operation on Resource in Wrong Phase of Lifetime,Weakness,Draft
+CWE-667,Improper Locking,Weakness,Draft
+CWE-668,Exposure of Resource to Wrong Sphere,Weakness,Draft
+CWE-669,Incorrect Resource Transfer Between Spheres,Weakness,Draft
+CWE-670,Always-Incorrect Control Flow Implementation,Weakness,Draft
+CWE-671,Lack of Administrator Control over Security,Weakness,Draft
+CWE-672,Operation on a Resource after Expiration or Release,Weakness,Draft
+CWE-673,External Influence of Sphere Definition,Weakness,Draft
+CWE-674,Uncontrolled Recursion,Weakness,Draft
+CWE-675,Multiple Operations on Resource in Single-Operation Context,Weakness,Draft
+CWE-676,Use of Potentially Dangerous Function,Weakness,Draft
+CWE-677,Weakness Base Elements,View,Draft
+CWE-678,Composites,View,Draft
+CWE-679,DEPRECATED: Chain Elements,View,Deprecated
+CWE-680,Integer Overflow to Buffer Overflow,Weakness,Draft
+CWE-681,Incorrect Conversion between Numeric Types,Weakness,Draft
+CWE-682,Incorrect Calculation,Weakness,Draft
+CWE-683,Function Call With Incorrect Order of Arguments,Weakness,Draft
+CWE-684,Incorrect Provision of Specified Functionality,Weakness,Draft
+CWE-685,Function Call With Incorrect Number of Arguments,Weakness,Draft
+CWE-686,Function Call With Incorrect Argument Type,Weakness,Draft
+CWE-687,Function Call With Incorrectly Specified Argument Value,Weakness,Draft
+CWE-688,Function Call With Incorrect Variable or Reference as Argument,Weakness,Draft
+CWE-689,Permission Race Condition During Resource Copy,Weakness,Draft
+CWE-690,Unchecked Return Value to NULL Pointer Dereference,Weakness,Draft
+CWE-691,Insufficient Control Flow Management,Weakness,Draft
+CWE-692,Incomplete Denylist to Cross-Site Scripting,Weakness,Draft
+CWE-693,Protection Mechanism Failure,Weakness,Draft
+CWE-694,Use of Multiple Resources with Duplicate Identifier,Weakness,Incomplete
+CWE-695,Use of Low-Level Functionality,Weakness,Incomplete
+CWE-696,Incorrect Behavior Order,Weakness,Incomplete
+CWE-697,Incorrect Comparison,Weakness,Incomplete
+CWE-698,Execution After Redirect (EAR),Weakness,Incomplete
+CWE-699,Software Development,View,Draft
+CWE-700,Seven Pernicious Kingdoms,View,Incomplete
+CWE-701,Weaknesses Introduced During Design,View,Incomplete
+CWE-702,Weaknesses Introduced During Implementation,View,Incomplete
+CWE-703,Improper Check or Handling of Exceptional Conditions,Weakness,Incomplete
+CWE-704,Incorrect Type Conversion or Cast,Weakness,Incomplete
+CWE-705,Incorrect Control Flow Scoping,Weakness,Incomplete
+CWE-706,Use of Incorrectly-Resolved Name or Reference,Weakness,Incomplete
+CWE-707,Improper Neutralization,Weakness,Incomplete
+CWE-708,Incorrect Ownership Assignment,Weakness,Incomplete
+CWE-709,Named Chains,View,Incomplete
+CWE-710,Improper Adherence to Coding Standards,Weakness,Incomplete
+CWE-711,Weaknesses in OWASP Top Ten (2004),View,Obsolete
+CWE-712,OWASP Top Ten 2007 Category A1 - Cross Site Scripting (XSS),Category,Obsolete
+CWE-713,OWASP Top Ten 2007 Category A2 - Injection Flaws,Category,Obsolete
+CWE-714,OWASP Top Ten 2007 Category A3 - Malicious File Execution,Category,Obsolete
+CWE-715,OWASP Top Ten 2007 Category A4 - Insecure Direct Object Reference,Category,Obsolete
+CWE-716,OWASP Top Ten 2007 Category A5 - Cross Site Request Forgery (CSRF),Category,Obsolete
+CWE-717,OWASP Top Ten 2007 Category A6 - Information Leakage and Improper Error Handling,Category,Obsolete
+CWE-718,OWASP Top Ten 2007 Category A7 - Broken Authentication and Session Management,Category,Obsolete
+CWE-719,OWASP Top Ten 2007 Category A8 - Insecure Cryptographic Storage,Category,Obsolete
+CWE-720,OWASP Top Ten 2007 Category A9 - Insecure Communications,Category,Obsolete
+CWE-721,OWASP Top Ten 2007 Category A10 - Failure to Restrict URL Access,Category,Obsolete
+CWE-722,OWASP Top Ten 2004 Category A1 - Unvalidated Input,Category,Obsolete
+CWE-723,OWASP Top Ten 2004 Category A2 - Broken Access Control,Category,Obsolete
+CWE-724,OWASP Top Ten 2004 Category A3 - Broken Authentication and Session Management,Category,Obsolete
+CWE-725,OWASP Top Ten 2004 Category A4 - Cross-Site Scripting (XSS) Flaws,Category,Obsolete
+CWE-726,OWASP Top Ten 2004 Category A5 - Buffer Overflows,Category,Obsolete
+CWE-727,OWASP Top Ten 2004 Category A6 - Injection Flaws,Category,Obsolete
+CWE-728,OWASP Top Ten 2004 Category A7 - Improper Error Handling,Category,Obsolete
+CWE-729,OWASP Top Ten 2004 Category A8 - Insecure Storage,Category,Obsolete
+CWE-730,OWASP Top Ten 2004 Category A9 - Denial of Service,Category,Obsolete
+CWE-731,OWASP Top Ten 2004 Category A10 - Insecure Configuration Management,Category,Obsolete
+CWE-732,Incorrect Permission Assignment for Critical Resource,Weakness,Draft
+CWE-733,Compiler Optimization Removal or Modification of Security-critical Code,Weakness,Incomplete
+CWE-734,Weaknesses Addressed by the CERT C Secure Coding Standard (2008),View,Obsolete
+CWE-735,CERT C Secure Coding Standard (2008) Chapter 2 - Preprocessor (PRE),Category,Obsolete
+CWE-736,CERT C Secure Coding Standard (2008) Chapter 3 - Declarations and Initialization (DCL),Category,Obsolete
+CWE-737,CERT C Secure Coding Standard (2008) Chapter 4 - Expressions (EXP),Category,Obsolete
+CWE-738,CERT C Secure Coding Standard (2008) Chapter 5 - Integers (INT),Category,Obsolete
+CWE-739,CERT C Secure Coding Standard (2008) Chapter 6 - Floating Point (FLP),Category,Obsolete
+CWE-740,CERT C Secure Coding Standard (2008) Chapter 7 - Arrays (ARR),Category,Obsolete
+CWE-741,CERT C Secure Coding Standard (2008) Chapter 8 - Characters and Strings (STR),Category,Obsolete
+CWE-742,CERT C Secure Coding Standard (2008) Chapter 9 - Memory Management (MEM),Category,Obsolete
+CWE-743,CERT C Secure Coding Standard (2008) Chapter 10 - Input Output (FIO),Category,Obsolete
+CWE-744,CERT C Secure Coding Standard (2008) Chapter 11 - Environment (ENV),Category,Obsolete
+CWE-745,CERT C Secure Coding Standard (2008) Chapter 12 - Signals (SIG),Category,Obsolete
+CWE-746,CERT C Secure Coding Standard (2008) Chapter 13 - Error Handling (ERR),Category,Obsolete
+CWE-747,CERT C Secure Coding Standard (2008) Chapter 14 - Miscellaneous (MSC),Category,Obsolete
+CWE-748,CERT C Secure Coding Standard (2008) Appendix - POSIX (POS),Category,Obsolete
+CWE-749,Exposed Dangerous Method or Function,Weakness,Incomplete
+CWE-750,Weaknesses in the 2009 CWE/SANS Top 25 Most Dangerous Programming Errors,View,Obsolete
+CWE-751,2009 Top 25 - Insecure Interaction Between Components,Category,Obsolete
+CWE-752,2009 Top 25 - Risky Resource Management,Category,Obsolete
+CWE-753,2009 Top 25 - Porous Defenses,Category,Obsolete
+CWE-754,Improper Check for Unusual or Exceptional Conditions,Weakness,Incomplete
+CWE-755,Improper Handling of Exceptional Conditions,Weakness,Incomplete
+CWE-756,Missing Custom Error Page,Weakness,Incomplete
+CWE-757,Selection of Less-Secure Algorithm During Negotiation ('Algorithm Downgrade'),Weakness,Incomplete
+CWE-758,"Reliance on Undefined, Unspecified, or Implementation-Defined Behavior",Weakness,Incomplete
+CWE-759,Use of a One-Way Hash without a Salt,Weakness,Incomplete
+CWE-760,Use of a One-Way Hash with a Predictable Salt,Weakness,Incomplete
+CWE-761,Free of Pointer not at Start of Buffer,Weakness,Incomplete
+CWE-762,Mismatched Memory Management Routines,Weakness,Incomplete
+CWE-763,Release of Invalid Pointer or Reference,Weakness,Incomplete
+CWE-764,Multiple Locks of a Critical Resource,Weakness,Incomplete
+CWE-765,Multiple Unlocks of a Critical Resource,Weakness,Incomplete
+CWE-766,Critical Data Element Declared Public,Weakness,Incomplete
+CWE-767,Access to Critical Private Variable via Public Method,Weakness,Incomplete
+CWE-768,Incorrect Short Circuit Evaluation,Weakness,Incomplete
+CWE-769,DEPRECATED: Uncontrolled File Descriptor Consumption,Weakness,Deprecated
+CWE-770,Allocation of Resources Without Limits or Throttling,Weakness,Incomplete
+CWE-771,Missing Reference to Active Allocated Resource,Weakness,Incomplete
+CWE-772,Missing Release of Resource after Effective Lifetime,Weakness,Draft
+CWE-773,Missing Reference to Active File Descriptor or Handle,Weakness,Incomplete
+CWE-774,Allocation of File Descriptors or Handles Without Limits or Throttling,Weakness,Incomplete
+CWE-775,Missing Release of File Descriptor or Handle after Effective Lifetime,Weakness,Incomplete
+CWE-776,Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),Weakness,Draft
+CWE-777,Regular Expression without Anchors,Weakness,Incomplete
+CWE-778,Insufficient Logging,Weakness,Draft
+CWE-779,Logging of Excessive Data,Weakness,Draft
+CWE-780,Use of RSA Algorithm without OAEP,Weakness,Incomplete
+CWE-781,Improper Address Validation in IOCTL with METHOD_NEITHER I/O Control Code,Weakness,Draft
+CWE-782,Exposed IOCTL with Insufficient Access Control,Weakness,Draft
+CWE-783,Operator Precedence Logic Error,Weakness,Draft
+CWE-784,Reliance on Cookies without Validation and Integrity Checking in a Security Decision,Weakness,Draft
+CWE-785,Use of Path Manipulation Function without Maximum-sized Buffer,Weakness,Incomplete
+CWE-786,Access of Memory Location Before Start of Buffer,Weakness,Incomplete
+CWE-787,Out-of-bounds Write,Weakness,Draft
+CWE-788,Access of Memory Location After End of Buffer,Weakness,Incomplete
+CWE-789,Memory Allocation with Excessive Size Value,Weakness,Draft
+CWE-790,Improper Filtering of Special Elements,Weakness,Incomplete
+CWE-791,Incomplete Filtering of Special Elements,Weakness,Incomplete
+CWE-792,Incomplete Filtering of One or More Instances of Special Elements,Weakness,Incomplete
+CWE-793,Only Filtering One Instance of a Special Element,Weakness,Incomplete
+CWE-794,Incomplete Filtering of Multiple Instances of Special Elements,Weakness,Incomplete
+CWE-795,Only Filtering Special Elements at a Specified Location,Weakness,Incomplete
+CWE-796,Only Filtering Special Elements Relative to a Marker,Weakness,Incomplete
+CWE-797,Only Filtering Special Elements at an Absolute Position,Weakness,Incomplete
+CWE-798,Use of Hard-coded Credentials,Weakness,Draft
+CWE-799,Improper Control of Interaction Frequency,Weakness,Incomplete
+CWE-800,Weaknesses in the 2010 CWE/SANS Top 25 Most Dangerous Programming Errors,View,Obsolete
+CWE-801,2010 Top 25 - Insecure Interaction Between Components,Category,Obsolete
+CWE-802,2010 Top 25 - Risky Resource Management,Category,Obsolete
+CWE-803,2010 Top 25 - Porous Defenses,Category,Obsolete
+CWE-804,Guessable CAPTCHA,Weakness,Incomplete
+CWE-805,Buffer Access with Incorrect Length Value,Weakness,Incomplete
+CWE-806,Buffer Access Using Size of Source Buffer,Weakness,Incomplete
+CWE-807,Reliance on Untrusted Inputs in a Security Decision,Weakness,Incomplete
+CWE-808,2010 Top 25 - Weaknesses On the Cusp,Category,Obsolete
+CWE-809,Weaknesses in OWASP Top Ten (2010),View,Obsolete
+CWE-810,OWASP Top Ten 2010 Category A1 - Injection,Category,Obsolete
+CWE-811,OWASP Top Ten 2010 Category A2 - Cross-Site Scripting (XSS),Category,Obsolete
+CWE-812,OWASP Top Ten 2010 Category A3 - Broken Authentication and Session Management,Category,Obsolete
+CWE-813,OWASP Top Ten 2010 Category A4 - Insecure Direct Object References,Category,Obsolete
+CWE-814,OWASP Top Ten 2010 Category A5 - Cross-Site Request Forgery(CSRF),Category,Obsolete
+CWE-815,OWASP Top Ten 2010 Category A6 - Security Misconfiguration,Category,Obsolete
+CWE-816,OWASP Top Ten 2010 Category A7 - Insecure Cryptographic Storage,Category,Obsolete
+CWE-817,OWASP Top Ten 2010 Category A8 - Failure to Restrict URL Access,Category,Obsolete
+CWE-818,OWASP Top Ten 2010 Category A9 - Insufficient Transport Layer Protection,Category,Obsolete
+CWE-819,OWASP Top Ten 2010 Category A10 - Unvalidated Redirects and Forwards,Category,Obsolete
+CWE-820,Missing Synchronization,Weakness,Incomplete
+CWE-821,Incorrect Synchronization,Weakness,Incomplete
+CWE-822,Untrusted Pointer Dereference,Weakness,Incomplete
+CWE-823,Use of Out-of-range Pointer Offset,Weakness,Incomplete
+CWE-824,Access of Uninitialized Pointer,Weakness,Incomplete
+CWE-825,Expired Pointer Dereference,Weakness,Incomplete
+CWE-826,Premature Release of Resource During Expected Lifetime,Weakness,Incomplete
+CWE-827,Improper Control of Document Type Definition,Weakness,Incomplete
+CWE-828,Signal Handler with Functionality that is not Asynchronous-Safe,Weakness,Incomplete
+CWE-829,Inclusion of Functionality from Untrusted Control Sphere,Weakness,Incomplete
+CWE-830,Inclusion of Web Functionality from an Untrusted Source,Weakness,Incomplete
+CWE-831,Signal Handler Function Associated with Multiple Signals,Weakness,Incomplete
+CWE-832,Unlock of a Resource that is not Locked,Weakness,Incomplete
+CWE-833,Deadlock,Weakness,Incomplete
+CWE-834,Excessive Iteration,Weakness,Incomplete
+CWE-835,Loop with Unreachable Exit Condition ('Infinite Loop'),Weakness,Incomplete
+CWE-836,Use of Password Hash Instead of Password for Authentication,Weakness,Incomplete
+CWE-837,"Improper Enforcement of a Single, Unique Action",Weakness,Incomplete
+CWE-838,Inappropriate Encoding for Output Context,Weakness,Incomplete
+CWE-839,Numeric Range Comparison Without Minimum Check,Weakness,Incomplete
+CWE-840,Business Logic Errors,Category,Incomplete
+CWE-841,Improper Enforcement of Behavioral Workflow,Weakness,Incomplete
+CWE-842,Placement of User into Incorrect Group,Weakness,Incomplete
+CWE-843,Access of Resource Using Incompatible Type ('Type Confusion'),Weakness,Incomplete
+CWE-844,Weaknesses Addressed by The CERT Oracle Secure Coding Standard for Java (2011),View,Obsolete
+CWE-845,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 2 - Input Validation and Data Sanitization (IDS),Category,Obsolete
+CWE-846,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 3 - Declarations and Initialization (DCL),Category,Obsolete
+CWE-847,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 4 - Expressions (EXP),Category,Obsolete
+CWE-848,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 5 - Numeric Types and Operations (NUM),Category,Obsolete
+CWE-849,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 6 - Object Orientation (OBJ),Category,Obsolete
+CWE-850,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 7 - Methods (MET),Category,Obsolete
+CWE-851,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 8 - Exceptional Behavior (ERR),Category,Obsolete
+CWE-852,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 9 - Visibility and Atomicity (VNA),Category,Obsolete
+CWE-853,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 10 - Locking (LCK),Category,Obsolete
+CWE-854,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 11 - Thread APIs (THI),Category,Obsolete
+CWE-855,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 12 - Thread Pools (TPS),Category,Obsolete
+CWE-856,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 13 - Thread-Safety Miscellaneous (TSM),Category,Obsolete
+CWE-857,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 14 - Input Output (FIO),Category,Obsolete
+CWE-858,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 15 - Serialization (SER),Category,Obsolete
+CWE-859,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 16 - Platform Security (SEC),Category,Obsolete
+CWE-860,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 17 - Runtime Environment (ENV),Category,Obsolete
+CWE-861,The CERT Oracle Secure Coding Standard for Java (2011) Chapter 18 - Miscellaneous (MSC),Category,Obsolete
+CWE-862,Missing Authorization,Weakness,Incomplete
+CWE-863,Incorrect Authorization,Weakness,Incomplete
+CWE-864,2011 Top 25 - Insecure Interaction Between Components,Category,Obsolete
+CWE-865,2011 Top 25 - Risky Resource Management,Category,Obsolete
+CWE-866,2011 Top 25 - Porous Defenses,Category,Obsolete
+CWE-867,2011 Top 25 - Weaknesses On the Cusp,Category,Obsolete
+CWE-868,Weaknesses Addressed by the SEI CERT C++ Coding Standard (2016 Version),View,Obsolete
+CWE-869,CERT C++ Secure Coding Section 01 - Preprocessor (PRE),Category,Incomplete
+CWE-870,CERT C++ Secure Coding Section 02 - Declarations and Initialization (DCL),Category,Incomplete
+CWE-871,CERT C++ Secure Coding Section 03 - Expressions (EXP),Category,Incomplete
+CWE-872,CERT C++ Secure Coding Section 04 - Integers (INT),Category,Incomplete
+CWE-873,CERT C++ Secure Coding Section 05 - Floating Point Arithmetic (FLP),Category,Incomplete
+CWE-874,CERT C++ Secure Coding Section 06 - Arrays and the STL (ARR),Category,Incomplete
+CWE-875,CERT C++ Secure Coding Section 07 - Characters and Strings (STR),Category,Incomplete
+CWE-876,CERT C++ Secure Coding Section 08 - Memory Management (MEM),Category,Incomplete
+CWE-877,CERT C++ Secure Coding Section 09 - Input Output (FIO),Category,Incomplete
+CWE-878,CERT C++ Secure Coding Section 10 - Environment (ENV),Category,Incomplete
+CWE-879,CERT C++ Secure Coding Section 11 - Signals (SIG),Category,Incomplete
+CWE-880,CERT C++ Secure Coding Section 12 - Exceptions and Error Handling (ERR),Category,Incomplete
+CWE-881,CERT C++ Secure Coding Section 13 - Object Oriented Programming (OOP),Category,Incomplete
+CWE-882,CERT C++ Secure Coding Section 14 - Concurrency (CON),Category,Incomplete
+CWE-883,CERT C++ Secure Coding Section 49 - Miscellaneous (MSC),Category,Incomplete
+CWE-884,CWE Cross-section,View,Incomplete
+CWE-885,SFP Primary Cluster: Risky Values,Category,Incomplete
+CWE-886,SFP Primary Cluster: Unused entities,Category,Incomplete
+CWE-887,SFP Primary Cluster: API,Category,Incomplete
+CWE-888,Software Fault Pattern (SFP) Clusters,View,Incomplete
+CWE-889,SFP Primary Cluster: Exception Management,Category,Incomplete
+CWE-890,SFP Primary Cluster: Memory Access,Category,Incomplete
+CWE-891,SFP Primary Cluster: Memory Management,Category,Incomplete
+CWE-892,SFP Primary Cluster: Resource Management,Category,Incomplete
+CWE-893,SFP Primary Cluster: Path Resolution,Category,Incomplete
+CWE-894,SFP Primary Cluster: Synchronization,Category,Incomplete
+CWE-895,SFP Primary Cluster: Information Leak,Category,Incomplete
+CWE-896,SFP Primary Cluster: Tainted Input,Category,Incomplete
+CWE-897,SFP Primary Cluster: Entry Points,Category,Incomplete
+CWE-898,SFP Primary Cluster: Authentication,Category,Incomplete
+CWE-899,SFP Primary Cluster: Access Control,Category,Incomplete
+CWE-900,Weaknesses in the 2011 CWE/SANS Top 25 Most Dangerous Software Errors,View,Obsolete
+CWE-901,SFP Primary Cluster: Privilege,Category,Incomplete
+CWE-902,SFP Primary Cluster: Channel,Category,Incomplete
+CWE-903,SFP Primary Cluster: Cryptography,Category,Incomplete
+CWE-904,SFP Primary Cluster: Malware,Category,Incomplete
+CWE-905,SFP Primary Cluster: Predictability,Category,Incomplete
+CWE-906,SFP Primary Cluster: UI,Category,Incomplete
+CWE-907,SFP Primary Cluster: Other,Category,Incomplete
+CWE-908,Use of Uninitialized Resource,Weakness,Incomplete
+CWE-909,Missing Initialization of Resource,Weakness,Incomplete
+CWE-910,Use of Expired File Descriptor,Weakness,Incomplete
+CWE-911,Improper Update of Reference Count,Weakness,Incomplete
+CWE-912,Hidden Functionality,Weakness,Incomplete
+CWE-913,Improper Control of Dynamically-Managed Code Resources,Weakness,Incomplete
+CWE-914,Improper Control of Dynamically-Identified Variables,Weakness,Incomplete
+CWE-915,Improperly Controlled Modification of Dynamically-Determined Object Attributes,Weakness,Incomplete
+CWE-916,Use of Password Hash With Insufficient Computational Effort,Weakness,Incomplete
+CWE-917,Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection'),Weakness,Incomplete
+CWE-918,Server-Side Request Forgery (SSRF),Weakness,Incomplete
+CWE-919,Weaknesses in Mobile Applications,View,Incomplete
+CWE-920,Improper Restriction of Power Consumption,Weakness,Incomplete
+CWE-921,Storage of Sensitive Data in a Mechanism without Access Control,Weakness,Incomplete
+CWE-922,Insecure Storage of Sensitive Information,Weakness,Incomplete
+CWE-923,Improper Restriction of Communication Channel to Intended Endpoints,Weakness,Incomplete
+CWE-924,Improper Enforcement of Message Integrity During Transmission in a Communication Channel,Weakness,Incomplete
+CWE-925,Improper Verification of Intent by Broadcast Receiver,Weakness,Incomplete
+CWE-926,Improper Export of Android Application Components,Weakness,Incomplete
+CWE-927,Use of Implicit Intent for Sensitive Communication,Weakness,Incomplete
+CWE-928,Weaknesses in OWASP Top Ten (2013),View,Obsolete
+CWE-929,OWASP Top Ten 2013 Category A1 - Injection,Category,Obsolete
+CWE-930,OWASP Top Ten 2013 Category A2 - Broken Authentication and Session Management,Category,Obsolete
+CWE-931,OWASP Top Ten 2013 Category A3 - Cross-Site Scripting (XSS),Category,Obsolete
+CWE-932,OWASP Top Ten 2013 Category A4 - Insecure Direct Object References,Category,Obsolete
+CWE-933,OWASP Top Ten 2013 Category A5 - Security Misconfiguration,Category,Obsolete
+CWE-934,OWASP Top Ten 2013 Category A6 - Sensitive Data Exposure,Category,Obsolete
+CWE-935,OWASP Top Ten 2013 Category A7 - Missing Function Level Access Control,Category,Obsolete
+CWE-936,OWASP Top Ten 2013 Category A8 - Cross-Site Request Forgery (CSRF),Category,Obsolete
+CWE-937,OWASP Top Ten 2013 Category A9 - Using Components with Known Vulnerabilities,Category,Obsolete
+CWE-938,OWASP Top Ten 2013 Category A10 - Unvalidated Redirects and Forwards,Category,Obsolete
+CWE-939,Improper Authorization in Handler for Custom URL Scheme,Weakness,Incomplete
+CWE-940,Improper Verification of Source of a Communication Channel,Weakness,Incomplete
+CWE-941,Incorrectly Specified Destination in a Communication Channel,Weakness,Incomplete
+CWE-942,Permissive Cross-domain Policy with Untrusted Domains,Weakness,Incomplete
+CWE-943,Improper Neutralization of Special Elements in Data Query Logic,Weakness,Incomplete
+CWE-944,SFP Secondary Cluster: Access Management,Category,Incomplete
+CWE-945,SFP Secondary Cluster: Insecure Resource Access,Category,Incomplete
+CWE-946,SFP Secondary Cluster: Insecure Resource Permissions,Category,Incomplete
+CWE-947,SFP Secondary Cluster: Authentication Bypass,Category,Incomplete
+CWE-948,SFP Secondary Cluster: Digital Certificate,Category,Incomplete
+CWE-949,SFP Secondary Cluster: Faulty Endpoint Authentication,Category,Incomplete
+CWE-950,SFP Secondary Cluster: Hardcoded Sensitive Data,Category,Incomplete
+CWE-951,SFP Secondary Cluster: Insecure Authentication Policy,Category,Incomplete
+CWE-952,SFP Secondary Cluster: Missing Authentication,Category,Incomplete
+CWE-953,SFP Secondary Cluster: Missing Endpoint Authentication,Category,Incomplete
+CWE-954,SFP Secondary Cluster: Multiple Binds to the Same Port,Category,Incomplete
+CWE-955,SFP Secondary Cluster: Unrestricted Authentication,Category,Incomplete
+CWE-956,SFP Secondary Cluster: Channel Attack,Category,Incomplete
+CWE-957,SFP Secondary Cluster: Protocol Error,Category,Incomplete
+CWE-958,SFP Secondary Cluster: Broken Cryptography,Category,Incomplete
+CWE-959,SFP Secondary Cluster: Weak Cryptography,Category,Incomplete
+CWE-960,SFP Secondary Cluster: Ambiguous Exception Type,Category,Incomplete
+CWE-961,SFP Secondary Cluster: Incorrect Exception Behavior,Category,Incomplete
+CWE-962,SFP Secondary Cluster: Unchecked Status Condition,Category,Incomplete
+CWE-963,SFP Secondary Cluster: Exposed Data,Category,Incomplete
+CWE-964,SFP Secondary Cluster: Exposure Temporary File,Category,Incomplete
+CWE-965,SFP Secondary Cluster: Insecure Session Management,Category,Incomplete
+CWE-966,SFP Secondary Cluster: Other Exposures,Category,Incomplete
+CWE-967,SFP Secondary Cluster: State Disclosure,Category,Incomplete
+CWE-968,SFP Secondary Cluster: Covert Channel,Category,Incomplete
+CWE-969,SFP Secondary Cluster: Faulty Memory Release,Category,Incomplete
+CWE-970,SFP Secondary Cluster: Faulty Buffer Access,Category,Incomplete
+CWE-971,SFP Secondary Cluster: Faulty Pointer Use,Category,Incomplete
+CWE-972,SFP Secondary Cluster: Faulty String Expansion,Category,Incomplete
+CWE-973,SFP Secondary Cluster: Improper NULL Termination,Category,Incomplete
+CWE-974,SFP Secondary Cluster: Incorrect Buffer Length Computation,Category,Incomplete
+CWE-975,SFP Secondary Cluster: Architecture,Category,Incomplete
+CWE-976,SFP Secondary Cluster: Compiler,Category,Incomplete
+CWE-977,SFP Secondary Cluster: Design,Category,Incomplete
+CWE-978,SFP Secondary Cluster: Implementation,Category,Incomplete
+CWE-979,SFP Secondary Cluster: Failed Chroot Jail,Category,Incomplete
+CWE-980,SFP Secondary Cluster: Link in Resource Name Resolution,Category,Incomplete
+CWE-981,SFP Secondary Cluster: Path Traversal,Category,Incomplete
+CWE-982,SFP Secondary Cluster: Failure to Release Resource,Category,Incomplete
+CWE-983,SFP Secondary Cluster: Faulty Resource Use,Category,Incomplete
+CWE-984,SFP Secondary Cluster: Life Cycle,Category,Incomplete
+CWE-985,SFP Secondary Cluster: Unrestricted Consumption,Category,Incomplete
+CWE-986,SFP Secondary Cluster: Missing Lock,Category,Incomplete
+CWE-987,SFP Secondary Cluster: Multiple Locks/Unlocks,Category,Incomplete
+CWE-988,SFP Secondary Cluster: Race Condition Window,Category,Incomplete
+CWE-989,SFP Secondary Cluster: Unrestricted Lock,Category,Incomplete
+CWE-990,SFP Secondary Cluster: Tainted Input to Command,Category,Incomplete
+CWE-991,SFP Secondary Cluster: Tainted Input to Environment,Category,Incomplete
+CWE-992,SFP Secondary Cluster: Faulty Input Transformation,Category,Incomplete
+CWE-993,SFP Secondary Cluster: Incorrect Input Handling,Category,Incomplete
+CWE-994,SFP Secondary Cluster: Tainted Input to Variable,Category,Incomplete
+CWE-995,SFP Secondary Cluster: Feature,Category,Incomplete
+CWE-996,SFP Secondary Cluster: Security,Category,Incomplete
+CWE-997,SFP Secondary Cluster: Information Loss,Category,Incomplete
+CWE-998,SFP Secondary Cluster: Glitch in Computation,Category,Incomplete
+CWE-999,DEPRECATED: Weaknesses without Software Fault Patterns,View,Deprecated
+CWE-1000,Research Concepts,View,Draft
+CWE-1001,SFP Secondary Cluster: Use of an Improper API,Category,Incomplete
+CWE-1002,SFP Secondary Cluster: Unexpected Entry Points,Category,Incomplete
+CWE-1003,Weaknesses for Simplified Mapping of Published Vulnerabilities,View,Incomplete
+CWE-1004,Sensitive Cookie Without 'HttpOnly' Flag,Weakness,Incomplete
+CWE-1005,7PK - Input Validation and Representation,Category,Draft
+CWE-1006,Bad Coding Practices,Category,Draft
+CWE-1007,Insufficient Visual Distinction of Homoglyphs Presented to User,Weakness,Incomplete
+CWE-1008,Architectural Concepts,View,Incomplete
+CWE-1009,Audit,Category,Draft
+CWE-1010,Authenticate Actors,Category,Draft
+CWE-1011,Authorize Actors,Category,Draft
+CWE-1012,Cross Cutting,Category,Draft
+CWE-1013,Encrypt Data,Category,Draft
+CWE-1014,Identify Actors,Category,Draft
+CWE-1015,Limit Access,Category,Draft
+CWE-1016,Limit Exposure,Category,Draft
+CWE-1017,Lock Computer,Category,Draft
+CWE-1018,Manage User Sessions,Category,Draft
+CWE-1019,Validate Inputs,Category,Draft
+CWE-1020,Verify Message Integrity,Category,Draft
+CWE-1021,Improper Restriction of Rendered UI Layers or Frames,Weakness,Incomplete
+CWE-1022,Use of Web Link to Untrusted Target with window.opener Access,Weakness,Incomplete
+CWE-1023,Incomplete Comparison with Missing Factors,Weakness,Incomplete
+CWE-1024,Comparison of Incompatible Types,Weakness,Incomplete
+CWE-1025,Comparison Using Wrong Factors,Weakness,Incomplete
+CWE-1026,Weaknesses in OWASP Top Ten (2017),View,Incomplete
+CWE-1027,OWASP Top Ten 2017 Category A1 - Injection,Category,Incomplete
+CWE-1028,OWASP Top Ten 2017 Category A2 - Broken Authentication,Category,Incomplete
+CWE-1029,OWASP Top Ten 2017 Category A3 - Sensitive Data Exposure,Category,Incomplete
+CWE-1030,OWASP Top Ten 2017 Category A4 - XML External Entities (XXE),Category,Incomplete
+CWE-1031,OWASP Top Ten 2017 Category A5 - Broken Access Control,Category,Incomplete
+CWE-1032,OWASP Top Ten 2017 Category A6 - Security Misconfiguration,Category,Incomplete
+CWE-1033,OWASP Top Ten 2017 Category A7 - Cross-Site Scripting (XSS),Category,Incomplete
+CWE-1034,OWASP Top Ten 2017 Category A8 - Insecure Deserialization,Category,Incomplete
+CWE-1035,OWASP Top Ten 2017 Category A9 - Using Components with Known Vulnerabilities,Category,Incomplete
+CWE-1036,OWASP Top Ten 2017 Category A10 - Insufficient Logging & Monitoring,Category,Incomplete
+CWE-1037,Processor Optimization Removal or Modification of Security-critical Code,Weakness,Incomplete
+CWE-1038,Insecure Automated Optimizations,Weakness,Draft
+CWE-1039,Automated Recognition Mechanism with Inadequate Detection or Handling of Adversarial Input Perturbations,Weakness,Incomplete
+CWE-1040,Quality Weaknesses with Indirect Security Impacts,View,Incomplete
+CWE-1041,Use of Redundant Code,Weakness,Incomplete
+CWE-1042,Static Member Data Element outside of a Singleton Class Element,Weakness,Incomplete
+CWE-1043,Data Element Aggregating an Excessively Large Number of Non-Primitive Elements,Weakness,Incomplete
+CWE-1044,Architecture with Number of Horizontal Layers Outside of Expected Range,Weakness,Incomplete
+CWE-1045,Parent Class with a Virtual Destructor and a Child Class without a Virtual Destructor,Weakness,Incomplete
+CWE-1046,Creation of Immutable Text Using String Concatenation,Weakness,Incomplete
+CWE-1047,Modules with Circular Dependencies,Weakness,Incomplete
+CWE-1048,Invokable Control Element with Large Number of Outward Calls,Weakness,Incomplete
+CWE-1049,Excessive Data Query Operations in a Large Data Table,Weakness,Incomplete
+CWE-1050,Excessive Platform Resource Consumption within a Loop,Weakness,Incomplete
+CWE-1051,Initialization with Hard-Coded Network Resource Configuration Data,Weakness,Incomplete
+CWE-1052,Excessive Use of Hard-Coded Literals in Initialization,Weakness,Incomplete
+CWE-1053,Missing Documentation for Design,Weakness,Incomplete
+CWE-1054,Invocation of a Control Element at an Unnecessarily Deep Horizontal Layer,Weakness,Incomplete
+CWE-1055,Multiple Inheritance from Concrete Classes,Weakness,Incomplete
+CWE-1056,Invokable Control Element with Variadic Parameters,Weakness,Incomplete
+CWE-1057,Data Access Operations Outside of Expected Data Manager Component,Weakness,Incomplete
+CWE-1058,Invokable Control Element in Multi-Thread Context with non-Final Static Storable or Member Element,Weakness,Incomplete
+CWE-1059,Insufficient Technical Documentation,Weakness,Incomplete
+CWE-1060,Excessive Number of Inefficient Server-Side Data Accesses,Weakness,Incomplete
+CWE-1061,Insufficient Encapsulation,Weakness,Incomplete
+CWE-1062,Parent Class with References to Child Class,Weakness,Incomplete
+CWE-1063,Creation of Class Instance within a Static Code Block,Weakness,Incomplete
+CWE-1064,Invokable Control Element with Signature Containing an Excessive Number of Parameters,Weakness,Incomplete
+CWE-1065,Runtime Resource Management Control Element in a Component Built to Run on Application Servers,Weakness,Incomplete
+CWE-1066,Missing Serialization Control Element,Weakness,Incomplete
+CWE-1067,Excessive Execution of Sequential Searches of Data Resource,Weakness,Incomplete
+CWE-1068,Inconsistency Between Implementation and Documented Design,Weakness,Incomplete
+CWE-1069,Empty Exception Block,Weakness,Incomplete
+CWE-1070,Serializable Data Element Containing non-Serializable Item Elements,Weakness,Incomplete
+CWE-1071,Empty Code Block,Weakness,Incomplete
+CWE-1072,Data Resource Access without Use of Connection Pooling,Weakness,Incomplete
+CWE-1073,Non-SQL Invokable Control Element with Excessive Number of Data Resource Accesses,Weakness,Incomplete
+CWE-1074,Class with Excessively Deep Inheritance,Weakness,Incomplete
+CWE-1075,Unconditional Control Flow Transfer outside of Switch Block,Weakness,Incomplete
+CWE-1076,Insufficient Adherence to Expected Conventions,Weakness,Incomplete
+CWE-1077,Floating Point Comparison with Incorrect Operator,Weakness,Incomplete
+CWE-1078,Inappropriate Source Code Style or Formatting,Weakness,Incomplete
+CWE-1079,Parent Class without Virtual Destructor Method,Weakness,Incomplete
+CWE-1080,Source Code File with Excessive Number of Lines of Code,Weakness,Incomplete
+CWE-1081,Entries with Maintenance Notes,View,Draft
+CWE-1082,Class Instance Self Destruction Control Element,Weakness,Incomplete
+CWE-1083,Data Access from Outside Expected Data Manager Component,Weakness,Incomplete
+CWE-1084,Invokable Control Element with Excessive File or Data Access Operations,Weakness,Incomplete
+CWE-1085,Invokable Control Element with Excessive Volume of Commented-out Code,Weakness,Incomplete
+CWE-1086,Class with Excessive Number of Child Classes,Weakness,Incomplete
+CWE-1087,Class with Virtual Method without a Virtual Destructor,Weakness,Incomplete
+CWE-1088,Synchronous Access of Remote Resource without Timeout,Weakness,Incomplete
+CWE-1089,Large Data Table with Excessive Number of Indices,Weakness,Incomplete
+CWE-1090,Method Containing Access of a Member Element from Another Class,Weakness,Incomplete
+CWE-1091,Use of Object without Invoking Destructor Method,Weakness,Incomplete
+CWE-1092,Use of Same Invokable Control Element in Multiple Architectural Layers,Weakness,Incomplete
+CWE-1093,Excessively Complex Data Representation,Weakness,Incomplete
+CWE-1094,Excessive Index Range Scan for a Data Resource,Weakness,Incomplete
+CWE-1095,Loop Condition Value Update within the Loop,Weakness,Incomplete
+CWE-1096,Singleton Class Instance Creation without Proper Locking or Synchronization,Weakness,Incomplete
+CWE-1097,Persistent Storable Data Element without Associated Comparison Control Element,Weakness,Incomplete
+CWE-1098,Data Element containing Pointer Item without Proper Copy Control Element,Weakness,Incomplete
+CWE-1099,Inconsistent Naming Conventions for Identifiers,Weakness,Incomplete
+CWE-1100,Insufficient Isolation of System-Dependent Functions,Weakness,Incomplete
+CWE-1101,Reliance on Runtime Component in Generated Code,Weakness,Incomplete
+CWE-1102,Reliance on Machine-Dependent Data Representation,Weakness,Incomplete
+CWE-1103,Use of Platform-Dependent Third Party Components,Weakness,Incomplete
+CWE-1104,Use of Unmaintained Third Party Components,Weakness,Incomplete
+CWE-1105,Insufficient Encapsulation of Machine-Dependent Functionality,Weakness,Incomplete
+CWE-1106,Insufficient Use of Symbolic Constants,Weakness,Incomplete
+CWE-1107,Insufficient Isolation of Symbolic Constant Definitions,Weakness,Incomplete
+CWE-1108,Excessive Reliance on Global Variables,Weakness,Incomplete
+CWE-1109,Use of Same Variable for Multiple Purposes,Weakness,Incomplete
+CWE-1110,Incomplete Design Documentation,Weakness,Incomplete
+CWE-1111,Incomplete I/O Documentation,Weakness,Incomplete
+CWE-1112,Incomplete Documentation of Program Execution,Weakness,Incomplete
+CWE-1113,Inappropriate Comment Style,Weakness,Incomplete
+CWE-1114,Inappropriate Whitespace Style,Weakness,Incomplete
+CWE-1115,Source Code Element without Standard Prologue,Weakness,Incomplete
+CWE-1116,Inaccurate Comments,Weakness,Incomplete
+CWE-1117,Callable with Insufficient Behavioral Summary,Weakness,Incomplete
+CWE-1118,Insufficient Documentation of Error Handling Techniques,Weakness,Incomplete
+CWE-1119,Excessive Use of Unconditional Branching,Weakness,Incomplete
+CWE-1120,Excessive Code Complexity,Weakness,Incomplete
+CWE-1121,Excessive McCabe Cyclomatic Complexity,Weakness,Incomplete
+CWE-1122,Excessive Halstead Complexity,Weakness,Incomplete
+CWE-1123,Excessive Use of Self-Modifying Code,Weakness,Incomplete
+CWE-1124,Excessively Deep Nesting,Weakness,Incomplete
+CWE-1125,Excessive Attack Surface,Weakness,Incomplete
+CWE-1126,Declaration of Variable with Unnecessarily Wide Scope,Weakness,Incomplete
+CWE-1127,Compilation with Insufficient Warnings or Errors,Weakness,Incomplete
+CWE-1128,CISQ Quality Measures (2016),View,Incomplete
+CWE-1129,CISQ Quality Measures (2016) - Reliability,Category,Draft
+CWE-1130,CISQ Quality Measures (2016) - Maintainability,Category,Draft
+CWE-1131,CISQ Quality Measures (2016) - Security,Category,Draft
+CWE-1132,CISQ Quality Measures (2016) - Performance Efficiency,Category,Draft
+CWE-1133,Weaknesses Addressed by the SEI CERT Oracle Coding Standard for Java,View,Stable
+CWE-1134,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 00. Input Validation and Data Sanitization (IDS),Category,Stable
+CWE-1135,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 01. Declarations and Initialization (DCL),Category,Stable
+CWE-1136,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 02. Expressions (EXP),Category,Stable
+CWE-1137,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 03. Numeric Types and Operations (NUM),Category,Stable
+CWE-1138,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 04. Characters and Strings (STR),Category,Stable
+CWE-1139,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 05. Object Orientation (OBJ),Category,Stable
+CWE-1140,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 06. Methods (MET),Category,Stable
+CWE-1141,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 07. Exceptional Behavior (ERR),Category,Stable
+CWE-1142,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 08. Visibility and Atomicity (VNA),Category,Stable
+CWE-1143,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 09. Locking (LCK),Category,Stable
+CWE-1144,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 10. Thread APIs (THI),Category,Stable
+CWE-1145,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 11. Thread Pools (TPS),Category,Stable
+CWE-1146,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 12. Thread-Safety Miscellaneous (TSM),Category,Stable
+CWE-1147,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 13. Input Output (FIO),Category,Stable
+CWE-1148,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 14. Serialization (SER),Category,Stable
+CWE-1149,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 15. Platform Security (SEC),Category,Stable
+CWE-1150,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 16. Runtime Environment (ENV),Category,Stable
+CWE-1151,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 17. Java Native Interface (JNI),Category,Stable
+CWE-1152,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 49. Miscellaneous (MSC),Category,Stable
+CWE-1153,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 50. Android (DRD),Category,Stable
+CWE-1154,Weaknesses Addressed by the SEI CERT C Coding Standard,View,Stable
+CWE-1155,SEI CERT C Coding Standard - Guidelines 01. Preprocessor (PRE),Category,Stable
+CWE-1156,SEI CERT C Coding Standard - Guidelines 02. Declarations and Initialization (DCL),Category,Stable
+CWE-1157,SEI CERT C Coding Standard - Guidelines 03. Expressions (EXP),Category,Stable
+CWE-1158,SEI CERT C Coding Standard - Guidelines 04. Integers (INT),Category,Stable
+CWE-1159,SEI CERT C Coding Standard - Guidelines 05. Floating Point (FLP),Category,Stable
+CWE-1160,SEI CERT C Coding Standard - Guidelines 06. Arrays (ARR),Category,Stable
+CWE-1161,SEI CERT C Coding Standard - Guidelines 07. Characters and Strings (STR),Category,Stable
+CWE-1162,SEI CERT C Coding Standard - Guidelines 08. Memory Management (MEM),Category,Stable
+CWE-1163,SEI CERT C Coding Standard - Guidelines 09. Input Output (FIO),Category,Stable
+CWE-1164,Irrelevant Code,Weakness,Incomplete
+CWE-1165,SEI CERT C Coding Standard - Guidelines 10. Environment (ENV),Category,Stable
+CWE-1166,SEI CERT C Coding Standard - Guidelines 11. Signals (SIG),Category,Stable
+CWE-1167,SEI CERT C Coding Standard - Guidelines 12. Error Handling (ERR),Category,Stable
+CWE-1168,SEI CERT C Coding Standard - Guidelines 13. Application Programming Interfaces (API),Category,Stable
+CWE-1169,SEI CERT C Coding Standard - Guidelines 14. Concurrency (CON),Category,Stable
+CWE-1170,SEI CERT C Coding Standard - Guidelines 48. Miscellaneous (MSC),Category,Stable
+CWE-1171,SEI CERT C Coding Standard - Guidelines 50. POSIX (POS),Category,Stable
+CWE-1172,SEI CERT C Coding Standard - Guidelines 51. Microsoft Windows (WIN) ,Category,Stable
+CWE-1173,Improper Use of Validation Framework,Weakness,Draft
+CWE-1174,ASP.NET Misconfiguration: Improper Model Validation,Weakness,Draft
+CWE-1175,SEI CERT Oracle Secure Coding Standard for Java - Guidelines 18. Concurrency (CON),Category,Stable
+CWE-1176,Inefficient CPU Computation,Weakness,Incomplete
+CWE-1177,Use of Prohibited Code,Weakness,Incomplete
+CWE-1178,Weaknesses Addressed by the SEI CERT Perl Coding Standard,View,Stable
+CWE-1179,SEI CERT Perl Coding Standard - Guidelines 01. Input Validation and Data Sanitization (IDS),Category,Stable
+CWE-1180,SEI CERT Perl Coding Standard - Guidelines 02. Declarations and Initialization (DCL),Category,Stable
+CWE-1181,SEI CERT Perl Coding Standard - Guidelines 03. Expressions (EXP),Category,Stable
+CWE-1182,SEI CERT Perl Coding Standard - Guidelines 04. Integers (INT),Category,Stable
+CWE-1183,SEI CERT Perl Coding Standard - Guidelines 05. Strings (STR),Category,Stable
+CWE-1184,SEI CERT Perl Coding Standard - Guidelines 06. Object-Oriented Programming (OOP),Category,Stable
+CWE-1185,SEI CERT Perl Coding Standard - Guidelines 07. File Input and Output (FIO),Category,Stable
+CWE-1186,SEI CERT Perl Coding Standard - Guidelines 50. Miscellaneous (MSC),Category,Stable
+CWE-1187,DEPRECATED: Use of Uninitialized Resource,Weakness,Deprecated
+CWE-1188,Initialization of a Resource with an Insecure Default,Weakness,Incomplete
+CWE-1189,Improper Isolation of Shared Resources on System-on-a-Chip (SoC),Weakness,Stable
+CWE-1190,DMA Device Enabled Too Early in Boot Phase,Weakness,Draft
+CWE-1191,On-Chip Debug and Test Interface With Improper Access Control,Weakness,Stable
+CWE-1192,Improper Identifier for IP Block used in System-On-Chip (SOC),Weakness,Draft
+CWE-1193,Power-On of Untrusted Execution Core Before Enabling Fabric Access Control,Weakness,Draft
+CWE-1194,Hardware Design,View,Draft
+CWE-1195,Manufacturing and Life Cycle Management Concerns,Category,Draft
+CWE-1196,Security Flow Issues,Category,Draft
+CWE-1197,Integration Issues,Category,Draft
+CWE-1198,Privilege Separation and Access Control Issues,Category,Draft
+CWE-1199,General Circuit and Logic Design Concerns,Category,Draft
+CWE-1200,Weaknesses in the 2019 CWE Top 25 Most Dangerous Software Errors,View,Stable
+CWE-1201,Core and Compute Issues,Category,Draft
+CWE-1202,Memory and Storage Issues,Category,Draft
+CWE-1203,"Peripherals, On-chip Fabric, and Interface/IO Problems",Category,Draft
+CWE-1204,Generation of Weak Initialization Vector (IV),Weakness,Incomplete
+CWE-1205,Security Primitives and Cryptography Issues,Category,Draft
+CWE-1206,"Power, Clock, Thermal, and Reset Concerns",Category,Draft
+CWE-1207,Debug and Test Problems,Category,Draft
+CWE-1208,Cross-Cutting Problems,Category,Draft
+CWE-1209,Failure to Disable Reserved Bits,Weakness,Incomplete
+CWE-1210,Audit / Logging Errors,Category,Draft
+CWE-1211,Authentication Errors,Category,Draft
+CWE-1212,Authorization Errors,Category,Draft
+CWE-1213,Random Number Issues,Category,Draft
+CWE-1214,Data Integrity Issues,Category,Draft
+CWE-1215,Data Validation Issues,Category,Draft
+CWE-1216,Lockout Mechanism Errors,Category,Draft
+CWE-1217,User Session Errors,Category,Draft
+CWE-1218,Memory Buffer Errors,Category,Draft
+CWE-1219,File Handling Issues,Category,Draft
+CWE-1220,Insufficient Granularity of Access Control,Weakness,Incomplete
+CWE-1221,Incorrect Register Defaults or Module Parameters,Weakness,Incomplete
+CWE-1222,Insufficient Granularity of Address Regions Protected by Register Locks,Weakness,Incomplete
+CWE-1223,Race Condition for Write-Once Attributes,Weakness,Incomplete
+CWE-1224,Improper Restriction of Write-Once Bit Fields,Weakness,Incomplete
+CWE-1225,Documentation Issues,Category,Draft
+CWE-1226,Complexity Issues,Category,Draft
+CWE-1227,Encapsulation Issues,Category,Draft
+CWE-1228,API / Function Errors,Category,Draft
+CWE-1229,Creation of Emergent Resource,Weakness,Incomplete
+CWE-1230,Exposure of Sensitive Information Through Metadata,Weakness,Incomplete
+CWE-1231,Improper Prevention of Lock Bit Modification,Weakness,Stable
+CWE-1232,Improper Lock Behavior After Power State Transition,Weakness,Incomplete
+CWE-1233,Security-Sensitive Hardware Controls with Missing Lock Bit Protection,Weakness,Stable
+CWE-1234,Hardware Internal or Debug Modes Allow Override of Locks,Weakness,Incomplete
+CWE-1235,Incorrect Use of Autoboxing and Unboxing for Performance Critical Operations,Weakness,Incomplete
+CWE-1236,Improper Neutralization of Formula Elements in a CSV File,Weakness,Incomplete
+CWE-1237,SFP Primary Cluster: Faulty Resource Release,Category,Incomplete
+CWE-1238,SFP Primary Cluster: Failure to Release Memory,Category,Incomplete
+CWE-1239,Improper Zeroization of Hardware Register,Weakness,Draft
+CWE-1240,Use of a Cryptographic Primitive with a Risky Implementation,Weakness,Draft
+CWE-1241,Use of Predictable Algorithm in Random Number Generator,Weakness,Draft
+CWE-1242,Inclusion of Undocumented Features or Chicken Bits,Weakness,Incomplete
+CWE-1243,Sensitive Non-Volatile Information Not Protected During Debug,Weakness,Incomplete
+CWE-1244,Internal Asset Exposed to Unsafe Debug Access Level or State,Weakness,Stable
+CWE-1245,Improper Finite State Machines (FSMs) in Hardware Logic,Weakness,Incomplete
+CWE-1246,Improper Write Handling in Limited-write Non-Volatile Memories,Weakness,Incomplete
+CWE-1247,Improper Protection Against Voltage and Clock Glitches,Weakness,Stable
+CWE-1248,Semiconductor Defects in Hardware Logic with Security-Sensitive Implications,Weakness,Incomplete
+CWE-1249,Application-Level Admin Tool with Inconsistent View of Underlying Operating System,Weakness,Incomplete
+CWE-1250,Improper Preservation of Consistency Between Independent Representations of Shared State,Weakness,Incomplete
+CWE-1251,Mirrored Regions with Different Values,Weakness,Incomplete
+CWE-1252,CPU Hardware Not Configured to Support Exclusivity of Write and Execute Operations,Weakness,Incomplete
+CWE-1253,Incorrect Selection of Fuse Values,Weakness,Draft
+CWE-1254,Incorrect Comparison Logic Granularity,Weakness,Draft
+CWE-1255,Comparison Logic is Vulnerable to Power Side-Channel Attacks,Weakness,Draft
+CWE-1256,Improper Restriction of Software Interfaces to Hardware Features,Weakness,Stable
+CWE-1257,Improper Access Control Applied to Mirrored or Aliased Memory Regions,Weakness,Incomplete
+CWE-1258,Exposure of Sensitive System Information Due to Uncleared Debug Information,Weakness,Draft
+CWE-1259,Improper Restriction of Security Token Assignment,Weakness,Incomplete
+CWE-1260,Improper Handling of Overlap Between Protected Memory Ranges,Weakness,Stable
+CWE-1261,Improper Handling of Single Event Upsets,Weakness,Draft
+CWE-1262,Improper Access Control for Register Interface,Weakness,Stable
+CWE-1263,Improper Physical Access Control,Weakness,Incomplete
+CWE-1264,Hardware Logic with Insecure De-Synchronization between Control and Data Channels,Weakness,Incomplete
+CWE-1265,Unintended Reentrant Invocation of Non-reentrant Code Via Nested Calls,Weakness,Draft
+CWE-1266,Improper Scrubbing of Sensitive Data from Decommissioned Device,Weakness,Incomplete
+CWE-1267,Policy Uses Obsolete Encoding,Weakness,Draft
+CWE-1268,Policy Privileges are not Assigned Consistently Between Control and Data Agents,Weakness,Draft
+CWE-1269,Product Released in Non-Release Configuration,Weakness,Incomplete
+CWE-1270,Generation of Incorrect Security Tokens,Weakness,Incomplete
+CWE-1271,Uninitialized Value on Reset for Registers Holding Security Settings,Weakness,Incomplete
+CWE-1272,Sensitive Information Uncleared Before Debug/Power State Transition,Weakness,Stable
+CWE-1273,Device Unlock Credential Sharing,Weakness,Incomplete
+CWE-1274,Improper Access Control for Volatile Memory Containing Boot Code,Weakness,Stable
+CWE-1275,Sensitive Cookie with Improper SameSite Attribute,Weakness,Incomplete
+CWE-1276,Hardware Child Block Incorrectly Connected to Parent System,Weakness,Incomplete
+CWE-1277,Firmware Not Updateable,Weakness,Draft
+CWE-1278,Missing Protection Against Hardware Reverse Engineering Using Integrated Circuit (IC) Imaging Techniques,Weakness,Incomplete
+CWE-1279,Cryptographic Operations are run Before Supporting Units are Ready,Weakness,Incomplete
+CWE-1280,Access Control Check Implemented After Asset is Accessed,Weakness,Incomplete
+CWE-1281,Sequence of Processor Instructions Leads to Unexpected Behavior,Weakness,Incomplete
+CWE-1282,Assumed-Immutable Data is Stored in Writable Memory,Weakness,Incomplete
+CWE-1283,Mutable Attestation or Measurement Reporting Data,Weakness,Incomplete
+CWE-1284,Improper Validation of Specified Quantity in Input,Weakness,Incomplete
+CWE-1285,"Improper Validation of Specified Index, Position, or Offset in Input",Weakness,Incomplete
+CWE-1286,Improper Validation of Syntactic Correctness of Input,Weakness,Incomplete
+CWE-1287,Improper Validation of Specified Type of Input,Weakness,Incomplete
+CWE-1288,Improper Validation of Consistency within Input,Weakness,Incomplete
+CWE-1289,Improper Validation of Unsafe Equivalence in Input,Weakness,Incomplete
+CWE-1290,Incorrect Decoding of Security Identifiers ,Weakness,Incomplete
+CWE-1291,Public Key Re-Use for Signing both Debug and Production Code,Weakness,Draft
+CWE-1292,Incorrect Conversion of Security Identifiers,Weakness,Draft
+CWE-1293,Missing Source Correlation of Multiple Independent Data,Weakness,Draft
+CWE-1294,Insecure Security Identifier Mechanism,Weakness,Incomplete
+CWE-1295,Debug Messages Revealing Unnecessary Information,Weakness,Incomplete
+CWE-1296,Incorrect Chaining or Granularity of Debug Components,Weakness,Incomplete
+CWE-1297,Unprotected Confidential Information on Device is Accessible by OSAT Vendors,Weakness,Incomplete
+CWE-1298,Hardware Logic Contains Race Conditions,Weakness,Draft
+CWE-1299,Missing Protection Mechanism for Alternate Hardware Interface,Weakness,Draft
+CWE-1300,Improper Protection of Physical Side Channels,Weakness,Stable
+CWE-1301,Insufficient or Incomplete Data Removal within Hardware Component,Weakness,Incomplete
+CWE-1302,Missing Source Identifier in Entity Transactions on a System-On-Chip (SOC),Weakness,Incomplete
+CWE-1303,Non-Transparent Sharing of Microarchitectural Resources,Weakness,Draft
+CWE-1304,Improperly Preserved Integrity of Hardware Configuration State During a Power Save/Restore Operation,Weakness,Draft
+CWE-1305,CISQ Quality Measures (2020),View,Incomplete
+CWE-1306,CISQ Quality Measures - Reliability,Category,Incomplete
+CWE-1307,CISQ Quality Measures - Maintainability,Category,Incomplete
+CWE-1308,CISQ Quality Measures - Security,Category,Incomplete
+CWE-1309,CISQ Quality Measures - Efficiency,Category,Incomplete
+CWE-1310,Missing Ability to Patch ROM Code,Weakness,Draft
+CWE-1311,Improper Translation of Security Attributes by Fabric Bridge,Weakness,Draft
+CWE-1312,Missing Protection for Mirrored Regions in On-Chip Fabric Firewall,Weakness,Draft
+CWE-1313,Hardware Allows Activation of Test or Debug Logic at Runtime,Weakness,Draft
+CWE-1314,Missing Write Protection for Parametric Data Values,Weakness,Draft
+CWE-1315,Improper Setting of Bus Controlling Capability in Fabric End-point,Weakness,Incomplete
+CWE-1316,Fabric-Address Map Allows Programming of Unwarranted Overlaps of Protected and Unprotected Ranges,Weakness,Draft
+CWE-1317,Improper Access Control in Fabric Bridge,Weakness,Draft
+CWE-1318,Missing Support for Security Features in On-chip Fabrics or Buses,Weakness,Incomplete
+CWE-1319,Improper Protection against Electromagnetic Fault Injection (EM-FI),Weakness,Incomplete
+CWE-1320,Improper Protection for Outbound Error Messages and Alert Signals,Weakness,Draft
+CWE-1321,Improperly Controlled Modification of Object Prototype Attributes ('Prototype Pollution'),Weakness,Incomplete
+CWE-1322,"Use of Blocking Code in Single-threaded, Non-blocking Context",Weakness,Incomplete
+CWE-1323,Improper Management of Sensitive Trace Data,Weakness,Draft
+CWE-1324,DEPRECATED: Sensitive Information Accessible by Physical Probing of JTAG Interface,Weakness,Deprecated
+CWE-1325,Improperly Controlled Sequential Memory Allocation,Weakness,Incomplete
+CWE-1326,Missing Immutable Root of Trust in Hardware,Weakness,Draft
+CWE-1327,Binding to an Unrestricted IP Address,Weakness,Incomplete
+CWE-1328,Security Version Number Mutable to Older Versions,Weakness,Draft
+CWE-1329,Reliance on Component That is Not Updateable,Weakness,Incomplete
+CWE-1330,Remanent Data Readable after Memory Erase,Weakness,Draft
+CWE-1331,Improper Isolation of Shared Resources in Network On Chip (NoC),Weakness,Stable
+CWE-1332,Improper Handling of Faults that Lead to Instruction Skips,Weakness,Stable
+CWE-1333,Inefficient Regular Expression Complexity,Weakness,Draft
+CWE-1334,Unauthorized Error Injection Can Degrade Hardware Redundancy,Weakness,Draft
+CWE-1335,Incorrect Bitwise Shift of Integer,Weakness,Draft
+CWE-1336,Improper Neutralization of Special Elements Used in a Template Engine,Weakness,Incomplete
+CWE-1337,Weaknesses in the 2021 CWE Top 25 Most Dangerous Software Weaknesses,View,Stable
+CWE-1338,Improper Protections Against Hardware Overheating,Weakness,Draft
+CWE-1339,Insufficient Precision or Accuracy of a Real Number,Weakness,Draft
+CWE-1340,CISQ Data Protection Measures,View,Incomplete
+CWE-1341,Multiple Releases of Same Resource or Handle,Weakness,Incomplete
+CWE-1342,Information Exposure through Microarchitectural State after Transient Execution,Weakness,Incomplete
+CWE-1343,Weaknesses in the 2021 CWE Most Important Hardware Weaknesses List,View,Stable
+CWE-1344,Weaknesses in OWASP Top Ten (2021),View,Incomplete
+CWE-1345,OWASP Top Ten 2021 Category A01:2021 - Broken Access Control,Category,Incomplete
+CWE-1346,OWASP Top Ten 2021 Category A02:2021 - Cryptographic Failures,Category,Incomplete
+CWE-1347,OWASP Top Ten 2021 Category A03:2021 - Injection,Category,Incomplete
+CWE-1348,OWASP Top Ten 2021 Category A04:2021 - Insecure Design,Category,Incomplete
+CWE-1349,OWASP Top Ten 2021 Category A05:2021 - Security Misconfiguration,Category,Incomplete
+CWE-1350,Weaknesses in the 2020 CWE Top 25 Most Dangerous Software Weaknesses,View,Stable
+CWE-1351,Improper Handling of Hardware Behavior in Exceptionally Cold Environments,Weakness,Incomplete
+CWE-1352,OWASP Top Ten 2021 Category A06:2021 - Vulnerable and Outdated Components,Category,Incomplete
+CWE-1353,OWASP Top Ten 2021 Category A07:2021 - Identification and Authentication Failures,Category,Incomplete
+CWE-1354,OWASP Top Ten 2021 Category A08:2021 - Software and Data Integrity Failures,Category,Incomplete
+CWE-1355,OWASP Top Ten 2021 Category A09:2021 - Security Logging and Monitoring Failures,Category,Incomplete
+CWE-1356,OWASP Top Ten 2021 Category A10:2021 - Server-Side Request Forgery (SSRF),Category,Incomplete
+CWE-1357,Reliance on Insufficiently Trustworthy Component,Weakness,Incomplete
+CWE-1358,Weaknesses in SEI ETF Categories of Security Vulnerabilities in ICS,View,Incomplete
+CWE-1359,ICS Communications,Category,Incomplete
+CWE-1360,ICS Dependencies (& Architecture),Category,Incomplete
+CWE-1361,ICS Supply Chain,Category,Incomplete
+CWE-1362,ICS Engineering (Constructions/Deployment),Category,Incomplete
+CWE-1363,ICS Operations (& Maintenance),Category,Incomplete
+CWE-1364,ICS Communications: Zone Boundary Failures,Category,Incomplete
+CWE-1365,ICS Communications: Unreliability,Category,Incomplete
+CWE-1366,ICS Communications: Frail Security in Protocols,Category,Incomplete
+CWE-1367,ICS Dependencies (& Architecture): External Physical Systems,Category,Incomplete
+CWE-1368,ICS Dependencies (& Architecture): External Digital Systems,Category,Incomplete
+CWE-1369,ICS Supply Chain: IT/OT Convergence/Expansion,Category,Incomplete
+CWE-1370,ICS Supply Chain: Common Mode Frailties,Category,Incomplete
+CWE-1371,ICS Supply Chain: Poorly Documented or Undocumented Features,Category,Incomplete
+CWE-1372,ICS Supply Chain: OT Counterfeit and Malicious Corruption,Category,Incomplete
+CWE-1373,ICS Engineering (Construction/Deployment): Trust Model Problems,Category,Incomplete
+CWE-1374,ICS Engineering (Construction/Deployment): Maker Breaker Blindness,Category,Incomplete
+CWE-1375,ICS Engineering (Construction/Deployment): Gaps in Details/Data,Category,Incomplete
+CWE-1376,ICS Engineering (Construction/Deployment): Security Gaps in Commissioning,Category,Incomplete
+CWE-1377,ICS Engineering (Construction/Deployment): Inherent Predictability in Design,Category,Incomplete
+CWE-1378,ICS Operations (& Maintenance): Gaps in obligations and training,Category,Incomplete
+CWE-1379,ICS Operations (& Maintenance): Human factors in ICS environments,Category,Incomplete
+CWE-1380,ICS Operations (& Maintenance): Post-analysis changes,Category,Incomplete
+CWE-1381,ICS Operations (& Maintenance): Exploitable Standard Operational Procedures,Category,Incomplete
+CWE-1382,ICS Operations (& Maintenance): Emerging Energy Technologies,Category,Incomplete
+CWE-1383,ICS Operations (& Maintenance): Compliance/Conformance with Regulatory Requirements,Category,Incomplete
+CWE-1384,Improper Handling of Physical or Environmental Conditions,Weakness,Incomplete
+CWE-1385,Missing Origin Validation in WebSockets,Weakness,Incomplete
+CWE-1386,Insecure Operation on Windows Junction / Mount Point,Weakness,Incomplete
+CWE-1387,Weaknesses in the 2022 CWE Top 25 Most Dangerous Software Weaknesses,View,Draft
+CWE-1388,Physical Access Issues and Concerns,Category,Draft
+CWE-1389,Incorrect Parsing of Numbers with Different Radices,Weakness,Incomplete
+CWE-1390,Weak Authentication,Weakness,Incomplete
+CWE-1391,Use of Weak Credentials,Weakness,Incomplete
+CWE-1392,Use of Default Credentials,Weakness,Incomplete
+CWE-1393,Use of Default Password,Weakness,Incomplete
+CWE-1394,Use of Default Cryptographic Key,Weakness,Incomplete
+CWE-1395,Dependency on Vulnerable Third-Party Component,Weakness,Incomplete
+CWE-1396,Comprehensive Categorization: Access Control,Category,Incomplete
+CWE-1397,Comprehensive Categorization: Comparison,Category,Incomplete
+CWE-1398,Comprehensive Categorization: Component Interaction,Category,Incomplete
+CWE-1399,Comprehensive Categorization: Memory Safety,Category,Incomplete
+CWE-1400,Comprehensive Categorization for Software Assurance Trends,View,Draft
+CWE-1401,Comprehensive Categorization: Concurrency,Category,Incomplete
+CWE-1402,Comprehensive Categorization: Encryption,Category,Incomplete
+CWE-1403,Comprehensive Categorization: Exposed Resource,Category,Incomplete
+CWE-1404,Comprehensive Categorization: File Handling,Category,Incomplete
+CWE-1405,Comprehensive Categorization: Improper Check or Handling of Exceptional Conditions,Category,Incomplete
+CWE-1406,Comprehensive Categorization: Improper Input Validation,Category,Incomplete
+CWE-1407,Comprehensive Categorization: Improper Neutralization,Category,Incomplete
+CWE-1408,Comprehensive Categorization: Incorrect Calculation,Category,Incomplete
+CWE-1409,Comprehensive Categorization: Injection,Category,Incomplete
+CWE-1410,Comprehensive Categorization: Insufficient Control Flow Management,Category,Incomplete
+CWE-1411,Comprehensive Categorization: Insufficient Verification of Data Authenticity,Category,Incomplete
+CWE-1412,Comprehensive Categorization: Poor Coding Practices,Category,Incomplete
+CWE-1413,Comprehensive Categorization: Protection Mechanism Failure,Category,Incomplete
+CWE-1414,Comprehensive Categorization: Randomness,Category,Incomplete
+CWE-1415,Comprehensive Categorization: Resource Control,Category,Incomplete
+CWE-1416,Comprehensive Categorization: Resource Lifecycle Management,Category,Incomplete
+CWE-1417,Comprehensive Categorization: Sensitive Information Exposure,Category,Incomplete
+CWE-1418,Comprehensive Categorization: Violation of Secure Design Principles,Category,Incomplete
+CWE-1419,Incorrect Initialization of Resource,Weakness,Incomplete
+CWE-1420,Exposure of Sensitive Information during Transient Execution,Weakness,Incomplete
+CWE-1421,Exposure of Sensitive Information in Shared Microarchitectural Structures during Transient Execution,Weakness,Incomplete
+CWE-1422,Exposure of Sensitive Information caused by Incorrect Data Forwarding during Transient Execution,Weakness,Incomplete
+CWE-1423,Exposure of Sensitive Information caused by Shared Microarchitectural Predictor State that Influences Transient Execution,Weakness,Incomplete
+CWE-1424,Weaknesses Addressed by ISA/IEC 62443 Requirements,View,Draft
+CWE-1425,Weaknesses in the 2023 CWE Top 25 Most Dangerous Software Weaknesses,View,Draft
+CWE-2000,Comprehensive CWE Dictionary,View,Draft

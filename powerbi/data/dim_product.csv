@@ -1,0 +1,779 @@
+product_key,vendor,product,vendor_product
+1,7-Zip,7-Zip,7-Zip 7-Zip
+2,Accellion,FTA,Accellion FTA
+3,Acclaim Systems,USAHERDS,Acclaim Systems USAHERDS
+4,Acronis,Acronis Backup,Acronis Acronis Backup
+5,Acronis,Backup,Acronis Backup
+6,Acronis,Cyber Infrastructure (ACI),Acronis Cyber Infrastructure (ACI)
+7,Adminer,Adminer,Adminer Adminer
+8,Adobe,Acrobat,Adobe Acrobat
+9,Adobe,Acrobat and Reader,Adobe Acrobat and Reader
+10,Adobe,"Acrobat and Reader, Flash Player","Adobe Acrobat and Reader, Flash Player"
+11,Adobe,BlazeDS,Adobe BlazeDS
+12,Adobe,ColdFusion,Adobe ColdFusion
+13,Adobe,Commerce and Magento,Adobe Commerce and Magento
+14,Adobe,Commerce and Magento Open Source,Adobe Commerce and Magento Open Source
+15,Adobe,Commerce and Magento,Adobe Commerce and Magento
+16,Adobe,Experience Manager,Adobe Experience Manager
+17,Adobe,Experience Manager (AEM) Forms,Adobe Experience Manager (AEM) Forms
+18,Adobe,Flash Player,Adobe Flash Player
+19,Adobe,Flash Player and AIR,Adobe Flash Player and AIR
+20,Adobe,Reader,Adobe Reader
+21,Adobe,Reader and Acrobat,Adobe Reader and Acrobat
+22,ADOdb,ADOdb,ADOdb ADOdb
+23,Advantive,VeraCore,Advantive VeraCore
+24,Ahsay,AhsayCBS,Ahsay AhsayCBS
+25,Ajax.NET Professional,Ajax.NET Professional,Ajax.NET Professional Ajax.NET Professional
+26,Alcatel,OmniPCX Enterprise,Alcatel OmniPCX Enterprise
+27,Amcrest,Cameras and Network Video Recorder (NVR),Amcrest Cameras and Network Video Recorder (NVR)
+28,AMI,MegaRAC SPx,AMI MegaRAC SPx
+29,Android,Android Kernel,Android Android Kernel
+30,Android,Android OS,Android Android OS
+31,Android,Framework,Android Framework
+32,Android,Kernel,Android Kernel
+33,Android,Pixel,Android Pixel
+34,Android,Runtime,Android Runtime
+35,Apache,ActiveMQ,Apache ActiveMQ
+36,Apache,Airflow,Apache Airflow
+37,Apache,Airflow's Experimental API,Apache Airflow's Experimental API
+38,Apache,Apache,Apache Apache
+39,Apache,APISIX,Apache APISIX
+40,Apache,Axis,Apache Axis
+41,Apache,CouchDB,Apache CouchDB
+42,Apache,Flink,Apache Flink
+43,Apache,HTTP Server,Apache HTTP Server
+44,Apache,HugeGraph-Server,Apache HugeGraph-Server
+45,Apache,Kylin,Apache Kylin
+46,Apache,Log4j2,Apache Log4j2
+47,Apache,OFBiz,Apache OFBiz
+48,Apache,RocketMQ,Apache RocketMQ
+49,Apache,Roller,Apache Roller
+50,Apache,Shiro,Apache Shiro
+51,Apache,Solr,Apache Solr
+52,Apache,Spark,Apache Spark
+53,Apache,Struts,Apache Struts
+54,Apache,Struts 1,Apache Struts 1
+55,Apache,Struts 2,Apache Struts 2
+56,Apache,Superset,Apache Superset
+57,Apache,Tomcat,Apache Tomcat
+58,Apple,iOS,Apple iOS
+59,Apple,iOS and iPadOS,Apple iOS and iPadOS
+60,Apple,iOS and macOS,Apple iOS and macOS
+61,Apple,"iOS, iPadOS, and macOS","Apple iOS, iPadOS, and macOS"
+62,Apple,"iOS, iPadOS, and watchOS","Apple iOS, iPadOS, and watchOS"
+63,Apple,"iOS, macOS, watchOS","Apple iOS, macOS, watchOS"
+64,Apple,macOS,Apple macOS
+65,Apple,Multiple Products,Apple Multiple Products
+66,Apple,OS X,Apple OS X
+67,Aquasecurity,Trivy,Aquasecurity Trivy
+68,Arcadyan,Buffalo Firmware,Arcadyan Buffalo Firmware
+69,Arcserve,Unified Data Protection (UDP),Arcserve Unified Data Protection (UDP)
+70,Argo Project,Argo CD,Argo Project Argo CD
+71,Arista,Extensible Operating System,Arista Extensible Operating System
+72,Arista,VeloCloud Orchestrator,Arista VeloCloud Orchestrator
+73,Arm,Mali GPU Kernel Driver,Arm Mali GPU Kernel Driver
+74,Arm,Mali Graphics Processing Unit (GPU),Arm Mali Graphics Processing Unit (GPU)
+75,Arm,Trusted Firmware,Arm Trusted Firmware
+76,Array Networks,AG/vxAG ArrayOS,Array Networks AG/vxAG ArrayOS
+77,Array Networks,ArrayOS AG,Array Networks ArrayOS AG
+78,Artifex,Ghostscript,Artifex Ghostscript
+79,ASUS,Live Update,ASUS Live Update
+80,ASUS,Routers,ASUS Routers
+81,ASUS,RT-AX55 Routers,ASUS RT-AX55 Routers
+82,Atlassian,Bitbucket Server and Data Center,Atlassian Bitbucket Server and Data Center
+83,Atlassian,Confluence,Atlassian Confluence
+84,Atlassian,Confluence Data Center and Server,Atlassian Confluence Data Center and Server
+85,Atlassian,Confluence Server,Atlassian Confluence Server
+86,Atlassian,Confluence Server and Data Center,Atlassian Confluence Server and Data Center
+87,Atlassian,Confluence Server and Data Server,Atlassian Confluence Server and Data Server
+88,Atlassian,Confluence Server/Data Center,Atlassian Confluence Server/Data Center
+89,Atlassian,Crowd and Crowd Data Center,Atlassian Crowd and Crowd Data Center
+90,Atlassian,Jira Server and Data Center,Atlassian Jira Server and Data Center
+91,Atlassian,Multiple Products,Atlassian Multiple Products
+92,Audinate,Dante Discovery,Audinate Dante Discovery
+93,Aviatrix,Aviatrix Controller,Aviatrix Aviatrix Controller
+94,Aviatrix,Controllers,Aviatrix Controllers
+95,Balbooa,Forms,Balbooa Forms
+96,Barracuda Networks,Barracuda Email Security Gateway (ESG),Barracuda Networks Barracuda Email Security Gateway (ESG)
+97,Barracuda Networks,Email Security Gateway (ESG),Barracuda Networks Email Security Gateway (ESG)
+98,Barracuda Networks,Email Security Gateway (ESG) Appliance,Barracuda Networks Email Security Gateway (ESG) Appliance
+99,Barracuda Networks,Multiple Products,Barracuda Networks Multiple Products
+100,BerriAI,LiteLLM,BerriAI LiteLLM
+101,BeyondTrust,Privileged Remote Access (PRA) and Remote Support (RS),BeyondTrust Privileged Remote Access (PRA) and Remote Support (RS)
+102,BeyondTrust,Remote Support,BeyondTrust Remote Support
+103,BeyondTrust,Remote Support (RS) and Privileged Remote Access (PRA),BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA)
+104,BQE,BillQuick Web Suite,BQE BillQuick Web Suite
+105,Broadcom,Brocade Fabric OS,Broadcom Brocade Fabric OS
+106,Broadcom,VMware Aria Operations,Broadcom VMware Aria Operations
+107,Broadcom,VMware Aria Operations and VMware Tools,Broadcom VMware Aria Operations and VMware Tools
+108,Broadcom,VMware ESX,Broadcom VMware ESX
+109,Broadcom,VMware vCenter,Broadcom VMware vCenter
+110,Broadcom,VMware vCenter Server,Broadcom VMware vCenter Server
+111,Cacti,Cacti,Cacti Cacti
+112,ChakraCore,ChakraCore scripting engine,ChakraCore ChakraCore scripting engine
+113,Check Point,Multiple Products,Check Point Multiple Products
+114,Check Point,Quantum Security Gateways,Check Point Quantum Security Gateways
+115,Check Point,Security Gateway,Check Point Security Gateway
+116,Check Point,SmartConsole,Check Point SmartConsole
+117,Checkbox,Checkbox Survey,Checkbox Checkbox Survey
+118,Cisco,Adaptive Security Appliance (ASA),Cisco Adaptive Security Appliance (ASA)
+119,Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),Cisco Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)
+120,Cisco,Adaptive Security Appliance and Firepower Threat Defense,Cisco Adaptive Security Appliance and Firepower Threat Defense
+121,Cisco,AnyConnect Secure,Cisco AnyConnect Secure
+122,Cisco,BroadWorks,Cisco BroadWorks
+123,Cisco,Catalyst 4500 Series Switches and Cisco Catalyst 4500-X Series Switches,Cisco Catalyst 4500 Series Switches and Cisco Catalyst 4500-X Series Switches
+124,Cisco,Catalyst 6800 Series Switches,Cisco Catalyst 6800 Series Switches
+125,Cisco,Catalyst SD-WAN,Cisco Catalyst SD-WAN
+126,Cisco,Catalyst SD-WAN Controller and Manager,Cisco Catalyst SD-WAN Controller and Manager
+127,Cisco,Catalyst SD-WAN Manager,Cisco Catalyst SD-WAN Manager
+128,Cisco,Catalyst SD-WAN Manger,Cisco Catalyst SD-WAN Manger
+129,Cisco,Cisco IOS XE Web UI,Cisco Cisco IOS XE Web UI
+130,Cisco,Cisco IP Phones,Cisco Cisco IP Phones
+131,Cisco,Expressway Series,Cisco Expressway Series
+132,Cisco,HyperFlex HX,Cisco HyperFlex HX
+133,Cisco,Identity Services Engine,Cisco Identity Services Engine
+134,Cisco,IOS,Cisco IOS
+135,Cisco,IOS and IOS XE,Cisco IOS and IOS XE
+136,Cisco,IOS and IOS XE Software,Cisco IOS and IOS XE Software
+137,Cisco,IOS Software,Cisco IOS Software
+138,Cisco,IOS software,Cisco IOS software
+139,Cisco,IOS Software and Cisco IOS XE Software,Cisco IOS Software and Cisco IOS XE Software
+140,Cisco,IOS XE Software,Cisco IOS XE Software
+141,Cisco,IOS XE Web UI,Cisco IOS XE Web UI
+142,Cisco,IOS XR,Cisco IOS XR
+143,Cisco,"IOS, IOS XR, and IOS XE","Cisco IOS, IOS XR, and IOS XE"
+144,Cisco,"IOS, XR, and XE Software","Cisco IOS, XR, and XE Software"
+145,Cisco,Multiple Products,Cisco Multiple Products
+146,Cisco,NX-OS,Cisco NX-OS
+147,Cisco,Prime Data Center Network Manager (DCNM),Cisco Prime Data Center Network Manager (DCNM)
+148,Cisco,RV Series Routers,Cisco RV Series Routers
+149,Cisco,SD-WAN,Cisco SD-WAN
+150,Cisco,Secure Access Control System (ACS),Cisco Secure Access Control System (ACS)
+151,Cisco,Secure Email Gateway,Cisco Secure Email Gateway
+152,Cisco,Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD),Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD)
+153,Cisco,Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software,Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software
+154,Cisco,Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense,Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense
+155,Cisco,Secure Firewall ASA Software and Cisco Secure FTD Software,Cisco Secure Firewall ASA Software and Cisco Secure FTD Software
+156,Cisco,Secure Firewall Management Center (FMC),Cisco Secure Firewall Management Center (FMC)
+157,Cisco,Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management,Cisco Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management
+158,Cisco,Small Business RV Series Routers,Cisco Small Business RV Series Routers
+159,Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers","Cisco Small Business RV160, RV260, RV340, and RV345 Series Routers"
+160,Cisco,Small Business RV320 and RV325 Dual Gigabit WAN VPN Routers,Cisco Small Business RV320 and RV325 Dual Gigabit WAN VPN Routers
+161,Cisco,Small Business RV320 and RV325 Routers,Cisco Small Business RV320 and RV325 Routers
+162,Cisco,Smart Licensing Utility,Cisco Smart Licensing Utility
+163,Cisco,Unified Communications Manager,Cisco Unified Communications Manager
+164,Cisco,VPN Routers,Cisco VPN Routers
+165,Citrix,Application Delivery Controller (ADC) and Gateway,Citrix Application Delivery Controller (ADC) and Gateway
+166,Citrix,"Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance","Citrix Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance"
+167,Citrix,Content Collaboration,Citrix Content Collaboration
+168,Citrix,NetScaler,Citrix NetScaler
+169,Citrix,NetScaler ADC and Gateway,Citrix NetScaler ADC and Gateway
+170,Citrix,NetScaler ADC and NetScaler Gateway,Citrix NetScaler ADC and NetScaler Gateway
+171,Citrix,"NetScaler SD-WAN Enterprise, CloudBridge Virtual WAN, and XenMobile Server","Citrix NetScaler SD-WAN Enterprise, CloudBridge Virtual WAN, and XenMobile Server"
+172,Citrix,SD-WAN and NetScaler,Citrix SD-WAN and NetScaler
+173,Citrix,Session Recording,Citrix Session Recording
+174,Citrix,ShareFile,Citrix ShareFile
+175,Citrix,StoreFront Server,Citrix StoreFront Server
+176,Citrix,Workspace Application and Receiver for Windows,Citrix Workspace Application and Receiver for Windows
+177,Claris,FileMaker Server,Claris FileMaker Server
+178,Cleo,Multiple Products,Cleo Multiple Products
+179,Code Aurora,ACDB Audio Driver,Code Aurora ACDB Audio Driver
+180,Collabora,Collabora Online – Built-in CODE Server,Collabora Collabora Online – Built-in CODE Server
+181,Commvault,Command Center,Commvault Command Center
+182,Commvault,Web Server,Commvault Web Server
+183,ConnectWise,ScreenConnect,ConnectWise ScreenConnect
+184,Craft CMS,Craft CMS,Craft CMS Craft CMS
+185,Crestron,Multiple Products,Crestron Multiple Products
+186,CrushFTP,CrushFTP,CrushFTP CrushFTP
+187,CWP,Control Web Panel,CWP Control Web Panel
+188,CyberPersons,CyberPanel,CyberPersons CyberPanel
+189,D-Link,DCS-2530L and DCS-2670L Devices,D-Link DCS-2530L and DCS-2670L Devices
+190,D-Link,DCS-930L Devices,D-Link DCS-930L Devices
+191,D-Link,DIR-300 Router,D-Link DIR-300 Router
+192,D-Link,DIR-600 Router,D-Link DIR-600 Router
+193,D-Link,DIR-605 Router,D-Link DIR-605 Router
+194,D-Link,DIR-610 Devices,D-Link DIR-610 Devices
+195,D-Link,DIR-645 Router,D-Link DIR-645 Router
+196,D-Link,DIR-820 Router,D-Link DIR-820 Router
+197,D-Link,DIR-820L,D-Link DIR-820L
+198,D-Link,DIR-823X,D-Link DIR-823X
+199,D-Link,DIR-825 R1 Devices,D-Link DIR-825 R1 Devices
+200,D-Link,DIR-859 Router,D-Link DIR-859 Router
+201,D-Link,DNR-322L,D-Link DNR-322L
+202,D-Link,DNS-320 Device,D-Link DNS-320 Device
+203,D-Link,DNS-320 Storage Device,D-Link DNS-320 Storage Device
+204,D-Link,DSL-2750B Devices,D-Link DSL-2750B Devices
+205,D-Link,DSL-2760U,D-Link DSL-2760U
+206,D-Link,DWL-2600AP Access Point,D-Link DWL-2600AP Access Point
+207,D-Link,Multiple NAS Devices,D-Link Multiple NAS Devices
+208,D-Link,Multiple Routers,D-Link Multiple Routers
+209,D-Link,Routers,D-Link Routers
+210,D-Link and TRENDnet,Multiple Devices,D-Link and TRENDnet Multiple Devices
+211,Daemon,Daemon Tools Lite,Daemon Daemon Tools Lite
+212,Dahua,IP Camera Firmware,Dahua IP Camera Firmware
+213,Danfoss,AK-SM 800A Series,Danfoss AK-SM 800A Series
+214,Dasan,Gigabit Passive Optical Network (GPON) Routers,Dasan Gigabit Passive Optical Network (GPON) Routers
+215,Dassault Systèmes,DELMIA Apriso,Dassault Systèmes DELMIA Apriso
+216,DD-WRT,DD-WRT,DD-WRT DD-WRT
+217,Dell,dbutil Driver,Dell dbutil Driver
+218,Dell,RecoverPoint for Virtual Machines (RP4VMs),Dell RecoverPoint for Virtual Machines (RP4VMs)
+219,Delta Electronics,DOPSoft 2,Delta Electronics DOPSoft 2
+220,Digiever,DS-2105 Pro,Digiever DS-2105 Pro
+221,Docker,Desktop Community Edition,Docker Desktop Community Edition
+222,dotCMS,dotCMS,dotCMS dotCMS
+223,DotNetNuke (DNN),DotNetNuke (DNN),DotNetNuke (DNN) DotNetNuke (DNN)
+224,DrayTek,Multiple Vigor Routers,DrayTek Multiple Vigor Routers
+225,DrayTek,Vigor Routers,DrayTek Vigor Routers
+226,DrayTek,VigorConnect,DrayTek VigorConnect
+227,Drupal,Core,Drupal Core
+228,Drupal,Drupal core,Drupal Drupal core
+229,Drupal,Drupal Core,Drupal Drupal Core
+230,Edimax,IC-7100 IP Camera,Edimax IC-7100 IP Camera
+231,EG Secure Solutions,SiteGuard Server Edition,EG Secure Solutions SiteGuard Server Edition
+232,Elastic,Elasticsearch,Elastic Elasticsearch
+233,Elastic,Kibana,Elastic Kibana
+234,Embedthis,GoAhead,Embedthis GoAhead
+235,Erlang,Erlang/OTP,Erlang Erlang/OTP
+236,Exim,Exim,Exim Exim
+237,Exim,Exim Internet Mailer,Exim Exim Internet Mailer
+238,Exim,Mail Transfer Agent (MTA),Exim Mail Transfer Agent (MTA)
+239,EyesOfNetwork,EyesOfNetwork,EyesOfNetwork EyesOfNetwork
+240,F5,AI Guardrails and Red Team,F5 AI Guardrails and Red Team
+241,F5,BIG-IP,F5 BIG-IP
+242,F5,BIG-IP and BIG-IQ Centralized Management,F5 BIG-IP and BIG-IQ Centralized Management
+243,F5,BIG-IP APM,F5 BIG-IP APM
+244,F5,BIG-IP Configuration Utility,F5 BIG-IP Configuration Utility
+245,F5,BIG-IP Traffic Management Microkernel,F5 BIG-IP Traffic Management Microkernel
+246,FatPipe,"WARP, IPVPN, and MPVPN software","FatPipe WARP, IPVPN, and MPVPN software"
+247,ForgeRock,Access Management (AM),ForgeRock Access Management (AM)
+248,Fortinet,FortiAnalyzer and FortiManager,Fortinet FortiAnalyzer and FortiManager
+249,Fortinet,FortiClient EMS,Fortinet FortiClient EMS
+250,Fortinet,FortiMail,Fortinet FortiMail
+251,Fortinet,FortiManager,Fortinet FortiManager
+252,Fortinet,FortiOS,Fortinet FortiOS
+253,Fortinet,FortiOS and FortiADC,Fortinet FortiOS and FortiADC
+254,Fortinet,FortiOS and FortiProxy,Fortinet FortiOS and FortiProxy
+255,Fortinet,FortiOS and FortiProxy SSL-VPN,Fortinet FortiOS and FortiProxy SSL-VPN
+256,Fortinet,FortiSandbox,Fortinet FortiSandbox
+257,Fortinet,FortiWeb,Fortinet FortiWeb
+258,Fortinet,Multiple Products,Fortinet Multiple Products
+259,Fortra,Cobalt Strike,Fortra Cobalt Strike
+260,Fortra,GoAnywhere MFT,Fortra GoAnywhere MFT
+261,FreeType,FreeType,FreeType FreeType
+262,Fuel CMS,Fuel CMS,Fuel CMS Fuel CMS
+263,FXC,"AE1021, AE1021PE","FXC AE1021, AE1021PE"
+264,GeoVision,Multiple Devices,GeoVision Multiple Devices
+265,GIGABYTE,Multiple Products,GIGABYTE Multiple Products
+266,Git,Git,Git Git
+267,Gitea,Gitea,Gitea Gitea
+268,GitLab,Community and Enterprise Editions,GitLab Community and Enterprise Editions
+269,GitLab,Community Edition and Enterprise Edition,GitLab Community Edition and Enterprise Edition
+270,GitLab,GitLab,GitLab GitLab
+271,GitLab,GitLab CE/EE,GitLab GitLab CE/EE
+272,Gladinet,CentreStack,Gladinet CentreStack
+273,Gladinet,CentreStack and Triofox,Gladinet CentreStack and Triofox
+274,Gladinet,Triofox,Gladinet Triofox
+275,GNU,Bourne-Again Shell (Bash),GNU Bourne-Again Shell (Bash)
+276,GNU,GNU Bash,GNU GNU Bash
+277,GNU,GNU C Library,GNU GNU C Library
+278,GNU,InetUtils,GNU InetUtils
+279,Gogs,Gogs,Gogs Gogs
+280,Google,Brotli,Google Brotli
+281,Google,Chrome,Google Chrome
+282,Google,Chrome Blink,Google Chrome Blink
+283,Google,Chrome for Android UI,Google Chrome for Android UI
+284,Google,Chrome FreeType,Google Chrome FreeType
+285,Google,Chrome Media,Google Chrome Media
+286,Google,Chrome WebAudio,Google Chrome WebAudio
+287,Google,Chromium,Google Chromium
+288,Google,Chromium Animation,Google Chromium Animation
+289,Google,Chromium Blink,Google Chromium Blink
+290,Google,Chromium GPU,Google Chromium GPU
+291,Google,Chromium Indexed DB API,Google Chromium Indexed DB API
+292,Google,Chromium Intents,Google Chromium Intents
+293,Google,Chromium libvpx,Google Chromium libvpx
+294,Google,Chromium Mojo,Google Chromium Mojo
+295,Google,Chromium Network Service,Google Chromium Network Service
+296,Google,Chromium PopupBlocker,Google Chromium PopupBlocker
+297,Google,Chromium Portals,Google Chromium Portals
+298,Google,Chromium Skia,Google Chromium Skia
+299,Google,Chromium V8,Google Chromium V8
+300,Google,Chromium WebGL,Google Chromium WebGL
+301,Google,Chromium WebP,Google Chromium WebP
+302,Google,Chromium WebRTC,Google Chromium WebRTC
+303,Google,Dawn,Google Dawn
+304,Google,Pixel,Google Pixel
+305,Google,Skia,Google Skia
+306,GPUStack,GPUStack,GPUStack GPUStack
+307,Grafana,Grafana,Grafana Grafana
+308,Grafana Labs,Grafana,Grafana Labs Grafana
+309,Grandstream,UCM6200,Grandstream UCM6200
+310,Hewlett Packard (HP),OpenView Network Node Manager,Hewlett Packard (HP) OpenView Network Node Manager
+311,Hewlett Packard (HP),"ProCurve Manager (PCM), PCM+, Identity Driven Manager (IDM), and Application Lifecycle Management","Hewlett Packard (HP) ProCurve Manager (PCM), PCM+, Identity Driven Manager (IDM), and Application Lifecycle Management"
+312,Hewlett Packard Enterprise (HPE),Juniper Session Smart Conductor and Session Smart Router,Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router
+313,Hewlett Packard Enterprise (HPE),OneView,Hewlett Packard Enterprise (HPE) OneView
+314,Hikvision,Multiple Products,Hikvision Multiple Products
+315,Hikvision,Security cameras web server,Hikvision Security cameras web server
+316,Hitachi Vantara,Pentaho Business Analytics (BA) Server,Hitachi Vantara Pentaho Business Analytics (BA) Server
+317,IBM,Aspera Faspex,IBM Aspera Faspex
+318,IBM,Data Risk Manager,IBM Data Risk Manager
+319,IBM,InfoSphere BigInsights,IBM InfoSphere BigInsights
+320,IBM,Langflow,IBM Langflow
+321,IBM,Planning Analytics,IBM Planning Analytics
+322,IBM,WebSphere Application Server and Server Hypervisor Edition,IBM WebSphere Application Server and Server Hypervisor Edition
+323,iCagenda,iCagenda,iCagenda iCagenda
+324,Idunno,AntiCsrf,Idunno AntiCsrf
+325,IETF,HTTP/2,IETF HTTP/2
+326,IETF,Service Location Protocol (SLP),IETF Service Location Protocol (SLP)
+327,IGEL,IGEL OS,IGEL IGEL OS
+328,Ignite Realtime,Openfire,Ignite Realtime Openfire
+329,ImageMagick,ImageMagick,ImageMagick ImageMagick
+330,InduSoft,Web Studio,InduSoft Web Studio
+331,Intel,"Active Management Technology (AMT), Small Business Technology (SBT), and Standard Manageability","Intel Active Management Technology (AMT), Small Business Technology (SBT), and Standard Manageability"
+332,Intel,Ethernet Diagnostics Driver for Windows,Intel Ethernet Diagnostics Driver for Windows
+333,ISC,BIND,ISC BIND
+334,Ivanti,Cloud Services Appliance,Ivanti Cloud Services Appliance
+335,Ivanti,Cloud Services Appliance (CSA),Ivanti Cloud Services Appliance (CSA)
+336,Ivanti,Connect Secure,Ivanti Connect Secure
+337,Ivanti,Connect Secure and Policy Secure,Ivanti Connect Secure and Policy Secure
+338,Ivanti,"Connect Secure, Policy Secure, and Neurons","Ivanti Connect Secure, Policy Secure, and Neurons"
+339,Ivanti,"Connect Secure, Policy Secure, and ZTA Gateways","Ivanti Connect Secure, Policy Secure, and ZTA Gateways"
+340,Ivanti,Endpoint Manager (EPM),Ivanti Endpoint Manager (EPM)
+341,Ivanti,Endpoint Manager Cloud Service Appliance (EPM CSA),Ivanti Endpoint Manager Cloud Service Appliance (EPM CSA)
+342,Ivanti,Endpoint Manager Mobile (EPMM),Ivanti Endpoint Manager Mobile (EPMM)
+343,Ivanti,Endpoint Manager Mobile (EPMM) and MobileIron Core,Ivanti Endpoint Manager Mobile (EPMM) and MobileIron Core
+344,Ivanti,MobileIron Multiple Products,Ivanti MobileIron Multiple Products
+345,Ivanti,Pulse Connect Secure,Ivanti Pulse Connect Secure
+346,Ivanti,Pulse Connect Secure and Pulse Policy Secure,Ivanti Pulse Connect Secure and Pulse Policy Secure
+347,Ivanti,Sentry,Ivanti Sentry
+348,Ivanti,Virtual Traffic Manager,Ivanti Virtual Traffic Manager
+349,Jenkins,Jenkins,Jenkins Jenkins
+350,Jenkins,Jenkins Command Line Interface (CLI),Jenkins Jenkins Command Line Interface (CLI)
+351,Jenkins,Jenkins Stapler Web Framework,Jenkins Jenkins Stapler Web Framework
+352,Jenkins,Jenkins User Interface (UI),Jenkins Jenkins User Interface (UI)
+353,Jenkins,Matrix Project Plugin,Jenkins Matrix Project Plugin
+354,Jenkins,Script Security Plugin,Jenkins Script Security Plugin
+355,JetBrains,TeamCity,JetBrains TeamCity
+356,JFrog,Artifactory,JFrog Artifactory
+357,Joomla!,Joomla!,Joomla! Joomla!
+358,Joomlack,Page Builder,Joomlack Page Builder
+359,JoomShaper,SP Page Builder,JoomShaper SP Page Builder
+360,JQuery,JQuery,JQuery JQuery
+361,Juniper,Junos OS,Juniper Junos OS
+362,Juniper,ScreenOS,Juniper ScreenOS
+363,Justice AV Solutions,Viewer,Justice AV Solutions Viewer
+364,Kaseya,Virtual System/Server Administrator (VSA),Kaseya Virtual System/Server Administrator (VSA)
+365,Kentico,Kentico Xperience,Kentico Kentico Xperience
+366,Kentico,Xperience,Kentico Xperience
+367,Kentico,Xperience CMS,Kentico Xperience CMS
+368,Kestra,Kestra OSS,Kestra Kestra OSS
+369,Kingsoft,WPS Office,Kingsoft WPS Office
+370,Kludex,Starlette,Kludex Starlette
+371,KNX Association,KNX Protocol Connection Authorization Option 1,KNX Association KNX Protocol Connection Authorization Option 1
+372,Langflow,Langflow,Langflow Langflow
+373,Lantronix,EDS5000,Lantronix EDS5000
+374,Laravel,Ignition,Laravel Ignition
+375,Laravel,Laravel Framework,Laravel Laravel Framework
+376,Laravel,Livewire,Laravel Livewire
+377,LG,N1A1 NAS,LG N1A1 NAS
+378,Libraesva,Email Security Gateway,Libraesva Email Security Gateway
+379,Liferay,Liferay Portal,Liferay Liferay Portal
+380,Liferay,Portal and DXP,Liferay Portal and DXP
+381,Linux,Kernel,Linux Kernel
+382,LiteSpeed,cPanel Plugin,LiteSpeed cPanel Plugin
+383,Looking Glass,Multi-Router Looking Glass (MRLG),Looking Glass Multi-Router Looking Glass (MRLG)
+384,Marimo,Marimo,Marimo Marimo
+385,McAfee,McAfee Total Protection (MTP),McAfee McAfee Total Protection (MTP)
+386,MDaemon,Email Server,MDaemon Email Server
+387,MediaTek,Multiple Chipsets,MediaTek Multiple Chipsets
+388,Meta,React Server Components,Meta React Server Components
+389,Meta Platforms,WhatsApp,Meta Platforms WhatsApp
+390,Metabase,Metabase,Metabase Metabase
+391,Micro Focus,Micro Focus Access Manager,Micro Focus Micro Focus Access Manager
+392,Micro Focus,Operation Bridge Reporter (OBR),Micro Focus Operation Bridge Reporter (OBR)
+393,Microsoft,.NET Core and Visual Studio,Microsoft .NET Core and Visual Studio
+394,Microsoft,.NET Framework,Microsoft .NET Framework
+395,Microsoft,".NET Framework, SharePoint, Visual Studio","Microsoft .NET Framework, SharePoint, Visual Studio"
+396,Microsoft,Active Directory,Microsoft Active Directory
+397,Microsoft,Active Directory Federation Services,Microsoft Active Directory Federation Services
+398,Microsoft,Ancillary Function Driver (afd.sys),Microsoft Ancillary Function Driver (afd.sys)
+399,Microsoft,ATM Font Driver,Microsoft ATM Font Driver
+400,Microsoft,Azure API Management (APIM),Microsoft Azure API Management (APIM)
+401,Microsoft,Client-Server Run-time Subsystem (CSRSS),Microsoft Client-Server Run-time Subsystem (CSRSS)
+402,Microsoft,Configuration Manager,Microsoft Configuration Manager
+403,Microsoft,Defender,Microsoft Defender
+404,Microsoft,DirectX,Microsoft DirectX
+405,Microsoft,DirectX Graphics Kernel (DXGKRNL),Microsoft DirectX Graphics Kernel (DXGKRNL)
+406,Microsoft,DWM Core Library,Microsoft DWM Core Library
+407,Microsoft,Edge,Microsoft Edge
+408,Microsoft,Edge and Internet Explorer,Microsoft Edge and Internet Explorer
+409,Microsoft,Enhanced Cryptographic Provider,Microsoft Enhanced Cryptographic Provider
+410,Microsoft,Excel,Microsoft Excel
+411,Microsoft,Exchange,Microsoft Exchange
+412,Microsoft,Exchange Server,Microsoft Exchange Server
+413,Microsoft,Forefront Threat Management Gateway (TMG),Microsoft Forefront Threat Management Gateway (TMG)
+414,Microsoft,Graphics Component,Microsoft Graphics Component
+415,Microsoft,Graphics Device Interface (GDI),Microsoft Graphics Device Interface (GDI)
+416,Microsoft,HTTP Protocol Stack,Microsoft HTTP Protocol Stack
+417,Microsoft,HTTP.sys,Microsoft HTTP.sys
+418,Microsoft,Hyper-V RemoteFX,Microsoft Hyper-V RemoteFX
+419,Microsoft,Input Method Editor (IME) Japanese,Microsoft Input Method Editor (IME) Japanese
+420,Microsoft,Internet Explorer,Microsoft Internet Explorer
+421,Microsoft,Internet Explorer and Edge,Microsoft Internet Explorer and Edge
+422,Microsoft,Internet Explorer Scripting Engine,Microsoft Internet Explorer Scripting Engine
+423,Microsoft,Internet Information Services (IIS),Microsoft Internet Information Services (IIS)
+424,Microsoft,Internet Key Exchange (IKE) Service Extensions,Microsoft Internet Key Exchange (IKE) Service Extensions
+425,Microsoft,Kerberos Key Distribution Center (KDC),Microsoft Kerberos Key Distribution Center (KDC)
+426,Microsoft,Malware Protection Engine,Microsoft Malware Protection Engine
+427,Microsoft,Microsoft,Microsoft Microsoft
+428,Microsoft,MSCOMCTL.OCX,Microsoft MSCOMCTL.OCX
+429,Microsoft,MSHTML,Microsoft MSHTML
+430,Microsoft,Netlogon,Microsoft Netlogon
+431,Microsoft,Office,Microsoft Office
+432,Microsoft,Office and WordPad,Microsoft Office and WordPad
+433,Microsoft,Office Outlook,Microsoft Office Outlook
+434,Microsoft,Open Management Infrastructure (OMI),Microsoft Open Management Infrastructure (OMI)
+435,Microsoft,Outlook,Microsoft Outlook
+436,Microsoft,Partner Center,Microsoft Partner Center
+437,Microsoft,Power Pages,Microsoft Power Pages
+438,Microsoft,PowerPoint,Microsoft PowerPoint
+439,Microsoft,Project,Microsoft Project
+440,Microsoft,Publisher,Microsoft Publisher
+441,Microsoft,Remote Desktop Services,Microsoft Remote Desktop Services
+442,Microsoft,SharePoint,Microsoft SharePoint
+443,Microsoft,SharePoint Server,Microsoft SharePoint Server
+444,Microsoft,Silverlight,Microsoft Silverlight
+445,Microsoft,Skype for Business,Microsoft Skype for Business
+446,Microsoft,SmartScreen Prompt,Microsoft SmartScreen Prompt
+447,Microsoft,SMBv1,Microsoft SMBv1
+448,Microsoft,SMBv1 server,Microsoft SMBv1 server
+449,Microsoft,SMBv3,Microsoft SMBv3
+450,Microsoft,SQL Server,Microsoft SQL Server
+451,Microsoft,Streaming Service,Microsoft Streaming Service
+452,Microsoft,Streaming Service Proxy,Microsoft Streaming Service Proxy
+453,Microsoft,Task Scheduler,Microsoft Task Scheduler
+454,Microsoft,Update Notification Manager,Microsoft Update Notification Manager
+455,Microsoft,Visual Basic for Applications (VBA),Microsoft Visual Basic for Applications (VBA)
+456,Microsoft,Win32k,Microsoft Win32k
+457,Microsoft,Windows,Microsoft Windows
+458,Microsoft,Windows Ancillary Function Driver for WinSock,Microsoft Windows Ancillary Function Driver for WinSock
+459,Microsoft,Windows CNG Key Isolation Service,Microsoft Windows CNG Key Isolation Service
+460,Microsoft,Windows COM+ Event System Service,Microsoft Windows COM+ Event System Service
+461,Microsoft,WinVerifyTrust function,Microsoft WinVerifyTrust function
+462,Microsoft,Word,Microsoft Word
+463,Microsoft,WordPad,Microsoft WordPad
+464,Microsoft,XML Core Services,Microsoft XML Core Services
+465,MikroTik,RouterOS,MikroTik RouterOS
+466,MinIO,MinIO,MinIO MinIO
+467,Mirasvit,Mirasvit Full Page Cache Warmer,Mirasvit Mirasvit Full Page Cache Warmer
+468,Mitel,MiCollab,Mitel MiCollab
+469,Mitel,"MiCollab, MiVoice Business Express","Mitel MiCollab, MiVoice Business Express"
+470,Mitel,MiVoice Connect,Mitel MiVoice Connect
+471,Mitel,SIP Phones,Mitel SIP Phones
+472,MLflow,MLflow,MLflow MLflow
+473,MongoDB,mongo-express,MongoDB mongo-express
+474,MongoDB,MongoDB and MongoDB Server,MongoDB MongoDB and MongoDB Server
+475,Motex,LANSCOPE Endpoint Manager,Motex LANSCOPE Endpoint Manager
+476,Mozilla,Firefox,Mozilla Firefox
+477,Mozilla,Firefox and Thunderbird,Mozilla Firefox and Thunderbird
+478,Mozilla,"Firefox, Firefox ESR, and Thunderbird","Mozilla Firefox, Firefox ESR, and Thunderbird"
+479,Mozilla,Multiple Products,Mozilla Multiple Products
+480,N-able,MailAssure,N-able MailAssure
+481,N-able,N-central,N-able N-central
+482,N-able,N-Central,N-able N-Central
+483,n8n,n8n,n8n n8n
+484,Nagios,Nagios XI,Nagios Nagios XI
+485,NAKIVO,Backup and Replication,NAKIVO Backup and Replication
+486,NETGEAR,DGN2200 Devices,NETGEAR DGN2200 Devices
+487,NETGEAR,JGS516PE Devices,NETGEAR JGS516PE Devices
+488,NETGEAR,Multiple Devices,NETGEAR Multiple Devices
+489,NETGEAR,Multiple Routers,NETGEAR Multiple Routers
+490,NETGEAR,Wireless Access Point (WAP) Devices,NETGEAR Wireless Access Point (WAP) Devices
+491,NETGEAR,Wireless Router DGN2200,NETGEAR Wireless Router DGN2200
+492,NETGEAR,WNR2000v5 Router,NETGEAR WNR2000v5 Router
+493,Netis,WF2419 Devices,Netis WF2419 Devices
+494,Netwrix,Auditor,Netwrix Auditor
+495,NextGen Healthcare,Mirth Connect,NextGen Healthcare Mirth Connect
+496,Nice,Linear eMerge E3-Series,Nice Linear eMerge E3-Series
+497,North Grid,Proself,North Grid Proself
+498,Nostromo,nhttpd,Nostromo nhttpd
+499,Notepad++,Notepad++,Notepad++ Notepad++
+500,Novi Survey,Novi Survey,Novi Survey Novi Survey
+501,Npm package,System Information Library for Node.JS,Npm package System Information Library for Node.JS
+502,NUUO,NVRmini Devices,NUUO NVRmini Devices
+503,NUUO,NVRmini2 Devices,NUUO NVRmini2 Devices
+504,Nx,Nx Console,Nx Nx Console
+505,October CMS,October CMS,October CMS October CMS
+506,Omnissa,Workspace One UEM,Omnissa Workspace One UEM
+507,ONLYOFFICE,Docs,ONLYOFFICE Docs
+508,ONLYOFFICE,Workspace,ONLYOFFICE Workspace
+509,OpenBSD,OpenSMTPD,OpenBSD OpenSMTPD
+510,OpenBSD,OpenSSH,OpenBSD OpenSSH
+511,OpenPLC,ScadaBR,OpenPLC ScadaBR
+512,OpenSSL,OpenSSL,OpenSSL OpenSSL
+513,Openwave Messaging Limited,Webtop Media Transcoder,Openwave Messaging Limited Webtop Media Transcoder
+514,Optimizely,Web Experimentation,Optimizely Web Experimentation
+515,Oracle,ADF Faces,Oracle ADF Faces
+516,Oracle,Agile Product Lifecycle Management (PLM),Oracle Agile Product Lifecycle Management (PLM)
+517,Oracle,BI Publisher (Formerly XML Publisher),Oracle BI Publisher (Formerly XML Publisher)
+518,Oracle,E-Business Suite,Oracle E-Business Suite
+519,Oracle,Fusion Middleware,Oracle Fusion Middleware
+520,Oracle,HTTP Server and Oracle Weblogic Server Proxy Plug-in,Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in
+521,Oracle,Intelligence Enterprise Edition,Oracle Intelligence Enterprise Edition
+522,Oracle,Java Runtime Environment (JRE),Oracle Java Runtime Environment (JRE)
+523,Oracle,Java SE,Oracle Java SE
+524,Oracle,Java SE and JRockit,Oracle Java SE and JRockit
+525,Oracle,Java SE JDK and JRE,Oracle Java SE JDK and JRE
+526,Oracle,Multiple Products,Oracle Multiple Products
+527,Oracle,PeopleSoft Enterprise PeopleTools,Oracle PeopleSoft Enterprise PeopleTools
+528,Oracle,Solaris,Oracle Solaris
+529,Oracle,Solaris and Zettabyte File System (ZFS),Oracle Solaris and Zettabyte File System (ZFS)
+530,Oracle,VirtualBox,Oracle VirtualBox
+531,Oracle,WebLogic Server,Oracle WebLogic Server
+532,OSGeo,GeoServer,OSGeo GeoServer
+533,OSGeo,JAI-EXT,OSGeo JAI-EXT
+534,ownCloud,ownCloud,ownCloud ownCloud
+535,ownCloud,ownCloud graphapi,ownCloud ownCloud graphapi
+536,Paessler,PRTG Network Monitor,Paessler PRTG Network Monitor
+537,Palo Alto Networks,Expedition,Palo Alto Networks Expedition
+538,Palo Alto Networks,PAN-OS,Palo Alto Networks PAN-OS
+539,PaperCut,MF/NG,PaperCut MF/NG
+540,PaperCut,NG/MF,PaperCut NG/MF
+541,PEAR,Archive_Tar,PEAR Archive_Tar
+542,Perforce,Puppet Enterprise,Perforce Puppet Enterprise
+543,Perl,Exiftool,Perl Exiftool
+544,PHP,FastCGI Process Manager (FPM),PHP FastCGI Process Manager (FPM)
+545,PHP,PHP,PHP PHP
+546,PHP,PHPMailer,PHP PHPMailer
+547,PHP Group,PHP,PHP Group PHP
+548,phpMyAdmin,phpMyAdmin,phpMyAdmin phpMyAdmin
+549,PHPUnit,PHPUnit,PHPUnit PHPUnit
+550,Pi-hole,AdminLTE,Pi-hole AdminLTE
+551,Ping Identity,PingAM,Ping Identity PingAM
+552,Ping Identity,PingIDM,Ping Identity PingIDM
+553,PlaySMS,PlaySMS,PlaySMS PlaySMS
+554,Plex,Media Server,Plex Media Server
+555,Prettier,eslint-config-prettier,Prettier eslint-config-prettier
+556,Primetek,Primefaces Application,Primetek Primefaces Application
+557,ProFTPD,ProFTPD,ProFTPD ProFTPD
+558,Progress,ASP.NET AJAX and Sitefinity,Progress ASP.NET AJAX and Sitefinity
+559,Progress,Kemp LoadMaster,Progress Kemp LoadMaster
+560,Progress,LoadMaster,Progress LoadMaster
+561,Progress,MOVEit Transfer,Progress MOVEit Transfer
+562,Progress,Telerik Report Server,Progress Telerik Report Server
+563,Progress,Telerik UI for ASP.NET AJAX,Progress Telerik UI for ASP.NET AJAX
+564,Progress,WhatsUp Gold,Progress WhatsUp Gold
+565,Progress,WS_FTP Server,Progress WS_FTP Server
+566,Project MONAI,MONAI Label,Project MONAI MONAI Label
+567,ProjectSend,ProjectSend,ProjectSend ProjectSend
+568,PTC,Windchill and FlexPLM,PTC Windchill and FlexPLM
+569,PTZOptics,PT30X-SDI/NDI Cameras,PTZOptics PT30X-SDI/NDI Cameras
+570,Pulse Secure,Pulse Connect Secure,Pulse Secure Pulse Connect Secure
+571,Qlik,Sense,Qlik Sense
+572,QNAP,Network Attached Storage (NAS),QNAP Network Attached Storage (NAS)
+573,QNAP,Photo Station,QNAP Photo Station
+574,QNAP,QNAP Network-Attached Storage (NAS),QNAP QNAP Network-Attached Storage (NAS)
+575,QNAP,QTS,QNAP QTS
+576,QNAP,VioStor NVR,QNAP VioStor NVR
+577,QNAP Systems,Helpdesk,QNAP Systems Helpdesk
+578,Qualcomm,Multiple Chipsets,Qualcomm Multiple Chipsets
+579,Qualcomm,"Snapdragon Auto, Snapdragon Compute, Snapdragon Connectivity, Snapdragon Consumer IOT, Snapdragon Industrial IOT, Snapdragon Mobile, Snapdragon Voice & Music, Snapdragon Wearables","Qualcomm Snapdragon Auto, Snapdragon Compute, Snapdragon Connectivity, Snapdragon Consumer IOT, Snapdragon Industrial IOT, Snapdragon Mobile, Snapdragon Voice & Music, Snapdragon Wearables"
+580,Qualitia,Active! Mail,Qualitia Active! Mail
+581,Quest,KACE System Management Appliance,Quest KACE System Management Appliance
+582,Quest,KACE Systems Management Appliance (SMA),Quest KACE Systems Management Appliance (SMA)
+583,Rails,Ruby on Rails,Rails Ruby on Rails
+584,RARLAB,UnRAR,RARLAB UnRAR
+585,RARLAB,WinRAR,RARLAB WinRAR
+586,Ray-Project,Ray,Ray-Project Ray
+587,rConfig,rConfig,rConfig rConfig
+588,React Native Community,CLI,React Native Community CLI
+589,Realtek,AP-Router SDK,Realtek AP-Router SDK
+590,Realtek,Jungle Software Development Kit (SDK),Realtek Jungle Software Development Kit (SDK)
+591,Realtek,SDK,Realtek SDK
+592,Red Hat,Automatic Bug Reporting Tool,Red Hat Automatic Bug Reporting Tool
+593,Red Hat,JBoss,Red Hat JBoss
+594,Red Hat,JBoss Application Server,Red Hat JBoss Application Server
+595,Red Hat,JBoss RichFaces Framework,Red Hat JBoss RichFaces Framework
+596,Red Hat,JBoss Seam 2,Red Hat JBoss Seam 2
+597,Red Hat,Libuser,Red Hat Libuser
+598,Red Hat,Polkit,Red Hat Polkit
+599,Redis,Debian-specific Redis Servers,Redis Debian-specific Redis Servers
+600,Rejetto,HTTP File Server,Rejetto HTTP File Server
+601,Rejetto,HTTP File Server (HFS),Rejetto HTTP File Server (HFS)
+602,Reolink,Multiple IP Cameras,Reolink Multiple IP Cameras
+603,Reolink,RLC-410W IP Camera,Reolink RLC-410W IP Camera
+604,reviewdog,action-setup GitHub Action,reviewdog action-setup GitHub Action
+605,Rockwell,Multiple Products,Rockwell Multiple Products
+606,Roundcube,Roundcube Webmail,Roundcube Roundcube Webmail
+607,Roundcube,Webmail,Roundcube Webmail
+608,Ruckus Wireless,Multiple Products,Ruckus Wireless Multiple Products
+609,SaltStack,Salt,SaltStack Salt
+610,Samba,Samba,Samba Samba
+611,Samsung,MagicINFO 9 Server,Samsung MagicINFO 9 Server
+612,Samsung,Mobile Devices,Samsung Mobile Devices
+613,Sangoma,FreePBX,Sangoma FreePBX
+614,Sangoma,Switchvox,Sangoma Switchvox
+615,SAP,Commerce Cloud,SAP Commerce Cloud
+616,SAP,Customer Relationship Management (CRM),SAP Customer Relationship Management (CRM)
+617,SAP,Multiple Products,SAP Multiple Products
+618,SAP,NetWeaver,SAP NetWeaver
+619,SAP,NetWeaver AS ABAP and ABAP Platform,SAP NetWeaver AS ABAP and ABAP Platform
+620,SAP,Solution Manager,SAP Solution Manager
+621,Schneider Electric,U.motion Builder,Schneider Electric U.motion Builder
+622,ScienceLogic,SL1,ScienceLogic SL1
+623,ServiceNow,"Utah, Vancouver, and Washington DC Now Platform","ServiceNow Utah, Vancouver, and Washington DC Now Platform"
+624,Siemens,SIMATIC CP,Siemens SIMATIC CP
+625,Siemens,Software Center,Siemens Software Center
+626,Sierra Wireless,AirLink ALEOS,Sierra Wireless AirLink ALEOS
+627,SignalWire,FreeSwitch,SignalWire FreeSwitch
+628,SIMalliance,Toolbox Browser,SIMalliance Toolbox Browser
+629,SimpleHelp,SimpleHelp,SimpleHelp SimpleHelp
+630,Sitecore,CMS and Experience Platform (XP),Sitecore CMS and Experience Platform (XP)
+631,Sitecore,Multiple Products,Sitecore Multiple Products
+632,Sitecore,XP,Sitecore XP
+633,SKYSEA,Client View,SKYSEA Client View
+634,Smartbedded,Meteobridge,Smartbedded Meteobridge
+635,SmarterTools,SmarterMail,SmarterTools SmarterMail
+636,SolarView,Compact,SolarView Compact
+637,SolarWinds,Orion,SolarWinds Orion
+638,SolarWinds,Serv-U,SolarWinds Serv-U
+639,SolarWinds,Virtualization Manager,SolarWinds Virtualization Manager
+640,SolarWinds,Web Help Desk,SolarWinds Web Help Desk
+641,Soliton Systems K.K,FileZen,Soliton Systems K.K FileZen
+642,Sonatype,Nexus Repository,Sonatype Nexus Repository
+643,Sonatype,Nexus Repository Manager,Sonatype Nexus Repository Manager
+644,SonicWall,Secure Remote Access (SRA),SonicWall Secure Remote Access (SRA)
+645,SonicWall,SMA 100 Appliances,SonicWall SMA 100 Appliances
+646,SonicWall,SMA100,SonicWall SMA100
+647,SonicWall,SMA100 Appliances,SonicWall SMA100 Appliances
+648,SonicWall,SMA1000 appliance,SonicWall SMA1000 appliance
+649,SonicWall,SMA1000 Appliances,SonicWall SMA1000 Appliances
+650,SonicWall,SonicOS,SonicWall SonicOS
+651,SonicWall,SonicOS SSLVPN,SonicWall SonicOS SSLVPN
+652,SonicWall,SonicWall Email Security,SonicWall SonicWall Email Security
+653,SonicWall,SSLVPN SMA100,SonicWall SSLVPN SMA100
+654,Sophos,CyberoamOS,Sophos CyberoamOS
+655,Sophos,Firewall,Sophos Firewall
+656,Sophos,SFOS,Sophos SFOS
+657,Sophos,SG UTM,Sophos SG UTM
+658,Sophos,Web Appliance,Sophos Web Appliance
+659,Sophos,XG Firewall,Sophos XG Firewall
+660,Splunk,Enterprise,Splunk Enterprise
+661,Spreadsheet::ParseExcel,Spreadsheet::ParseExcel,Spreadsheet::ParseExcel Spreadsheet::ParseExcel
+662,Srimax,Output Messenger,Srimax Output Messenger
+663,Strapi,Strapi,Strapi Strapi
+664,Sudo,Sudo,Sudo Sudo
+665,SugarCRM,Multiple Products,SugarCRM Multiple Products
+666,Sumavision,Enhanced Multimedia Router (EMR),Sumavision Enhanced Multimedia Router (EMR)
+667,Sunhillo,SureLine,Sunhillo SureLine
+668,Symantec,Symantec Messaging Gateway,Symantec Symantec Messaging Gateway
+669,Synacor,Zimbra Collaborate Suite (ZCS),Synacor Zimbra Collaborate Suite (ZCS)
+670,Synacor,Zimbra Collaboration Suite,Synacor Zimbra Collaboration Suite
+671,Synacor,Zimbra Collaboration Suite (ZCS),Synacor Zimbra Collaboration Suite (ZCS)
+672,Synology,DiskStation Manager (DSM),Synology DiskStation Manager (DSM)
+673,SysAid,SysAid On-Prem,SysAid SysAid On-Prem
+674,SysAid,SysAid Server,SysAid SysAid Server
+675,TanStack,TanStack,TanStack TanStack
+676,TeamT5,ThreatSonar Anti-Ransomware,TeamT5 ThreatSonar Anti-Ransomware
+677,TeamViewer,Desktop,TeamViewer Desktop
+678,Teclib,GLPI,Teclib GLPI
+679,TeleMessage,TM SGNL,TeleMessage TM SGNL
+680,Telerik,User Interface (UI) for ASP.NET AJAX,Telerik User Interface (UI) for ASP.NET AJAX
+681,Tenda,AC11 Router,Tenda AC11 Router
+682,Tenda,AC1900 Router AC15 Model,Tenda AC1900 Router AC15 Model
+683,Tenda,"AC7, AC9, and AC10 Routers","Tenda AC7, AC9, and AC10 Routers"
+684,TerraMaster,TerraMaster OS,TerraMaster TerraMaster OS
+685,ThinkPHP,noneCms,ThinkPHP noneCms
+686,ThinkPHP,ThinkPHP,ThinkPHP ThinkPHP
+687,TIBCO,JasperReports,TIBCO JasperReports
+688,tj-actions,changed-files GitHub Action,tj-actions changed-files GitHub Action
+689,TP-Link,Archer AX21,TP-Link Archer AX21
+690,TP-Link,Multiple Archer Devices,TP-Link Multiple Archer Devices
+691,TP-Link,Multiple Routers,TP-Link Multiple Routers
+692,TP-Link,TL-WA855RE,TP-Link TL-WA855RE
+693,TP-Link,TL-WR841N,TP-Link TL-WR841N
+694,Treck TCP/IP stack,IPv6,Treck TCP/IP stack IPv6
+695,Trend Micro,Apex Central,Trend Micro Apex Central
+696,Trend Micro,Apex One,Trend Micro Apex One
+697,Trend Micro,Apex One and Apex One as a Service,Trend Micro Apex One and Apex One as a Service
+698,Trend Micro,Apex One and OfficeScan,Trend Micro Apex One and OfficeScan
+699,Trend Micro,Apex One and Worry-Free Business Security,Trend Micro Apex One and Worry-Free Business Security
+700,Trend Micro,"Apex One, Apex One as a Service, and Worry-Free Business Security","Trend Micro Apex One, Apex One as a Service, and Worry-Free Business Security"
+701,Trend Micro,"Apex One, OfficeScan and Worry-Free Business Security Agents","Trend Micro Apex One, OfficeScan and Worry-Free Business Security Agents"
+702,Trend Micro,"Apex One, OfficeScan, and Worry-Free Business Security","Trend Micro Apex One, OfficeScan, and Worry-Free Business Security"
+703,Trend Micro,OfficeScan,Trend Micro OfficeScan
+704,Trihedral,VTScada (formerly VTS),Trihedral VTScada (formerly VTS)
+705,Trimble,Cityworks,Trimble Cityworks
+706,TrueConf,Client,TrueConf Client
+707,TrueConf,Server,TrueConf Server
+708,TVT,NVMS-1000,TVT NVMS-1000
+709,Twilio,Authy,Twilio Authy
+710,TYPO3,TYPO3 CMS,TYPO3 TYPO3 CMS
+711,Ubiquiti,AirOS,Ubiquiti AirOS
+712,Ubiquiti,UniFi OS,Ubiquiti UniFi OS
+713,Unitronics,Vision PLC and HMI,Unitronics Vision PLC and HMI
+714,Unraid,Unraid,Unraid Unraid
+715,UnrealIRCd,UnrealIRCd,UnrealIRCd UnrealIRCd
+716,Vanderbilt University,Research Electronic Data Capture (REDCap),Vanderbilt University Research Electronic Data Capture (REDCap)
+717,Vates,Xen Orchestra,Vates Xen Orchestra
+718,vBulletin,vBulletin,vBulletin vBulletin
+719,Veeam,Backup & Replication,Veeam Backup & Replication
+720,Veeam,Service Provider Console,Veeam Service Provider Console
+721,Vercel,Next.js,Vercel Next.js
+722,Veritas,Backup Exec Agent,Veritas Backup Exec Agent
+723,Versa,Concerto,Versa Concerto
+724,Versa,Director,Versa Director
+725,Vite,Vite,Vite Vite
+726,Vite,Vitejs,Vite Vitejs
+727,VMware,Aria Operations for Networks,VMware Aria Operations for Networks
+728,VMware,ESXi,VMware ESXi
+729,VMware,ESXi and Workstation,VMware ESXi and Workstation
+730,VMware,"ESXi, Workstation, and Fusion","VMware ESXi, Workstation, and Fusion"
+731,VMware,Multiple Products,VMware Multiple Products
+732,VMware,SD-WAN Edge,VMware SD-WAN Edge
+733,VMware,Spring Cloud Gateway,VMware Spring Cloud Gateway
+734,VMware,Spring Framework,VMware Spring Framework
+735,VMware,Tools,VMware Tools
+736,VMware,vCenter Server,VMware vCenter Server
+737,VMware,vCenter Server and Cloud Foundation,VMware vCenter Server and Cloud Foundation
+738,VMware,VMware ESXi and Horizon DaaS,VMware VMware ESXi and Horizon DaaS
+739,VMware,vRealize Operations Manager API,VMware vRealize Operations Manager API
+740,VMware,Workspace ONE Access and Identity Manager,VMware Workspace ONE Access and Identity Manager
+741,VMware Tanzu,Spring Cloud,VMware Tanzu Spring Cloud
+742,VMware Tanzu,Spring Cloud Configuration (Config) Server,VMware Tanzu Spring Cloud Configuration (Config) Server
+743,VMware Tanzu,Spring Data Commons,VMware Tanzu Spring Data Commons
+744,WatchGuard,Firebox,WatchGuard Firebox
+745,WatchGuard,Firebox and XTM,WatchGuard Firebox and XTM
+746,WatchGuard,Firebox and XTM Appliances,WatchGuard Firebox and XTM Appliances
+747,Wazuh,Wazuh Server,Wazuh Wazuh Server
+748,WebKitGTK,WebKitGTK,WebKitGTK WebKitGTK
+749,Webmin,Webmin,Webmin Webmin
+750,WebPros,cPanel & WHM and WP2 (WordPress Squared),WebPros cPanel & WHM and WP2 (WordPress Squared)
+751,WebRTC,WebRTC,WebRTC WebRTC
+752,Widget Factory,Joomla Content Editor,Widget Factory Joomla Content Editor
+753,Wing FTP Server,Wing FTP Server,Wing FTP Server Wing FTP Server
+754,WordPress,Core,WordPress Core
+755,WordPress,File Manager Plugin,WordPress File Manager Plugin
+756,WordPress,Snap Creek Duplicator Plugin,WordPress Snap Creek Duplicator Plugin
+757,WordPress,Social Warfare Plugin,WordPress Social Warfare Plugin
+758,WordPress,WordPress Core,WordPress WordPress Core
+759,WSO2,Multiple Products,WSO2 Multiple Products
+760,XStream,XStream,XStream XStream
+761,XWiki,Platform,XWiki Platform
+762,Yealink,Device Management,Yealink Device Management
+763,Yiiframework,Yii,Yiiframework Yii
+764,Zabbix,Frontend,Zabbix Frontend
+765,Zammad GmbH,Zammad,Zammad GmbH Zammad
+766,ZK Framework,AuUploader,ZK Framework AuUploader
+767,ZKTeco,BioTime,ZKTeco BioTime
+768,Zoho,Desktop Central,Zoho Desktop Central
+769,Zoho,ManageEngine,Zoho ManageEngine
+770,Zoho,ManageEngine ServiceDesk Plus (SDP),Zoho ManageEngine ServiceDesk Plus (SDP)
+771,Zoho,ManageEngine ServiceDesk Plus (SDP) / SupportCenter Plus,Zoho ManageEngine ServiceDesk Plus (SDP) / SupportCenter Plus
+772,Zyxel,DSL CPE Devices,Zyxel DSL CPE Devices
+773,Zyxel,EMG2926 Routers,Zyxel EMG2926 Routers
+774,Zyxel,GS1900 Series Switches,Zyxel GS1900 Series Switches
+775,Zyxel,Multiple Firewalls,Zyxel Multiple Firewalls
+776,Zyxel,Multiple Network-Attached Storage (NAS) Devices,Zyxel Multiple Network-Attached Storage (NAS) Devices
+777,Zyxel,Multiple Products,Zyxel Multiple Products
+778,Zyxel,P660HN-T1A Routers,Zyxel P660HN-T1A Routers

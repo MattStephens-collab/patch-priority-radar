@@ -1,0 +1,34 @@
+{
+  "name": "Patch Radar printed report",
+  "dataColors": ["#7A1F1F", "#4A4A4A", "#9A9A9A", "#C9C9C9", "#B3726A", "#2F3B45", "#E3DED6", "#5C1616"],
+  "background": "#FFFFFF",
+  "foreground": "#1E1E1E",
+  "tableAccent": "#7A1F1F",
+  "good": "#4A4A4A",
+  "neutral": "#9A9A9A",
+  "bad": "#7A1F1F",
+  "maximum": "#7A1F1F",
+  "center": "#E8D9D6",
+  "minimum": "#FFFFFF",
+  "textClasses": {
+    "callout": { "fontFace": "Georgia", "fontSize": 30, "color": "#1E1E1E" },
+    "title": { "fontFace": "Georgia", "fontSize": 13, "color": "#1E1E1E" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#1E1E1E" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#4A4A4A" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "border": [{ "show": false, "radius": 0 }],
+        "dropShadow": [{ "show": false }],
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "title": [{ "show": true, "fontFamily": "Georgia", "fontSize": 13, "fontColor": { "solid": { "color": "#1E1E1E" } }, "alignment": "left" }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FAF8F4" } }, "transparency": 0 }]
+      }
+    }
+  }
+}

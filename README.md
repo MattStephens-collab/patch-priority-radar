@@ -81,7 +81,7 @@ These figures change daily. The site always shows the current ones; queries to r
 - [x] v0.2 Ops-console redesign
 - [x] v0.3 "What changed" panel (newest CISA additions, biggest overnight EPSS rises), federal deadline countdown,
   a page per vendor with a sitemap, CSV download, RSS feed of new additions, analysis page
-- [ ] Power BI report reading the live CSV (additions by month, top vendors, EPSS distribution)
+- [ ] Power BI report: star-schema data model, DAX measures, theme and build guide done ([`powerbi/`](powerbi/)); report file next
 - [ ] EPSS trend line for each flaw, from the stored daily history
 - [ ] Cloud stretch: run the job on AWS Lambda or Azure Functions free tier with a budget alert
 
@@ -101,10 +101,12 @@ These figures change daily. The site always shows the current ones; queries to r
 | `radar/quality.py` | Checks that stop a bad feed from reaching the site |
 | `radar/export.py` | Writes `site/data/` (JSON, CSV, "what changed") for the website |
 | `radar/pages.py` | Builds the vendor pages, analysis page, RSS feed, sitemap and robots.txt |
+| `radar/powerbi.py` | Reshapes the database into star-schema CSVs for the Power BI report |
+| `powerbi/` | Power BI data model, DAX measures, theme, page mockups and [build guide](powerbi/BUILD-GUIDE.md) |
 | `radar/pipeline.py` | Runs all steps in order |
 | `site/` | The website |
 | `sql/analysis.sql` | Analysis queries |
-| `tests/` | 11 offline tests using saved sample responses |
+| `tests/` | 16 offline tests using saved sample responses |
 | `.github/workflows/` | `refresh.yml`: weekday refresh and deploy. `ci.yml`: tests on every pull request |
 
 Run it yourself: see [SETUP.md](SETUP.md).

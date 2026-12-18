@@ -1,0 +1,209 @@
+cwe_id,cwe_name,cwe_type
+CWE-19,Data Processing Errors,Category
+CWE-20,Improper Input Validation,Weakness
+CWE-22,Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),Weakness
+CWE-23,Relative Path Traversal,Weakness
+CWE-24,Path Traversal: '../filedir',Weakness
+CWE-25,Path Traversal: '/../filedir',Weakness
+CWE-27,Path Traversal: 'dir/../../filename',Weakness
+CWE-35,Path Traversal: '.../...//',Weakness
+CWE-36,Absolute Path Traversal,Weakness
+CWE-39,Path Traversal: 'C:dirname',Weakness
+CWE-40,Path Traversal: '\\UNC\share\name\' (Windows UNC Share),Weakness
+CWE-41,Improper Resolution of Path Equivalence,Weakness
+CWE-44,Path Equivalence: 'file.name' (Internal Dot),Weakness
+CWE-55,Path Equivalence: '/./' (Single Dot Directory),Weakness
+CWE-59,Improper Link Resolution Before File Access ('Link Following'),Weakness
+CWE-61,UNIX Symbolic Link (Symlink) Following,Weakness
+CWE-73,External Control of File Name or Path,Weakness
+CWE-74,Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection'),Weakness
+CWE-77,Improper Neutralization of Special Elements used in a Command ('Command Injection'),Weakness
+CWE-78,Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'),Weakness
+CWE-79,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),Weakness
+CWE-80,Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS),Weakness
+CWE-84,Improper Neutralization of Encoded URI Schemes in a Web Page,Weakness
+CWE-88,Improper Neutralization of Argument Delimiters in a Command ('Argument Injection'),Weakness
+CWE-89,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),Weakness
+CWE-91,XML Injection (aka Blind XPath Injection),Weakness
+CWE-93,Improper Neutralization of CRLF Sequences ('CRLF Injection'),Weakness
+CWE-94,Improper Control of Generation of Code ('Code Injection'),Weakness
+CWE-95,Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection'),Weakness
+CWE-96,Improper Neutralization of Directives in Statically Saved Code ('Static Code Injection'),Weakness
+CWE-98,Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion'),Weakness
+CWE-114,Process Control,Weakness
+CWE-116,Improper Encoding or Escaping of Output,Weakness
+CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer,Weakness
+CWE-120,Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),Weakness
+CWE-121,Stack-based Buffer Overflow,Weakness
+CWE-122,Heap-based Buffer Overflow,Weakness
+CWE-123,Write-what-where Condition,Weakness
+CWE-124,Buffer Underwrite ('Buffer Underflow'),Weakness
+CWE-125,Out-of-bounds Read,Weakness
+CWE-130,Improper Handling of Length Parameter Inconsistency,Weakness
+CWE-131,Incorrect Calculation of Buffer Size,Weakness
+CWE-134,Use of Externally-Controlled Format String,Weakness
+CWE-138,Improper Neutralization of Special Elements,Weakness
+CWE-140,Improper Neutralization of Delimiters,Weakness
+CWE-158,Improper Neutralization of Null Byte or NUL Character,Weakness
+CWE-177,Improper Handling of URL Encoding (Hex Encoding),Weakness
+CWE-178,Improper Handling of Case Sensitivity,Weakness
+CWE-184,Incomplete List of Disallowed Inputs,Weakness
+CWE-189,Numeric Errors,Category
+CWE-190,Integer Overflow or Wraparound,Weakness
+CWE-191,Integer Underflow (Wrap or Wraparound),Weakness
+CWE-193,Off-by-one Error,Weakness
+CWE-197,Numeric Truncation Error,Weakness
+CWE-200,Exposure of Sensitive Information to an Unauthorized Actor,Weakness
+CWE-203,Observable Discrepancy,Weakness
+CWE-209,Generation of Error Message Containing Sensitive Information,Weakness
+CWE-244,Improper Clearing of Heap Memory Before Release ('Heap Inspection'),Weakness
+CWE-250,Execution with Unnecessary Privileges,Weakness
+CWE-252,Unchecked Return Value,Weakness
+CWE-254,7PK - Security Features,Category
+CWE-255,Credentials Management Errors,Category
+CWE-257,Storing Passwords in a Recoverable Format,Weakness
+CWE-259,Use of Hard-coded Password,Weakness
+CWE-264,"Permissions, Privileges, and Access Controls",Category
+CWE-266,Incorrect Privilege Assignment,Weakness
+CWE-267,Privilege Defined With Unsafe Actions,Weakness
+CWE-269,Improper Privilege Management,Weakness
+CWE-273,Improper Check for Dropped Privileges,Weakness
+CWE-274,Improper Handling of Insufficient Privileges,Weakness
+CWE-276,Incorrect Default Permissions,Weakness
+CWE-280,Improper Handling of Insufficient Permissions or Privileges ,Weakness
+CWE-281,Improper Preservation of Permissions,Weakness
+CWE-282,Improper Ownership Management,Weakness
+CWE-284,Improper Access Control,Weakness
+CWE-285,Improper Authorization,Weakness
+CWE-287,Improper Authentication,Weakness
+CWE-288,Authentication Bypass Using an Alternate Path or Channel,Weakness
+CWE-290,Authentication Bypass by Spoofing,Weakness
+CWE-294,Authentication Bypass by Capture-replay,Weakness
+CWE-295,Improper Certificate Validation,Weakness
+CWE-303,Incorrect Implementation of Authentication Algorithm,Weakness
+CWE-305,Authentication Bypass by Primary Weakness,Weakness
+CWE-306,Missing Authentication for Critical Function,Weakness
+CWE-308,Use of Single-factor Authentication,Weakness
+CWE-310,Cryptographic Issues,Category
+CWE-311,Missing Encryption of Sensitive Data,Weakness
+CWE-312,Cleartext Storage of Sensitive Information,Weakness
+CWE-321,Use of Hard-coded Cryptographic Key,Weakness
+CWE-324,Use of a Key Past its Expiration Date,Weakness
+CWE-326,Inadequate Encryption Strength,Weakness
+CWE-330,Use of Insufficiently Random Values,Weakness
+CWE-338,Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG),Weakness
+CWE-340,Generation of Predictable Numbers or Identifiers,Weakness
+CWE-345,Insufficient Verification of Data Authenticity,Weakness
+CWE-346,Origin Validation Error,Weakness
+CWE-347,Improper Verification of Cryptographic Signature,Weakness
+CWE-351,Insufficient Type Distinction,Weakness
+CWE-352,Cross-Site Request Forgery (CSRF),Weakness
+CWE-353,Missing Support for Integrity Check,Weakness
+CWE-356,Product UI does not Warn User of Unsafe Actions,Weakness
+CWE-357,Insufficient UI Warning of Dangerous Operations,Weakness
+CWE-358,Improperly Implemented Security Check for Standard,Weakness
+CWE-362,Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),Weakness
+CWE-367,Time-of-check Time-of-use (TOCTOU) Race Condition,Weakness
+CWE-384,Session Fixation,Weakness
+CWE-388,7PK - Errors,Category
+CWE-390,Detection of Error Condition Without Action,Weakness
+CWE-394,Unexpected Status Code or Return Value,Weakness
+CWE-399,Resource Management Errors,Category
+CWE-400,Uncontrolled Resource Consumption,Weakness
+CWE-401,Missing Release of Memory after Effective Lifetime,Weakness
+CWE-404,Improper Resource Shutdown or Release,Weakness
+CWE-406,Insufficient Control of Network Message Volume (Network Amplification),Weakness
+CWE-415,Double Free,Weakness
+CWE-416,Use After Free,Weakness
+CWE-420,Unprotected Alternate Channel,Weakness
+CWE-424,Improper Protection of Alternate Path,Weakness
+CWE-425,Direct Request ('Forced Browsing'),Weakness
+CWE-426,Untrusted Search Path,Weakness
+CWE-427,Uncontrolled Search Path Element,Weakness
+CWE-434,Unrestricted Upload of File with Dangerous Type,Weakness
+CWE-436,Interpretation Conflict,Weakness
+CWE-441,Unintended Proxy or Intermediary ('Confused Deputy'),Weakness
+CWE-444,Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling'),Weakness
+CWE-451,User Interface (UI) Misrepresentation of Critical Information,Weakness
+CWE-456,Missing Initialization of a Variable,Weakness
+CWE-470,Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection'),Weakness
+CWE-472,External Control of Assumed-Immutable Web Parameter,Weakness
+CWE-473,PHP External Variable Modification,Weakness
+CWE-476,NULL Pointer Dereference,Weakness
+CWE-494,Download of Code Without Integrity Check,Weakness
+CWE-497,Exposure of Sensitive System Information to an Unauthorized Control Sphere,Weakness
+CWE-502,Deserialization of Untrusted Data,Weakness
+CWE-506,Embedded Malicious Code,Weakness
+CWE-521,Weak Password Requirements,Weakness
+CWE-522,Insufficiently Protected Credentials,Weakness
+CWE-528,Exposure of Core Dump File to an Unauthorized Control Sphere,Weakness
+CWE-532,Insertion of Sensitive Information into Log File,Weakness
+CWE-552,Files or Directories Accessible to External Parties,Weakness
+CWE-565,Reliance on Cookies without Validation and Integrity Checking,Weakness
+CWE-591,Sensitive Data Storage in Improperly Locked Memory,Weakness
+CWE-601,URL Redirection to Untrusted Site ('Open Redirect'),Weakness
+CWE-610,Externally Controlled Reference to a Resource in Another Sphere,Weakness
+CWE-611,Improper Restriction of XML External Entity Reference,Weakness
+CWE-636,Not Failing Securely ('Failing Open'),Weakness
+CWE-639,Authorization Bypass Through User-Controlled Key,Weakness
+CWE-641,Improper Restriction of Names for Files and Other Resources,Weakness
+CWE-642,External Control of Critical State Data,Weakness
+CWE-645,Overly Restrictive Account Lockout Mechanism,Weakness
+CWE-647,Use of Non-Canonical URL Paths for Authorization Decisions,Weakness
+CWE-648,Incorrect Use of Privileged APIs,Weakness
+CWE-653,Improper Isolation or Compartmentalization,Weakness
+CWE-664,Improper Control of a Resource Through its Lifetime,Weakness
+CWE-665,Improper Initialization,Weakness
+CWE-667,Improper Locking,Weakness
+CWE-668,Exposure of Resource to Wrong Sphere,Weakness
+CWE-669,Incorrect Resource Transfer Between Spheres,Weakness
+CWE-690,Unchecked Return Value to NULL Pointer Dereference,Weakness
+CWE-693,Protection Mechanism Failure,Weakness
+CWE-697,Incorrect Comparison,Weakness
+CWE-703,Improper Check or Handling of Exceptional Conditions,Weakness
+CWE-704,Incorrect Type Conversion or Cast,Weakness
+CWE-706,Use of Incorrectly-Resolved Name or Reference,Weakness
+CWE-707,Improper Neutralization,Weakness
+CWE-732,Incorrect Permission Assignment for Critical Resource,Weakness
+CWE-749,Exposed Dangerous Method or Function,Weakness
+CWE-754,Improper Check for Unusual or Exceptional Conditions,Weakness
+CWE-755,Improper Handling of Exceptional Conditions,Weakness
+CWE-772,Missing Release of Resource after Effective Lifetime,Weakness
+CWE-778,Insufficient Logging,Weakness
+CWE-782,Exposed IOCTL with Insufficient Access Control,Weakness
+CWE-783,Operator Precedence Logic Error,Weakness
+CWE-785,Use of Path Manipulation Function without Maximum-sized Buffer,Weakness
+CWE-787,Out-of-bounds Write,Weakness
+CWE-790,Improper Filtering of Special Elements,Weakness
+CWE-798,Use of Hard-coded Credentials,Weakness
+CWE-807,Reliance on Untrusted Inputs in a Security Decision,Weakness
+CWE-822,Untrusted Pointer Dereference,Weakness
+CWE-823,Use of Out-of-range Pointer Offset,Weakness
+CWE-824,Access of Uninitialized Pointer,Weakness
+CWE-829,Inclusion of Functionality from Untrusted Control Sphere,Weakness
+CWE-835,Loop with Unreachable Exit Condition ('Infinite Loop'),Weakness
+CWE-841,Improper Enforcement of Behavioral Workflow,Weakness
+CWE-843,Access of Resource Using Incompatible Type ('Type Confusion'),Weakness
+CWE-862,Missing Authorization,Weakness
+CWE-863,Incorrect Authorization,Weakness
+CWE-908,Use of Uninitialized Resource,Weakness
+CWE-912,Hidden Functionality,Weakness
+CWE-913,Improper Control of Dynamically-Managed Code Resources,Weakness
+CWE-917,Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection'),Weakness
+CWE-918,Server-Side Request Forgery (SSRF),Weakness
+CWE-923,Improper Restriction of Communication Channel to Intended Endpoints,Weakness
+CWE-940,Improper Verification of Source of a Communication Channel,Weakness
+CWE-943,Improper Neutralization of Special Elements in Data Query Logic,Weakness
+CWE-1023,Incomplete Comparison with Missing Factors,Weakness
+CWE-1173,Improper Use of Validation Framework,Weakness
+CWE-1188,Initialization of a Resource with an Insecure Default,Weakness
+CWE-1220,Insufficient Granularity of Access Control,Weakness
+CWE-1285,"Improper Validation of Specified Index, Position, or Offset in Input",Weakness
+CWE-1287,Improper Validation of Specified Type of Input,Weakness
+CWE-1321,Improperly Controlled Modification of Object Prototype Attributes ('Prototype Pollution'),Weakness
+CWE-1325,Improperly Controlled Sequential Memory Allocation,Weakness
+CWE-1336,Improper Neutralization of Special Elements Used in a Template Engine,Weakness
+CWE-1386,Insecure Operation on Windows Junction / Mount Point,Weakness
+CWE-1390,Weak Authentication,Weakness
+CWE-1393,Use of Default Password,Weakness
+CWE-1419,Incorrect Initialization of Resource,Weakness
