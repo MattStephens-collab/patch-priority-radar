@@ -115,3 +115,23 @@ def test_pages_have_valid_structured_data_and_canonicals(tmp_path, kev_sample):
         assert blocks, f
         for block in blocks:
             json.loads(block)
+
+
+def test_cve_pages_and_sitemap(tmp_path, kev_sample):
+    """Every flaw gets /cve/<id>/ with its EPSS history chart, and the sitemap lists them all."""
+    conn = db.connect(tmp_path / "t.db")
+    rows, meta = kev.parse_catalog(kev_sample)
+    db.upsert_kev(conn, rows, run_date="2026-12-16")
+    first = rows[0]["cve_id"]
+    db.save_epss(conn, {first: {"epss": 0.20, "percentile": 0.9, "date": "2026-12-14"}})
+    db.save_epss(conn, {first: {"epss": 0.60, "percentile": 0.97, "date": "2026-12-16"}})
+    site = tmp_path / "site"
+    export.export_site_data(conn, site / "data", meta, today=date(2026, 12, 16))
+    for r in rows:
+        assert (site / "cve" / r["cve_id"] / "index.html").exists()
+    page = (site / "cve" / first / "index.html").read_text()
+    assert "<polyline" in page and "20.0% to 60.0%" in page   # chart drawn from the stored history
+    other = (site / "cve" / rows[1]["cve_id"] / "index.html").read_text()
+    assert "<polyline" not in other                          # no history yet: no fake chart
+    sitemap = (site / "sitemap.xml").read_text()
+    assert all(f"cve/{r['cve_id']}/" in sitemap for r in rows) and "/cve/</loc>" in sitemap

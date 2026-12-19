@@ -8,7 +8,8 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const pct = (x) => (x == null ? "n/a" : x >= 0.9995 ? "&gt;99.9%" : (x * 100).toFixed(x < 0.01 ? 2 : 1) + "%");
   const top = (p) => (p == null ? "" : `top ${Math.max(0.1, 100 - p * 100).toFixed(1)}%`);
-  const nvdLink = (id) => `https://nvd.nist.gov/vuln/detail/${encodeURIComponent(id)}`;
+  // Each flaw has its own page on this site (built by radar/cve_pages.py), with the odds over time.
+  const nvdLink = (id) => `cve/${encodeURIComponent(id)}/`;
 
   let all = [], weekAgo = "", today = "", in14 = "", latestAdded = "", vendorPages = {}, shown = PAGE;
   const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -43,8 +44,13 @@
     const d14 = new Date(); d14.setDate(d14.getDate() + 14); in14 = iso(d14);
     latestAdded = s.latest_added_date || "";
     vendorPages = s.vendor_pages || {};
-    const fromUrl = new URLSearchParams(location.search).get("vendor");
-    if (fromUrl) state.vendors = new Set([fromUrl]);
+    // Filters live in the address bar, so a filtered view can be bookmarked or sent to a colleague.
+    const params = new URLSearchParams(location.search);
+    if (params.get("vendor")) state.vendors = new Set(params.get("vendor").split("|").filter(Boolean));
+    if (params.get("view") && VIEWS[params.get("view")]) state.view = params.get("view");
+    if (params.get("q")) $("q").value = params.get("q");
+    if (params.get("sort") && [...$("sort").options].some((o) => o.value === params.get("sort"))) $("sort").value = params.get("sort");
+    if (params.get("sev")) state.sevs = new Set(params.get("sev").split("|").map((x) => (x === "NONE" ? "" : x)));
     renderChanges(changes);
     const ageDays = (Date.now() - gen) / 864e5;
     $("dot").className = ageDays < 4 ? "ok" : "stale";
@@ -65,7 +71,7 @@
       `<label class="opt"><input type="radio" name="view" value="${k}"><span>${esc(v.label)}</span><em>${all.filter(v.test).length.toLocaleString()}</em></label>`).join("");
     $("sev").innerHTML = SEVS.map((k) => {
       const n = all.filter((r) => (r.cvss_severity || "") === k).length;
-      return n ? `<label class="opt"><input type="checkbox" value="${k}" checked><span>${SEV_LABEL[k]}</span><em>${n.toLocaleString()}</em></label>` : "";
+      return n ? `<label class="opt"><input type="checkbox" value="${k}" ${state.sevs.has(k) ? "checked" : ""}><span>${SEV_LABEL[k]}</span><em>${n.toLocaleString()}</em></label>` : "";
     }).join("");
     renderVendors();
     render();
@@ -76,12 +82,12 @@
     const fmt = (ymd) => new Date(ymd + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
     $("added-title").textContent = `Newest on CISA's list (${fmt(c.latest_added_date)})`;
     $("added").innerHTML = c.latest_added.slice(0, 5).map((r) =>
-      `<li><a class="cve" href="${nvdLink(r.cve_id)}" target="_blank" rel="noopener">${esc(r.cve_id)}</a><span>${esc(r.vendor)} ${esc(r.product)}</span><em>${pct(r.epss)} odds · due ${esc(fmt(r.due_date))}</em></li>`).join("");
+      `<li><a class="cve" href="${nvdLink(r.cve_id)}">${esc(r.cve_id)}</a><span>${esc(r.vendor)} ${esc(r.product)}</span><em>${pct(r.epss)} odds · due ${esc(fmt(r.due_date))}</em></li>`).join("");
     if (c.epss_risers.length) {
       const r0 = c.epss_risers[0];
       $("risers-title").textContent = `Biggest rises in exploit odds (${fmt(r0.before_date)} to ${fmt(r0.after_date)})`;
       $("risers").innerHTML = c.epss_risers.slice(0, 5).map((r) =>
-        `<li><a class="cve" href="${nvdLink(r.cve_id)}" target="_blank" rel="noopener">${esc(r.cve_id)}</a><span>${esc(r.vendor)} ${esc(r.product)}</span><em>${pct(r.before)} → <b>${pct(r.after)}</b></em></li>`).join("");
+        `<li><a class="cve" href="${nvdLink(r.cve_id)}">${esc(r.cve_id)}</a><span>${esc(r.vendor)} ${esc(r.product)}</span><em>${pct(r.before)} → <b>${pct(r.after)}</b></em></li>`).join("");
     } else {
       $("risers").innerHTML = '<li><span class="na">Needs two days of history. Check back after the next weekday update.</span></li>';
     }
@@ -139,7 +145,7 @@
     const vp = vendorPages[r.vendor];
     const vendor = vp ? `<a href="vendor/${esc(vp)}/">${esc(r.vendor)}</a>` : esc(r.vendor);
     return `<tr>
-      <td class="c-cve cve"><a href="${nvdLink(r.cve_id)}" target="_blank" rel="noopener">${esc(r.cve_id)}</a></td>
+      <td class="c-cve cve"><a href="${nvdLink(r.cve_id)}">${esc(r.cve_id)}</a></td>
       <td class="c-prod prod"><b>${vendor} ${esc(r.product)}</b><div title="${esc(r.name)}">${esc(r.name)}</div></td>
       <td class="c-ep"><div class="ep"><span class="t"><i style="width:${(e * 100).toFixed(1)}%"></i></span><b>${pct(r.epss)}<small>${top(r.percentile)}</small></b></div></td>
       <td class="c-sev">${r.cvss_score == null ? '<span class="sev">Not rated yet</span>' : `<span class="sev ${esc(r.cvss_severity)}">${r.cvss_score} ${esc(r.cvss_severity.toLowerCase())}</span>`}</td>
@@ -149,7 +155,19 @@
     </tr>`;
   }
 
+  function syncUrl() {
+    const p = new URLSearchParams();
+    if (state.view !== "all") p.set("view", state.view);
+    if ($("q").value.trim()) p.set("q", $("q").value.trim());
+    if ($("sort").value !== "epss") p.set("sort", $("sort").value);
+    if (state.vendors.size) p.set("vendor", [...state.vendors].join("|"));
+    if (state.sevs.size !== SEVS.length) p.set("sev", [...state.sevs].map((x) => x || "NONE").join("|"));
+    const qs = p.toString();
+    history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
+  }
+
   function render() {
+    syncUrl();
     const rows = filtered();
     const extra = (state.view !== "all") + (state.sevs.size !== SEVS.length) + (state.vendors.size > 0);
     $("fcount").textContent = extra ? `(${extra})` : "";

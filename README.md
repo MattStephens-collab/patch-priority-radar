@@ -54,6 +54,8 @@ NIST NVD ──┘   (GitHub Actions, weekdays 9 AM ET, about 10 seconds)
 | **"What changed" uses plain differences** | The overnight movers are yesterday's EPSS and today's EPSS side by side, from the history the pipeline keeps. Nothing is rescored. |
 | **Generated vendor pages and sitemap** | An admin searching for "Fortinet exploited vulnerabilities" can land on a page that answers exactly that. Built as static HTML in the same run, so there's still no server. |
 | **CSV and RSS** | CSV opens in Excel or Power BI; RSS drops new additions into Outlook, Teams or Slack. Both are standard formats any IT team already uses. |
+| **A page for every flaw** | People search for CVE IDs directly. Each `/cve/<ID>/` page shows CISA's description and required action, the exploit odds with a chart of every daily score stored so far, severity, due date, and other listed flaws in the same product. No chart is drawn until there are two real data points. |
+| **Filters in the address bar** | A filtered view (for example Microsoft, odds 50%+, medium or low severity) is a link an admin can bookmark or send to a colleague. |
 | **Two-job deploy (build, then deploy)** | Same pattern as GitHub's own template. A single job sometimes failed with "No artifacts named github-pages" on my first project. |
 
 ## 4. Results (first run, 2026-12-16)
