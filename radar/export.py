@@ -3,7 +3,7 @@ import csv
 import json
 from datetime import date, timedelta
 
-from . import pages, powerbi
+from . import cve_pages, pages, powerbi
 
 COLUMNS = ["cve_id", "vendor", "product", "name", "date_added", "due_date", "ransomware",
            "epss", "percentile", "cvss_score", "cvss_severity", "description"]
@@ -54,7 +54,15 @@ def export_site_data(conn, out_dir, meta, today=None):
     # Star-schema copies for the Power BI report (powerbi/BUILD-GUIDE.md), refreshed with the site
     powerbi.export(conn, out_dir / "powerbi", today=today)
     # Vendor pages, analysis page, RSS feed and sitemap live one folder up, in site/
-    summary.update(pages.build_pages(rows, summary, out_dir.parent, today, changes))
+    built = pages.build_pages(rows, summary, out_dir.parent, today, changes)
+    sitemap_urls = built.pop("sitemap_urls")
+    summary.update(built)
+    # One page per flaw, with its EPSS history chart; then a sitemap that includes them
+    site_dir = out_dir.parent
+    cve_urls = cve_pages.build_cve_pages(conn, rows, summary, site_dir, summary["vendor_pages"], today)
+    (site_dir / "cve" / "index.html").write_text(pages.cve_index(rows, summary), encoding="utf-8")
+    (site_dir / "sitemap.xml").write_text(
+        pages.sitemap(sitemap_urls + ["cve/"] + cve_urls, summary["generated"]), encoding="utf-8")
     _write(out_dir / "new_this_week.json", new_this_week)
     _write(out_dir / "summary.json", summary)  # written last so it includes vendor_pages
     return summary

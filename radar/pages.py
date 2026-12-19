@@ -52,12 +52,12 @@ def build_pages(rows, summary, site_dir, today=None, changes=None):
     urls = ["", "analysis/", "vendor/", "digest/"] + [f"vendor/{slug(v)}/" for v in sorted(paged)]
     (site_dir / "sitemap.xml").write_text(sitemap(urls, summary["generated"]), encoding="utf-8")
     (site_dir / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
-    return {"vendor_pages": vendor_slugs, "digest_count": digest_count}
+    return {"vendor_pages": vendor_slugs, "digest_count": digest_count, "sitemap_urls": urls}
 
 
 # ---------- shared pieces ----------
 
-SECTIONS = {"vendor": "Vendors", "analysis": "Analysis", "digest": "This week"}
+SECTIONS = {"vendor": "Vendors", "analysis": "Analysis", "digest": "This week", "cve": "All flaws"}
 
 
 def breadcrumbs(canonical, title):
@@ -132,7 +132,7 @@ def table(rows, up):
         rw = '<span class="rw">Known</span>' if r["ransomware"] == "Known" else '<span class="na">Not known</span>'
         width = (r["epss"] or 0) * 100
         body.append(f"""<tr>
-      <td class="c-cve cve"><a href="https://nvd.nist.gov/vuln/detail/{esc(r['cve_id'])}">{esc(r['cve_id'])}</a></td>
+      <td class="c-cve cve"><a href="{up}cve/{esc(r['cve_id'])}/">{esc(r['cve_id'])}</a></td>
       <td class="c-prod prod"><b>{esc(r['vendor'])} {esc(r['product'])}</b><div>{esc(r['name'])}</div></td>
       <td class="c-ep"><div class="ep"><span class="t"><i style="width:{width:.1f}%"></i></span><b>{pct(r['epss'])}</b></div></td>
       <td class="c-sev">{sev_html}</td>
@@ -301,6 +301,22 @@ def rss_feed(rows, today, limit=50):
 </channel>
 </rss>
 """
+
+
+def cve_index(rows, summary):
+    """A plain list of every flaw, so each /cve/ page is one link from somewhere crawlable."""
+    rs = sorted(rows, key=lambda r: r["cve_id"], reverse=True)
+    lis = "".join(f'<li><a href="{esc(r["cve_id"])}/">{esc(r["cve_id"])}</a><em>{esc(r["vendor"])} {esc(r["product"])}</em></li>' for r in rs)
+    body = f"""
+  <main class="page">
+    <h1>Every known exploited vulnerability</h1>
+    <p class="lead">All {len(rs):,} flaws on CISA's Known Exploited Vulnerabilities list, newest CVE IDs first.
+      Each page shows the exploit odds over time, severity, federal due date and what CISA says to do. Updated {esc(summary['generated'])}.</p>
+    <ul class="vendor-grid cve-list">{lis}</ul>
+  </main>"""
+    return shell("Every known exploited vulnerability (CISA KEV), one page each",
+                 "All flaws on CISA's Known Exploited Vulnerabilities list, each with FIRST EPSS exploit odds over time, "
+                 "NIST severity and the federal due date.", body, 1, "cve/")
 
 
 def sitemap(urls, lastmod):

@@ -11,3 +11,5 @@ site/analysis/
 site/feed.xml
 site/sitemap.xml
 site/robots.txt
+site/cve/
+site/digest/
